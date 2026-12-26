@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """TV haber kuşağı için akıştaki haberleri seslendirir. Kullanım: python3 ses.py [ek.json ...]
 Ses modeli ilk çalışmada GitHub'dan iner (129 MB, Supertonic 3, OpenRAIL-M). Çıktı: ses/<anahtar>.mp3 ve ses.json. Seslendirilmiş haber yeniden seslendirilmez."""
-import datetime as dt, hashlib, json, os, re, subprocess, sys, tarfile, urllib.request, wave
+import datetime as dt, hashlib, json, os, re, subprocess, sys, tarfile, time, urllib.request, wave
 
 MODEL = "sherpa-onnx-supertonic-3-tts-int8-2026-05-11"
 ADRES = f"https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/{MODEL}.tar.bz2"
@@ -208,7 +208,16 @@ if __name__ == "__main__":
     haber = json.load(open("akis.json", encoding="utf-8"))
     for f in sys.argv[1:]:
         haber += json.load(open(f, encoding="utf-8"))
-    var, m, n = {k["anahtar"] for k in kayit if k.get("surum") == SURUM}, None, 0
+    # Doğal ses (gemini.py) haber gönderilince GitHub'da kendiliğinden okunur. Çalışıyorsa önce o beklenir, okuyamadığı haber burada okunur.
+    if any(k.get("motor") == "gemini" for k in kayit):
+        for _ in range(16):
+            tamam = {k["anahtar"] for k in kayit if k.get("surum", 0) >= SURUM}
+            if all(anahtar(h) in tamam for h in haber):
+                break
+            time.sleep(30)
+            subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], check=False)
+            kayit = json.load(open("ses.json", encoding="utf-8"))
+    var, m, n = {k["anahtar"] for k in kayit if k.get("surum", 0) >= SURUM}, None, 0
     for h in reversed(haber):
         a = anahtar(h)
         if a in var:

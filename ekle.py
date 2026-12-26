@@ -51,6 +51,8 @@ for i, h in enumerate(yeni):
                 e.append("son_gun YYYY-AA-GG ya da null olmalı")
         if h.get("son_dakika") not in (None, True, False): e.append("son_dakika true ya da false olmalı")
         if h.get("son_dakika") and h["olay_tarihi"] != bugun.isoformat(): e.append("son dakika haberi bugün olmuş olmalı")
+        v = h.get("video")
+        if v is not None and not (isinstance(v, str) and re.fullmatch(r"https://(www\.youtube\.com/watch\?v=|youtu\.be/)[\w-]{11}", v)): e.append("video YouTube adresi ya da null olmalı")
         r = h.get("gorsel")
         if not isinstance(r, dict) or not all(isinstance(r.get(k), str) and r[k].strip() for k in ("buyuk", "kucuk", "simge")):
             e.append("gorsel eksik: buyuk, kucuk, simge")

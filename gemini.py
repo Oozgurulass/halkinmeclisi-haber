@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""Haberleri Google Gemini'nin doğal kadın sesiyle okutur. GitHub'da kendiliğinden çalışır (.github/workflows/seslendir.yml).
+Anahtar depoda durmaz, GitHub'ın gizli ayarındadır (GEMINI_API_KEY). Anahtar yoksa ya da günlük ücretsiz hak bittiyse haber ses.py sesiyle kalır."""
+import base64, io, json, os, re, subprocess, sys, time, urllib.error, urllib.request, wave
+import numpy as np
+from ses import anahtar, cumleler, okunus, simdi, sinirlar, sozluk
+import datetime as dt
+
+SURUM, SES, MODEL = 3, "Kore", os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash-tts"
+TARZ = "Professional Turkish national TV news anchor, native Istanbul accent. Serious, confident and natural, brisk even pace, clear emphasis on key facts, varied intonation. Long pause between stories. Not robotic, not dramatic."
+GRUP = 6  # bir istekte okunan haber: ücretsiz hak istek sayısıyla sınırlı olduğu için haberler birlikte okutulur
+
+
+class HakBitti(Exception):
+    pass
+
+
+def iste(metin):
+    """Google'dan ses ister, (dalga, örnek hızı) döner."""
+    govde = {"model": MODEL, "input": [{"type": "user_input", "content": [{"type": "text", "text": metin, "annotations": [{"type": "speech_metadata", "style": TARZ}]}]}],
+             "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": SES}]}}
+    r = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", json.dumps(govde).encode(), {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+    for deneme in range(3):
+        try:
+            c = json.load(urllib.request.urlopen(r, timeout=300))
+            break
+        except urllib.error.HTTPError as e:
+            yazi = e.read().decode("utf-8", "replace")[:400]
+            if e.code == 429 and deneme == 2:
+                raise HakBitti(yazi)
+            if e.code not in (429, 500, 502, 503, 504) or deneme == 2:
+                raise RuntimeError(f"Google {e.code}: {yazi}")
+            time.sleep(65)
+    b = next(x["data"] for s in reversed(c["steps"]) if s.get("type") == "model_output" for x in s["content"] if x.get("type") == "audio")
+    return coz(base64.b64decode(b))
+
+
+def coz(b):
+    if b[:4] == b"RIFF":
+        w = wave.open(io.BytesIO(b))
+        y = np.frombuffer(w.readframes(w.getnframes()), "<i2").reshape(-1, w.getnchannels()).mean(1)
+        return (y / 32768).astype("float32"), w.getframerate()
+    return (np.frombuffer(b[: len(b) // 2 * 2], "<i2") / 32768).astype("float32"), 24000
+
+
+def bol(y, sr, uzunluk):
+    """Birlikte okunan haberleri en uzun sessizliklerden ayırır. Uzunluklar tutmazsa hata verir."""
+    if len(uzunluk) == 1:
+        return [y]
+    w = int(sr * 0.01)
+    n = len(y) // w
+    e = np.sqrt((y[: n * w].reshape(n, w) ** 2).mean(1))
+    v = np.where(e > 0.05 * np.percentile(e, 95))[0]
+    ara = sorted(sorted(((q - p, p, q) for p, q in zip(v[:-1], v[1:]) if q - p > 60), reverse=True)[: len(uzunluk) - 1], key=lambda x: x[1])
+    if len(ara) != len(uzunluk) - 1:
+        raise ValueError("haber araları bulunamadı")
+    u = [0] + [(p + q) // 2 * w for _, p, q in ara] + [len(y)]
+    p = [y[a:b] for a, b in zip(u, u[1:])]
+    hiz = [len(x) / sr / h for x, h in zip(p, uzunluk)]
+    if max(hiz) > 1.7 * min(hiz) or not 0.035 < np.median(hiz) < 0.14:
+        raise ValueError("haberler karıştı")
+    return p
+
+
+def kaydet(y, sr, okunan, gosterilen, yol):
+    """Tek haberi keser, altyazı zamanlarını bulur, MP3 yazar. Döner: (süre, altyazı)."""
+    u = [len(x) for x in okunan]
+    try:
+        bas, son, ara = sinirlar(y, sr, np, u)
+    except ValueError:  # cümle arası duyulmuyorsa altyazı cümle uzunluğuna göre bölünür
+        bas, son, _ = sinirlar(y, sr, np, u[:1])
+        s = [bas + (son - bas) * sum(u[: i + 1]) / sum(u) for i in range(len(u) - 1)]
+        ara = [(x, x) for x in s]
+    k = max(0.0, bas - 0.15)
+    y = y[int(k * sr) : int((son + 0.25) * sr)]
+    alt = [[round(float(p - k), 2), round(float(q - k), 2), t] for p, q, t in zip([bas] + [q for _, q in ara], [p for p, _ in ara] + [son], gosterilen)]
+    with wave.open("/tmp/g.wav", "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((np.clip(y, -1, 1) * 32767).astype("<i2").tobytes())
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/g.wav", "-af", "highpass=f=60,loudnorm=I=-16:TP=-1.5:LRA=11", "-ac", "1", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "96k", "-map_metadata", "-1", yol], check=True)
+    return round(len(y) / sr, 1), alt
+
+
+def yaz(a, baslik, sure, alt, motor="gemini"):
+    """ses.json içine haberin yeni sesini koyar."""
+    l = [k for k in json.load(open("ses.json", encoding="utf-8")) if k["anahtar"] != a]
+    l.append({"anahtar": a, "baslik": baslik, "sure": sure, "spiker": "ana", "surum": SURUM, "motor": motor, "tarih": simdi.date().isoformat(), "alt": alt})
+    json.dump(l, open("ses.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+
+
+def ozel(t):
+    for x, z in sozluk().items():
+        t = re.sub(rf"(?<!\w){re.escape(x)}(?!\w)", z, t)
+    return t if t[-1] in ".!?" else t + "."
+
+
+def oku(grup):
+    try:
+        y, sr = iste(" <long pause> ".join(" ".join(ozel(c) for c in p) for _, _, p in grup))
+        parca = bol(y, sr, [len(okunus(" ".join(p))) for _, _, p in grup])
+    except (ValueError, StopIteration) as e:
+        if len(grup) == 1:
+            print("OLMADI:", e, grup[0][1][:60]); return 0
+        o = len(grup) // 2
+        return oku(grup[:o]) + oku(grup[o:])
+    n = 0
+    for (a, b, p), x in zip(grup, parca):
+        try:
+            yaz(a, b, *kaydet(x, sr, [okunus(c) for c in p], p, f"ses/{a}.mp3")); n += 1
+            print("tamam:", b[:70], flush=True)
+        except (ValueError, IndexError) as e:
+            print("OLMADI:", e, b[:60])
+    return n
+
+
+if __name__ == "__main__":
+    if not os.environ.get("GEMINI_API_KEY"):
+        print("GEMINI_API_KEY eklenmemiş. Haberler yedek sesle kalır."); sys.exit(0)
+    kayit = json.load(open("ses.json", encoding="utf-8"))
+    var = {k["anahtar"] for k in kayit if k.get("surum", 0) >= SURUM}
+    is_ = [(anahtar(h), h["baslik"], [h["baslik"].strip(), *cumleler(h["ozet"])]) for h in json.load(open("akis.json", encoding="utf-8"))]
+    akis = {a for a, _, _ in is_}
+    dun = (simdi.date() - dt.timedelta(days=1)).isoformat()
+    is_ += [(k["anahtar"], k["baslik"], [x[2] for x in k["alt"]]) for k in reversed(kayit) if k["anahtar"] not in akis and k["tarih"] >= dun and k.get("alt")]
+    is_ = [x for x in is_ if x[0] not in var][:24]
+    n = 0
+    try:
+        for i in range(0, len(is_), GRUP):
+            n += oku(is_[i : i + GRUP])
+    except HakBitti as e:
+        print("Bugünkü ücretsiz hak bitti, kalan haberler sonra okunur.", e)
+    print(f"{n} haber okundu, {len(is_) - n} haber kaldı.")

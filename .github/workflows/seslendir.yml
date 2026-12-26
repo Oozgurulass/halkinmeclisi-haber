@@ -1,0 +1,41 @@
+name: Haberleri seslendir
+on:
+  push:
+    branches: [main]
+    paths: [akis.json]
+  schedule:
+    - cron: "47 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: seslendir
+jobs:
+  seslendir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Hazırlık
+        run: |
+          python3 -m pip install -q --break-system-packages numpy
+          command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Haberleri oku
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 gemini.py
+      - name: Sesleri gönder
+        run: |
+          git config user.name "Haber sesi"; git config user.email "haber-sesi@users.noreply.github.com"
+          cp ses.json /tmp/yeni.json; rm -rf /tmp/ses; cp -r ses /tmp/ses
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 birlestir.py /tmp/yeni.json /tmp/ses
+            git add ses ses.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Sesler: Gemini" && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
