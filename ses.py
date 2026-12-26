@@ -180,7 +180,7 @@ if __name__ == "__main__":
             continue
         kayit.append({"anahtar": a, "baslik": h["baslik"], "sure": s, "spiker": kim, "tarih": simdi.date().isoformat(), "alt": alt})
         var.add(a); n += 1
-        json.dump(kayit, open("ses.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        json.dump(kayit, open("ses.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         print(f"{s:5.1f} sn  {kim:9} {h['baslik'][:60]}", flush=True)
     sinir = (simdi.date() - dt.timedelta(days=8)).isoformat()
     kayit = [k for k in kayit if k["tarih"] >= sinir and os.path.exists(f"ses/{k['anahtar']}.mp3")]
@@ -188,5 +188,5 @@ if __name__ == "__main__":
     for d in os.listdir("ses"):
         if d not in kalan:
             os.remove("ses/" + d)
-    json.dump(kayit, open("ses.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(kayit, open("ses.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(f"{n} haber seslendirildi, toplam {len(kayit)} ses var.")
