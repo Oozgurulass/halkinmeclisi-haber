@@ -1,0 +1,5 @@
+{
+ "benzin": {"deger": 79.40, "tarih": "2026-12-26", "kaynak": "Petrol Ofisi Sivas listesi"},
+ "motorin": {"deger": 91.30, "tarih": "2026-12-26", "kaynak": "Petrol Ofisi Sivas listesi"},
+ "kira": {"deger": 31.13, "tarih": "2026-12-01", "kaynak": "TÜİK on iki aylık ortalama"}
+}
