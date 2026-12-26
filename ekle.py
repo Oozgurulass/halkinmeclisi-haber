@@ -42,6 +42,12 @@ for i, h in enumerate(yeni):
             if not 0 <= (bugun - dt.date.fromisoformat(h["olay_tarihi"])).days <= 2: e.append("olay son 2 günde olmalı")
         except ValueError:
             e.append("olay_tarihi YYYY-AA-GG olmalı")
+        g = h.get("son_gun")
+        if g is not None:
+            try:
+                if dt.date.fromisoformat(g) < bugun: e.append("son_gun geçmiş")
+            except (TypeError, ValueError):
+                e.append("son_gun YYYY-AA-GG ya da null olmalı")
         s = {site(u) for u in h.get("kaynaklar") or [] if isinstance(u, str) and u.startswith("http")}
         if len(s) < 2: e.append("iki ayrı siteden kaynak gerekli")
         if any(x.endswith(YASAK) for x in s): e.append("bu kaynak kullanılmaz")
