@@ -6,17 +6,17 @@ import datetime as dt, hashlib, json, os, re, subprocess, sys, tarfile, urllib.r
 MODEL = "sherpa-onnx-supertonic-3-tts-int8-2026-05-11"
 ADRES = f"https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/{MODEL}.tar.bz2"
 YER = os.path.join(os.environ.get("HM_SES_MODELI", "/tmp/hm-ses"), MODEL)
-# Kendi spikerlerimiz: modelin hazır tonlarının karışımıdır, gerçek bir kişinin sesi değildir. hiz: konuşma hızı, vurgu: başlığın dB farkı.
+# Kendi spikerlerimiz: modelin hazır tonlarının karışımıdır, gerçek bir kişinin sesi değildir. hiz: konuşma hızı.
 SPIKER = {
-    "ana": {"ad": "Ana haber spikeri", "ton": {9: 1}, "hiz": 1.04, "vurgu": 1.5},
-    "sondakika": {"ad": "Son dakika sesi", "ton": {8: 0.5, 9: 0.5}, "hiz": 1.1, "vurgu": 2.5},
-    "ekonomi": {"ad": "Ekonomi sunucusu", "ton": {2: 0.5, 4: 0.5}, "hiz": 1.05, "vurgu": 1.5},
-    "gundem": {"ad": "Gündem ve gün sonu sunucusu", "ton": {0: 0.5, 4: 0.5}, "hiz": 1.03, "vurgu": 1.2},
+    "ana": {"ad": "Ana haber spikeri (kadın)", "ton": {2: 1}, "hiz": 1.0},
+    "sondakika": {"ad": "Son dakika sesi", "ton": {8: 0.5, 9: 0.5}, "hiz": 1.1},
+    "ekonomi": {"ad": "Ekonomi sunucusu", "ton": {2: 0.5, 4: 0.5}, "hiz": 1.05},
+    "gundem": {"ad": "Gündem ve gün sonu sunucusu", "ton": {0: 0.5, 4: 0.5}, "hiz": 1.03},
 }
 # Site sahibi en doğal sesin bütün haberleri okumasını istedi. Başka sunucu istenirse konu buraya yazılır: {"Ekonomi": "ekonomi"}
 KONU = {}
-# Duraklar (saniye): söz arası, cümle sonu, başlıktan sonra.
-DURAK = {"soz": 0.11, "cumle": 0.30, "baslik": 0.42}
+# Spiker ya da okuma yöntemi değişince artırılır: akıştaki haberler yeni sesle bir kez daha okunur.
+SURUM = 2
 simdi = dt.datetime.now(dt.timezone(dt.timedelta(hours=3)))
 
 BIR = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
@@ -65,6 +65,7 @@ def okunus(t):
     for a, b in KISA.items():
         t = re.sub(rf"\b{a}\b", b, t)
     t = re.sub(r"\b[A-ZÇĞİÖŞÜ]{2,5}\b", lambda m: m[0].replace("I", "ı").replace("İ", "i").lower().capitalize() if m[0] in SOZCUK else (" ".join(HARF.get(h, h) for h in m[0]) if len(m[0]) <= 4 else m[0]), t)
+    t = re.sub(r"(?<=\w)'(?=\w)", "", t)  # kesme işareti ekten önce tutukluk yapar: me he pe'li -> me he peli
     t = t.replace("I", "ı")  # model büyük I harfini i okur: Iğdır, Isparta, Irak yanlış çıkar
     return re.sub(r"\s+", " ", t).strip()
 
@@ -72,32 +73,6 @@ def okunus(t):
 def anahtar(h):
     d = lambda s: re.sub(r"\s+", " ", s).strip()
     return hashlib.sha1((d(h["baslik"]) + "|" + d(h["ozet"])[:100]).encode()).hexdigest()[:16]
-
-
-def akici(y, sr, np, orta=DURAK["soz"], son=0.24):
-    """Uzun duraksamaları kısaltır: söz arası ve cümle sonu DURAK ayarına göre."""
-    w = int(sr * 0.01)
-    n = len(y) // w
-    e = np.sqrt((y[: n * w].reshape(n, w) ** 2).mean(1))
-    s = e < 0.012 * max(e.max() / 0.25, 0.6)
-    p, i = [], 0
-    while i < n:
-        j = i
-        while j < n and s[j] == s[i]:
-            j += 1
-        x, u = y[i * w : j * w], (j - i) * 0.01
-        if s[i]:
-            m = int((0.04 if i == 0 or j == n else (min(u, orta) if u < 0.34 else son)) * sr)
-            if len(x) > m:
-                a, f = m // 2, int(0.012 * sr)
-                x = np.concatenate([x[:a], x[len(x) - (m - a) :]]).copy()
-                f = min(f, a)
-                r = np.linspace(0, 1, f)
-                x[a - f : a] *= r[::-1]
-                x[a : a + f] *= r[: len(x[a : a + f])]
-        p.append(x)
-        i = j
-    return np.concatenate(p)
 
 
 def model():
@@ -126,37 +101,59 @@ def cumleler(t):
     return [c.strip() for c in re.split(r"(?<=[.!?…])\s+(?=[A-ZÇĞİÖŞÜ0-9“\"])", t.strip()) if c.strip()]
 
 
+def sinirlar(y, sr, np, uzunluk):
+    """Tek solukta okunan metinde cümle aralarını bulur: beklenen yere yakın en uzun sessizlik. Döner: [(bitiş, başlangıç)] saniye."""
+    w = int(sr * 0.01)
+    n = len(y) // w
+    e = np.sqrt((y[: n * w].reshape(n, w) ** 2).mean(1))
+    ses_var = np.where(e > 0.06 * np.percentile(e, 95))[0]
+    bas, son = ses_var[0], ses_var[-1]
+    bos = [(int(p) + 1, int(q)) for p, q in zip(ses_var[:-1], ses_var[1:]) if q - p > 12]
+    top, c, alt = sum(uzunluk), 0, bas
+    cikti = []
+    for u in uzunluk[:-1]:
+        c += u
+        bek = bas + (son - bas) * c / top
+        aday = [(q - p - 0.35 * abs((p + q) / 2 - bek), p, q) for p, q in bos if p > alt and abs((p + q) / 2 - bek) < 0.14 * (son - bas)]
+        if not aday:
+            raise ValueError("cümle arası bulunamadı")
+        _, p, q = max(aday)
+        cikti.append((p * 0.01, q * 0.01)); alt = q
+    return bas * 0.01, son * 0.01, cikti
+
+
 def oku(m, parcalar, kim, cikti):
-    """parcalar: [(yazı, başlık mı)]. Her cümle ayrı okunur; altyazı zamanları buradan çıkar. Döner: (süre, altyazı)."""
+    """parcalar: [(yazı, başlık mı)]. Metin tek solukta okunur ki tonlama doğal aksın; altyazı zamanları cümle aralarından çıkar. Döner: (süre, altyazı)."""
     np, s, t = m
     v = SPIKER[kim]
-    P, alt, z = [], [], 0.15
-    for n, (yazi, bas) in enumerate(parcalar):
-        metin = okunus(yazi)
-        if metin[-1] not in ".!?":
-            metin += "."
-        for deneme in range(3):
-            g = s.GenerationConfig()
-            g.sid, g.speed, g.num_steps, g.extra = list(SPIKER).index(kim), v["hiz"] * (0.97 if bas else 1), 24, {"lang": "tr"}
-            a = t.generate(metin, g)
-            sr = a.sample_rate
-            y = akici(np.array(a.samples, dtype="float32"), sr, np)
-            if 0.035 <= len(y) / sr / len(metin) <= 0.13:
-                break
-        else:
-            raise ValueError(f"süre tuhaf: {len(y) / sr:.1f} sn, {len(metin)} harf")
-        y = y / max(1e-4, np.sqrt((y**2).mean())) * 0.09 * (10 ** (v["vurgu"] / 20) if bas else 1)
-        if not P:
-            P.append(np.zeros(int(z * sr), "float32"))
-        alt.append([round(z, 2), round(z + len(y) / sr, 2), yazi])
-        ara = 0 if n == len(parcalar) - 1 else DURAK["baslik"] if bas else DURAK["cumle"]
-        P += [y, np.zeros(int(ara * sr), "float32")]
-        z += len(y) / sr + ara
+    metinler = [x if x[-1] in ".!?" else x + "." for x in (okunus(p) for p, _ in parcalar)]
+    metin = " ".join(metinler)
+    for deneme in range(4):
+        g = s.GenerationConfig()
+        g.sid, g.speed, g.num_steps, g.silence_scale, g.extra = list(SPIKER).index(kim), v["hiz"], 24, 1.0, {"lang": "tr"}
+        a = t.generate(metin, g)
+        sr = a.sample_rate
+        y = np.array(a.samples, dtype="float32")
+        try:
+            if not 0.035 <= len(y) / sr / len(metin) <= 0.13:
+                raise ValueError(f"süre tuhaf: {len(y) / sr:.1f} sn, {len(metin)} harf")
+            bas, son, ara = sinirlar(y, sr, np, [len(x) for x in metinler])
+            break
+        except ValueError:
+            if deneme == 3:
+                raise
+    k = max(0.0, bas - 0.15)
+    y = y[int(k * sr) : int((son + 0.25) * sr)]
+    z = len(y) / sr
+    uc = [bas] + [q for _, q in ara]
+    bit = [p for p, _ in ara] + [son]
+    alt = [[round(float(p - k), 2), round(float(q - k), 2), yazi] for p, q, (yazi, _) in zip(uc, bit, parcalar)]
+    P = [y]
     y = np.concatenate(P)
     with wave.open("/tmp/hm-ses.wav", "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
         w.writeframes((np.clip(y, -1, 1) * 32767).astype("<i2").tobytes())
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/hm-ses.wav", "-af", "highpass=f=65,equalizer=f=150:t=q:w=1:g=2,equalizer=f=350:t=q:w=1.2:g=-1.5,equalizer=f=3400:t=q:w=1.1:g=2.5,acompressor=threshold=0.1:ratio=3:attack=6:release=140:makeup=2,loudnorm=I=-16:TP=-1.5:LRA=7", "-ac", "1", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "80k", "-map_metadata", "-1", cikti], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/hm-ses.wav", "-af", "highpass=f=60,acompressor=threshold=0.18:ratio=1.8:attack=15:release=200,loudnorm=I=-16:TP=-1.5:LRA=11", "-ac", "1", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "96k", "-map_metadata", "-1", cikti], check=True)
     return round(z, 1), alt
 
 
@@ -166,7 +163,7 @@ if __name__ == "__main__":
     haber = json.load(open("akis.json", encoding="utf-8"))
     for f in sys.argv[1:]:
         haber += json.load(open(f, encoding="utf-8"))
-    var, m, n = {k["anahtar"] for k in kayit}, None, 0
+    var, m, n = {k["anahtar"] for k in kayit if k.get("surum") == SURUM}, None, 0
     for h in reversed(haber):
         a = anahtar(h)
         if a in var:
@@ -178,7 +175,8 @@ if __name__ == "__main__":
         except Exception as e:  # bir haber okunamazsa ötekiler beklemesin, sonraki turda yeniden denenir
             print(f"OLMADI ({e}): {h['baslik'][:60]}")
             continue
-        kayit.append({"anahtar": a, "baslik": h["baslik"], "sure": s, "spiker": kim, "tarih": simdi.date().isoformat(), "alt": alt})
+        kayit = [k for k in kayit if k["anahtar"] != a]
+        kayit.append({"anahtar": a, "baslik": h["baslik"], "sure": s, "spiker": kim, "surum": SURUM, "tarih": simdi.date().isoformat(), "alt": alt})
         var.add(a); n += 1
         json.dump(kayit, open("ses.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         print(f"{s:5.1f} sn  {kim:9} {h['baslik'][:60]}", flush=True)
