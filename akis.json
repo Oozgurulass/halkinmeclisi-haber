@@ -1,5 +1,46 @@
 [
  {
+  "no": "20261227-elektrik-tedarikci-siniri",
+  "baslik": "Elektrik şirketini seçme sınırı 2027’de yılda 300 kilovatsaate iniyor",
+  "ozet": "Yılda 300 kilovatsaatten fazla elektrik tüketen aboneler, 1 Ocak 2027’den itibaren elektriğini hangi şirketten alacağını seçebilecek. Karar tarifelere zam anlamına gelmiyor.",
+  "metin": "Elektriğini alacağı şirketi seçmek isteyen aboneler için 2027 sınırı belli oldu. Enerji Piyasası Düzenleme Kurumu, sınırı yılda 300 kilovatsaat olarak belirledi. Karar 27 Aralık 2026 tarihli Resmî Gazete’de yayımlandı ve 1 Ocak 2027’de yürürlüğe giriyor.\n\n## Bu sınır ne işe yarıyor?\n\nYıllık tüketimi bu miktarı geçen aboneye “serbest tüketici” deniyor. Serbest tüketici, elektriğini başka bir satış şirketinden almak için anlaşma yapabiliyor. 300 kilovatsaat, ayda ortalama 25 kilovatsaat eder.\n\nBu karar elektriğe zam ya da indirim anlamına gelmiyor. Yalnızca kimlerin şirket seçebileceğini gösteriyor.\n\n## Destek sınırıyla karıştırmayın\n\nYılda 3 bin kilovatsaat olarak açıklanan sınır ayrı bir konu. O sınır, evlerde devlet desteğinin hangi tüketime kadar süreceğiyle ilgili. 300 kilovatsaatlik sınır ise şirket seçme hakkıyla ilgili.\n\n## Ne yapmalı?\n\nŞirket değiştirmek zorunlu değil. İstemeyen abone bir işlem yapmadan devam edebilir.\n\nDeğiştirmeyi düşünenler önce faturasındaki tüketime ve ödediği birim fiyata bakmalı. Gelen teklifi bu fiyatla karşılaştırmalı. İmzadan önce sözleşmenin süresini, fiyatın sonradan değişip değişmeyeceğini ve erken ayrılma bedeli olup olmadığını sormakta yarar var.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-27",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "300 kWh",
+   "kucuk": "elektrik şirketi seçmek için yıllık sınır",
+   "simge": "simsek"
+  },
+  "kaynaklar": [
+   "https://www.ekonomim.com/sektorler/enerji/elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi-haberi-940031",
+   "https://www.enerjiekonomisi.com/2027-elektrik-serbest-tuketici-limiti-300-kwh-oldu/45792",
+   "https://www.haberkenti.com/27-aralik-2026-resmi-gazete-kararlari-elektrik-dogal-gaz-ve-personel-alimi"
+  ]
+ },
+ {
+  "no": "20261227-kadinlar-basketbol-kupa-finali",
+  "baslik": "Kadınlar basketbolda kupa finali pazar günü: Galatasaray ile Fenerbahçe karşılaşıyor",
+  "ozet": "Kadınlar Basketbol Türkiye Kupası’nın sahibi 27 Aralık Pazar günü belli oluyor. Galatasaray ile Fenerbahçe, Kocaeli’nin Çayırova ilçesinde saat 18.00’de oynayacak.",
+  "metin": "Kadınlar Basketbol Türkiye Kupası’nda final eşleşmesi Galatasaray ile Fenerbahçe oldu. İki takım 27 Aralık 2026 Pazar günü saat 18.00’de karşılaşacak. Maç, Kocaeli’deki Çayırova Belediyesi Spor Kompleksi’nde oynanacak.\n\nFinal tek maç. Kazanan takım kupayı alacak.\n\n## Finale nasıl geldiler?\n\nYarı final maçları 25 Aralık Cuma günü oynandı. Galatasaray, BOTAŞ’ı 77-56 yendi. Fenerbahçe de Nesibe Aydın Okulları karşısında 88-55 kazandı.\n\nBöylece iki takım da finale farklı galibiyetlerle çıktı. Galatasaray rakibine 21, Fenerbahçe ise 33 sayı fark attı.\n\n## Geçen sezon da aynı final vardı\n\nGeçen sezonun kupa finalinde de bu iki takım karşılaşmıştı. O maçı Fenerbahçe 20 sayı farkla kazanmıştı.\n\nMaçı salonda izlemek isteyenler, yola çıkmadan önce bilet durumunu ve salona giriş kurallarını kulüplerin ya da Türkiye Basketbol Federasyonunun duyurularından kontrol etmeli.",
+  "kategori": "Spor",
+  "il": "Kocaeli",
+  "olay_tarihi": "2026-12-27",
+  "son_gun": "2026-12-27",
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "18.00",
+   "kucuk": "kadınlar basketbol kupa finali saati",
+   "simge": "top"
+  },
+  "kaynaklar": [
+   "https://www.cnnturk.com/spor/basketbol/basketbol-turkiye-kupasi-finalinde-galatasaray-fenerbahce-derbisi-3513403",
+   "https://www.sondakika.com/haber/haber-kadinlar-turkiye-kupasi-finali-nerede-kupayi-en-20563690/"
+  ]
+ },
+ {
   "no": "20261226-kart-puani-yil-sonu",
   "baslik": "Kart puanlarının hepsi yıl sonunda silinmiyor, süre bankaya göre değişiyor",
   "ozet": "Bursa Tüketiciler Derneği, bütün puanların 31 Aralık’ta silineceğine dair kesin bir uygulama olmadığını söyledi. Yine de bazı puanların süresi dolabilir, kontrol etmek gerekiyor.",
