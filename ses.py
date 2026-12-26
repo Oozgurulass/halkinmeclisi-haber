@@ -17,6 +17,8 @@ SPIKER = {
 KONU = {}
 # Spiker ya da okuma yöntemi değişince artırılır: akıştaki haberler yeni sesle bir kez daha okunur.
 SURUM = 2
+# Metin birkaç kez okunur, en zayıf cümlesi en doğal çıkan okuma kullanılır. YETER: bu puanı bulunca durur.
+DENEME, YETER = 5, 4.0
 simdi = dt.datetime.now(dt.timezone(dt.timedelta(hours=3)))
 
 BIR = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
@@ -122,13 +124,44 @@ def sinirlar(y, sr, np, uzunluk):
     return bas * 0.01, son * 0.01, cikti
 
 
+_olcer = None
+
+
+def dogallik(y, sr):
+    """Doğallık puanı (1-5, UTMOS22 Strong, MIT lisanslı). Ölçer kurulamazsa None döner, seslendirme ölçümsüz sürer."""
+    global _olcer
+    if _olcer is None:
+        try:
+            try:
+                import torch, torchaudio  # noqa
+            except ImportError:
+                subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "torch", "torchaudio"], check=True, timeout=240)
+            import torch, torchaudio
+            d = os.path.join(os.path.dirname(YER), "SpeechMOS")
+            os.makedirs(os.path.dirname(YER), exist_ok=True)
+            if not os.path.exists(d + "/utmos.pt"):
+                if not os.path.exists(d):
+                    subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/tarepan/SpeechMOS", d], check=True, timeout=60)
+                subprocess.run(["curl", "-sSfL", "--retry", "3", "-o", d + "/utmos.tmp", "https://github.com/tarepan/SpeechMOS/releases/download/v1.0.0/utmos22_strong_step7459_v1.pt"], check=True, timeout=200)
+                os.rename(d + "/utmos.tmp", d + "/utmos.pt")
+            sys.path.insert(0, d)
+            from speechmos.utmos22.strong.model import UTMOS22Strong
+            g = UTMOS22Strong(); g.load_state_dict(torch.load(d + "/utmos.pt", map_location="cpu")); g.eval()
+            _olcer = lambda y, sr: float(g(torchaudio.functional.resample(torch.tensor(y)[None], sr, 16000), 16000)[0].detach())
+        except Exception as e:
+            print(f"Ölçer kurulamadı, ölçümsüz sürüyor: {e}", flush=True)
+            _olcer = lambda y, sr: None
+    return _olcer(y, sr)
+
+
 def oku(m, parcalar, kim, cikti):
     """parcalar: [(yazı, başlık mı)]. Metin tek solukta okunur ki tonlama doğal aksın; altyazı zamanları cümle aralarından çıkar. Döner: (süre, altyazı)."""
     np, s, t = m
     v = SPIKER[kim]
     metinler = [x if x[-1] in ".!?" else x + "." for x in (okunus(p) for p, _ in parcalar)]
     metin = " ".join(metinler)
-    for deneme in range(4):
+    en, iyi, hata = -1, None, None
+    for deneme in range(DENEME):
         g = s.GenerationConfig()
         g.sid, g.speed, g.num_steps, g.silence_scale, g.extra = list(SPIKER).index(kim), v["hiz"], 24, 1.0, {"lang": "tr"}
         a = t.generate(metin, g)
@@ -138,10 +171,22 @@ def oku(m, parcalar, kim, cikti):
             if not 0.035 <= len(y) / sr / len(metin) <= 0.13:
                 raise ValueError(f"süre tuhaf: {len(y) / sr:.1f} sn, {len(metin)} harf")
             bas, son, ara = sinirlar(y, sr, np, [len(x) for x in metinler])
+        except ValueError as h:
+            hata = h
+            continue
+        kes = list(zip([bas] + [q for _, q in ara], [p for p, _ in ara] + [son]))
+        P = [dogallik(y[int(p * sr) : int(q * sr)], sr) for p, q in kes]
+        if None in P:
+            iyi = y, bas, son, ara
             break
-        except ValueError:
-            if deneme == 3:
-                raise
+        if min(P) > en:
+            en, iyi = min(P), (y, bas, son, ara)
+        if en >= YETER:
+            break
+    if iyi is None:
+        raise hata
+    oku.puan = round(en, 2)
+    y, bas, son, ara = iyi
     k = max(0.0, bas - 0.15)
     y = y[int(k * sr) : int((son + 0.25) * sr)]
     z = len(y) / sr
@@ -176,10 +221,10 @@ if __name__ == "__main__":
             print(f"OLMADI ({e}): {h['baslik'][:60]}")
             continue
         kayit = [k for k in kayit if k["anahtar"] != a]
-        kayit.append({"anahtar": a, "baslik": h["baslik"], "sure": s, "spiker": kim, "surum": SURUM, "tarih": simdi.date().isoformat(), "alt": alt})
+        kayit.append({"anahtar": a, "v": hashlib.md5(open(f"ses/{a}.mp3", "rb").read()).hexdigest()[:8], "puan": oku.puan, "baslik": h["baslik"], "sure": s, "spiker": kim, "surum": SURUM, "tarih": simdi.date().isoformat(), "alt": alt})
         var.add(a); n += 1
         json.dump(kayit, open("ses.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-        print(f"{s:5.1f} sn  {kim:9} {h['baslik'][:60]}", flush=True)
+        print(f"{s:5.1f} sn  doğallık {oku.puan}  {h['baslik'][:60]}", flush=True)
     sinir = (simdi.date() - dt.timedelta(days=8)).isoformat()
     kayit = [k for k in kayit if k["tarih"] >= sinir and os.path.exists(f"ses/{k['anahtar']}.mp3")]
     kalan = {k["anahtar"] + ".mp3" for k in kayit}
