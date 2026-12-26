@@ -49,6 +49,8 @@ for i, h in enumerate(yeni):
                 if dt.date.fromisoformat(g) < bugun: e.append("son_gun geçmiş")
             except (TypeError, ValueError):
                 e.append("son_gun YYYY-AA-GG ya da null olmalı")
+        if h.get("son_dakika") not in (None, True, False): e.append("son_dakika true ya da false olmalı")
+        if h.get("son_dakika") and h["olay_tarihi"] != bugun.isoformat(): e.append("son dakika haberi bugün olmuş olmalı")
         r = h.get("gorsel")
         if not isinstance(r, dict) or not all(isinstance(r.get(k), str) and r[k].strip() for k in ("buyuk", "kucuk", "simge")):
             e.append("gorsel eksik: buyuk, kucuk, simge")
@@ -63,6 +65,7 @@ for i, h in enumerate(yeni):
         if es: e.append("bu haber yazılmış: " + es)
         nolar.add(h["no"]); yazilan.append(h["baslik"])
     if e: hata.append(ad + ": " + ", ".join(e))
+if sum(bool(h.get("son_dakika")) for h in yeni) > 2: hata.append("bir turda en çok 2 haber son dakika olabilir")
 if hata:
     print("EKLENMEDİ\n" + "\n".join(hata)); sys.exit(1)
 sinir = (bugun - dt.timedelta(days=4)).isoformat()
