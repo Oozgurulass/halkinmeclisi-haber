@@ -4,6 +4,7 @@ import datetime as dt, json, re, sys
 from urllib.parse import urlparse
 
 KAT = ["Türkiye", "Dünya", "Siyaset", "Ekonomi", "Eğitim", "Sağlık", "Teknoloji", "Spor", "Yerel"]
+SIMGE = ["para", "dunya", "araba", "kalp", "takvim", "belge", "top", "kep", "yuzde", "arti", "kisi", "simsek", "ev", "terazi", "fabrika", "ilac", "kopru", "kart", "bebek", "pompa", "altin", "sut", "tabak", "gunes", "yagmur", "sepet", "kar", "otobus", "agac", "telefon", "megafon", "basak"]
 YASAK = ("trthaber.com", "trt.net.tr", "tbmm.gov.tr")
 bugun = dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date()
 yeni = json.load(open(sys.argv[1], encoding="utf-8"))
@@ -48,6 +49,13 @@ for i, h in enumerate(yeni):
                 if dt.date.fromisoformat(g) < bugun: e.append("son_gun geçmiş")
             except (TypeError, ValueError):
                 e.append("son_gun YYYY-AA-GG ya da null olmalı")
+        r = h.get("gorsel")
+        if not isinstance(r, dict) or not all(isinstance(r.get(k), str) and r[k].strip() for k in ("buyuk", "kucuk", "simge")):
+            e.append("gorsel eksik: buyuk, kucuk, simge")
+        else:
+            if len(r["buyuk"]) > 14: e.append("gorsel.buyuk en çok 14 karakter")
+            if not 8 <= len(r["kucuk"]) <= 42: e.append("gorsel.kucuk 8-42 karakter olmalı")
+            if r["simge"] not in SIMGE: e.append("gorsel.simge listede yok: " + ", ".join(SIMGE))
         s = {site(u) for u in h.get("kaynaklar") or [] if isinstance(u, str) and u.startswith("http")}
         if len(s) < 2: e.append("iki ayrı siteden kaynak gerekli")
         if any(x.endswith(YASAK) for x in s): e.append("bu kaynak kullanılmaz")

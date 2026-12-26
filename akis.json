@@ -11,7 +11,12 @@
   "kaynaklar": [
    "https://www.bugunkocaeli.com.tr/resmi-gazetede-yayimlandi-tapulu-araziler-dava-masraflari-ve-icme-suyunda-yeni-donem",
    "https://www.gazetenizolsun.com/26-aralik-resm-gazete-kararlari-2027-de-hangi-duzenlemeler-degisecek/703959"
-  ]
+  ],
+  "gorsel": {
+   "buyuk": "700 TL",
+   "kucuk": "dava açarken yatırılacak avans",
+   "simge": "terazi"
+  }
  },
  {
   "no": "20261226-agaclandirilan-tapulu-arazi",
@@ -25,6 +30,11 @@
   "kaynaklar": [
    "https://www.bugunkocaeli.com.tr/resmi-gazetede-yayimlandi-tapulu-araziler-dava-masraflari-ve-icme-suyunda-yeni-donem",
    "https://www.gazetenizolsun.com/26-aralik-resm-gazete-kararlari-2027-de-hangi-duzenlemeler-degisecek/703959"
-  ]
+  ],
+  "gorsel": {
+   "buyuk": "Arazi takası",
+   "kucuk": "ağaçlandırılan tapulu yere karşılık",
+   "simge": "agac"
+  }
  }
 ]
