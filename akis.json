@@ -1,5 +1,81 @@
 [
  {
+  "no": "20261226-kart-puani-yil-sonu",
+  "baslik": "Kart puanlarının hepsi yıl sonunda silinmiyor, süre bankaya göre değişiyor",
+  "ozet": "Bursa Tüketiciler Derneği, bütün puanların 31 Aralık’ta silineceğine dair kesin bir uygulama olmadığını söyledi. Yine de bazı puanların süresi dolabilir, kontrol etmek gerekiyor.",
+  "metin": "Yıl biterken kredi kartı kullananlar biriken puanlarının silinip silinmeyeceğini merak ediyor. Bursa Tüketiciler Derneği Başkanı Sıtkı Yılmaz’a göre bütün puanların yıl sonunda silindiği genel bir kural yok. Her bankanın uygulaması farklı.\n\nBazı bankalarda puanlar yeni yıla aktarılabiliyor. Ancak kampanyayla verilen ek puan, para iadesi ve hediye çeklerinin süresi yıl sonunda dolabiliyor.\n\nKonuda farklı haberler de çıktı. Bazı haberlerde puanların 31 Aralık’ta silineceği yazıldı. Bu yüzden en doğru bilgi, kartı veren bankanın kendi kayıtlarında.\n\n## Dernekler ne diyor?\n\nYılmaz, kazanılmış puanların keyfî biçimde silinmesinin tüketici hakkına aykırı olduğunu savunuyor.\n\nTüketici Hakları Derneği Genel Başkanı Ergün Kılıç da sözleşme şartlarının tek taraflı değiştirilemeyeceğini belirtti. Kılıç’a göre puan, ancak bu durum kampanya şartlarında önceden açıkça yazılmışsa silinebilir.\n\n## Ne yapmalı?\n\nBankanızın uygulamasına veya internet şubesine girin. Puan bakiyesine ve son kullanma tarihine bakın. Bulamazsanız müşteri hizmetlerini arayın. Süresi dolacak puan varsa o tarihten önce kullanın.\n\nPuanınız haber verilmeden silindiyse önce bankaya yazılı başvurun. Sonuç alamazsanız tüketici hakem heyetine gidebilirsiniz. Puan ekranının görüntüsünü, kampanya şartlarını ve gelen mesajları saklayın.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-26",
+  "son_gun": "2026-12-31",
+  "gorsel": {
+   "buyuk": "31 Aralık",
+   "kucuk": "kart puanının süresini kontrol edin",
+   "simge": "kart"
+  },
+  "kaynaklar": [
+   "https://www.turkiyegazetesi.com.tr/ekonomi/kredi-karti-puanlari-yil-sonunda-silinecek-mi-tuketicilere-kritik-uyari-1838513",
+   "https://www.sozcu.com.tr/kredi-karti-kullananlar-icin-son-6-gun-sifirlanacak-paralar-boyle-iade-edilecek-p393301"
+  ]
+ },
+ {
+  "no": "20261226-cks-son-gun",
+  "baslik": "Çiftçi kayıt başvurusunda son gün 31 Aralık, birçok ilde hafta sonu da açık",
+  "ozet": "2027 üretim yılı için Çiftçi Kayıt Sistemi başvuruları 31 Aralık Perşembe günü bitiyor. Kaydını yaptırmayan çiftçi destekleri kaçırabilir.",
+  "metin": "Çiftçi Kayıt Sistemi’nde (ÇKS) 2027 üretim yılı başvuruları için son günlere girildi. 1 Eylül’de başlayan süre 31 Aralık Perşembe günü doluyor.\n\nYoğunluk nedeniyle 26 ve 27 Aralık’ta, yani hafta sonunda da başvuru alınıyor. Kayseri’de ziraat odaları iki gün de açık. Başka illerde de hafta sonu çalışması var, ama saatler yere göre değişiyor. Yola çıkmadan önce ilçenizdeki ziraat odasını veya tarım müdürlüğünü arayın.\n\n## Kim evden başvurabilir?\n\nGeçen yıl kaydı olan ve arazi bilgisi değişmeyen çiftçi, kaydını e-Devlet üzerinden yenileyebilir.\n\nŞu durumdakilerin belgeleriyle birlikte şahsen gitmesi gerekiyor:\n\n- İlk kez kayıt olanlar\n- Tarla alan veya satanlar\n- Kira sözleşmesi yenilenenler\n- Hisse bilgisi değişenler\n\nDuruma göre kimlik, tapu, kira sözleşmesi veya muvafakatname (ortakların izin yazısı) istenebiliyor.\n\n## Kayıt olmazsa ne olur?\n\nKaydını yaptırmayan çiftçi, o yılın temel destek ve planlı üretim desteği gibi ödemelerinden yararlanamayabilir. Devlet destekli ürün sigortası da bu kayda bağlı.\n\n31 Aralık’tan sonra satın alınan veya kiralanan araziler 30 Haziran 2027’ye kadar kaydedilebilecek. Ancak bu, elinde zaten arazi olanlar için ek süre anlamına gelmiyor.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-26",
+  "son_gun": "2026-12-31",
+  "gorsel": {
+   "buyuk": "31 Aralık",
+   "kucuk": "çiftçi kaydında son gün",
+   "simge": "basak"
+  },
+  "kaynaklar": [
+   "https://www.gidabulteni.com/tarim/ciftcinin-son-5-gunu-132-bin-600-tllik-destek-icin-hafta-sonu-nobeti/4798",
+   "https://www.durusthaber.com/kayseride-cks-icin-son-gun-31-aralik-hafta-sonu-da-acik/281719"
+  ]
+ },
+ {
+  "no": "20261226-uludag-telesiyej",
+  "baslik": "Uludağ’da telesiyej bozuldu: Havada kalan 64 kişi kurtarıldı",
+  "ozet": "Bursa Uludağ’da bir otelin telesiyeji 26 Aralık’ta arızalandı. Havada kalan 64 kişinin tamamı indirildi, ölen veya yaralanan olmadı.",
+  "metin": "Bursa Uludağ’da bir otele ait telesiyej 26 Aralık Cumartesi günü arızalandı. Tatilciler koltuklarda, havada kaldı.\n\nİçişleri Bakanı Mustafa Çiftçi, 64 kişinin tamamının güvenle indirildiğini açıkladı. Kurtarılanlar sağlık kontrolünden geçirildi. Ölen veya yaralanan olduğu bildirilmedi.\n\n## Kurtarma nasıl yapıldı?\n\nBölgeye AFAD, jandarma, itfaiye ve 112 ekipleri gönderildi. Otelin kurtarma ekibi de çalışmaya katıldı. Sekiz ayrı noktada kurulan istasyonlarda yaklaşık 100 kişi görev aldı.\n\nİlk açıklamada 48 kişinin indirildiği, 16 kişi için çalışmanın sürdüğü belirtilmişti. İlk saatlerde bazı haberlerde 70 veya 72 kişi yazıldı. Bakanlığın verdiği son sayı ise 64.\n\nArızanın neden çıktığı ilk haberlerde yer almadı.\n\n## Aynı yıl ikinci olay\n\nUludağ’da 31 Ocak’ta da başka bir telesiyej arızası yaşanmış, 51 kişi havada kalmıştı. O olayda dişli kutusunun arızalandığı belirtilmişti.\n\n## Telesiyejde kalırsanız\n\nKoltuk durursa atlamayın, emniyet barını açmayın ve görevlileri bekleyin. Kayağa giderken telefonunuzun dolu olmasına ve sıcak tutan giysiler giymeye dikkat edin. Bekleme uzarsa soğuk en büyük sorunlardan biri olur.",
+  "kategori": "Türkiye",
+  "il": "Bursa",
+  "olay_tarihi": "2026-12-26",
+  "son_gun": null,
+  "gorsel": {
+   "buyuk": "64 kişi",
+   "kucuk": "telesiyejden sağ salim indirildi",
+   "simge": "kar"
+  },
+  "kaynaklar": [
+   "https://tr.euronews.com/2026/12/26/uludagda-telesiyej-arizasi-mahsur-kalan-64-kisi-kurtarildi",
+   "https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalan-64-kisi-kurtarildi/4171625"
+  ]
+ },
+ {
+  "no": "20261226-japonya-kar-ucus",
+  "baslik": "Japonya’da yoğun kar: İki havayolu 117 uçuşu iptal etti",
+  "ozet": "Japonya’da 26 Aralık’taki kar yağışı uçak ve tren seferlerini aksattı. İptaller yaklaşık 8 bin 700 yolcuyu etkiledi.",
+  "metin": "Japonya’da yoğun kar, yıl sonu yolculuklarını aksattı. Japan Airlines ve ANA havayolları 26 Aralık Cumartesi günü toplam 117 uçuşu iptal etti. Bundan yaklaşık 8 bin 700 yolcu etkilendi. Şirketler, karın iniş ve kalkışı zorlaştırdığını bildirdi.\n\nÜlkenin kuzeyinde, Sapporo kentine hizmet veren New Chitose Havalimanı da gelen uçuşları bir süre durdurdu. Durdurma, yerel saatle 15.55 ile 20.00 arası için duyuruldu.\n\nBunun bir nedeni trenlerdi. Havalimanı ile kent arasındaki tren seferleri azaldı. Demir yolu şirketi büyük gecikme ve iptaller beklediğini açıkladı.\n\n## Kar sürecek mi?\n\nJaponya Meteoroloji Ajansı, Kinki bölgesinde kar kalınlığının 80 santimetreye ulaşabileceğini tahmin etti. Chugoku bölgesi için tahmin yaklaşık 70 santimetre. Soğuk havanın 28 Aralık Pazartesi gününden sonra hafiflemesi bekleniyor.\n\n## Japonya’ya gidecekler ne yapmalı?\n\nHavalimanına gitmeden önce uçuşunuzun durumunu havayolundan kontrol edin. Aktarmalı uçuyorsanız iç hat seferine de ayrıca bakın. Kentten havalimanına trenle gidecekseniz yola erken çıkın.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2026-12-26",
+  "son_gun": "2026-12-28",
+  "gorsel": {
+   "buyuk": "117 uçuş",
+   "kucuk": "Japonya’da kar nedeniyle iptal edildi",
+   "simge": "kar"
+  },
+  "kaynaklar": [
+   "https://www.ekonomim.com/dunya/japonyada-kar-firtinasi-hava-ulasimini-vurdu-117-ucus-iptal-edildi-haberi-939999",
+   "https://rayhaber.com/2026/12/japonya-new-chitose-havalimani-26-aralik-kar-gelen-ucuslar-askiya-alindi/"
+  ]
+ },
+ {
   "no": "20261226-issizlik-odenegi-2027",
   "baslik": "İşsizlik maaşı 2027’de en az 17 bin 55 lira oluyor",
   "ozet": "Asgari ücretin artmasıyla işsizlik ödeneğinin sınırları da yükseldi. 2027’de aylık ödeme 17.055,96 lira ile 34.111,91 lira arasında olacak.",
