@@ -18,7 +18,11 @@
    "https://www.sozcu.com.tr/fon-sorusturmasinda-yunus-arinci-ertan-aydin-ve-alper-ozturk-e-adli-kontrolle-tahliye-p393889",
    "https://www.bursahakimiyet.com.tr/gundem/fon-sorusturmasinda-yeni-tahliyeler-aralarinda-ertan-aydin-da-var-1782524",
    "https://finans.mynet.com/haber/detay/ekonomi/yunus-arinci-ertan-aydin-ve-alper-ozturk-tahliye-oldu-fon-sorusturmasinda-yeni-gelisme/587575/"
-  ]
+  ],
+  "foto_ara": [
+   "Istanbul Levent skyscrapers"
+  ],
+  "video": "https://www.youtube.com/watch?v=QBi_laJF96k"
  },
  {
   "no": "20261226-bolu-mudurnu-arazi-araci-kazasi",
@@ -39,7 +43,12 @@
    "https://www.hurriyet.com.tr/gundem/boluda-atv-ucuruma-yuvarlandi-1-olu-1-yarali-43428215",
    "https://www.haberler.com/guncel/bolu-mudurnu-da-atv-ucuruma-yuvarlandi-mhp-li-20564924-haberi/",
    "https://www.cumhuriyet.com.tr/turkiye/mesut-gonul-kimdir-mhp-myk-yedek-uyesi-mesut-gonul-neden-oldu-2568336"
-  ]
+  ],
+  "foto_ara": [
+   "Mudurnu street view",
+   "Mudurnu"
+  ],
+  "video": "https://www.youtube.com/watch?v=q1EgfzkV_2M"
  },
  {
   "no": "20261227-antalya-sekiz-ilce-yagis",
@@ -59,6 +68,10 @@
   "kaynaklar": [
    "https://guncelantalya.com/antalya-valiligi-uyardi-8-ilcede-cok-kuvvetli-yagis-bekleniyor",
    "https://www.mygazete.com/antalyada-27-saatlik-yagis-alarmi-16-ilcede-kuvvetli-saganak-bekleniyor/789907"
+  ],
+  "foto_ara": [
+   "Antalya storm",
+   "Antalya Konyaaltı beach"
   ]
  },
  {
@@ -79,6 +92,9 @@
   "kaynaklar": [
    "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrutta-ogleden-onceki-ucuslar-askiya-alindi/4172115",
    "https://www.nethaber.com.tr/haber/beyrutta-hizbullah-destekcileri-havalimani-yolunu-kapatti-1078516"
+  ],
+  "foto_ara": [
+   "Beirut airport"
   ]
  },
  {
@@ -99,6 +115,10 @@
   "kaynaklar": [
    "https://www.nethaber.com.tr/haber/yozgatta-beton-menfeze-carpan-otomobil-alev-aldi-iki-kisi-yasamini-yitirdi-1078464",
    "https://yozgatses.com/bogazliyan-trafik-kazasi-2-olu/"
+  ],
+  "foto_ara": [
+   "Boğazlıyan",
+   "Yozgat"
   ]
  },
  {
@@ -120,6 +140,10 @@
    "https://www.aydinlik.com.tr/haber/istanbulda-15-katli-binada-yangin-mahsur-kalanlar-guclukle-kurtarildi-605387",
    "https://www.cumhuriyet.com.tr/turkiye/beylikduzu-nde-15-katli-binada-yangin-2-kisi-asansorde-mahsur-kaldi-2568232",
    "https://www.gzt.com/gundem/beylikduzunde-15-katli-binada-yangin-mahsur-kalanlar-kurtarildi-4293486"
+  ],
+  "foto_ara": [
+   "Istanbul fire engine",
+   "Beylikdüzü"
   ]
  },
  {
@@ -141,6 +165,10 @@
    "https://www.ekonomim.com/sektorler/enerji/elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi-haberi-940031",
    "https://www.enerjiekonomisi.com/2027-elektrik-serbest-tuketici-limiti-300-kwh-oldu/45792",
    "https://www.haberkenti.com/27-aralik-2026-resmi-gazete-kararlari-elektrik-dogal-gaz-ve-personel-alimi"
+  ],
+  "foto_ara": [
+   "electricity meter",
+   "Electricity pylon Turkey"
   ]
  },
  {
@@ -161,6 +189,9 @@
   "kaynaklar": [
    "https://www.cnnturk.com/spor/basketbol/basketbol-turkiye-kupasi-finalinde-galatasaray-fenerbahce-derbisi-3513403",
    "https://www.sondakika.com/haber/haber-kadinlar-turkiye-kupasi-finali-nerede-kupayi-en-20563690/"
+  ],
+  "foto_ara": [
+   "basketball court hall"
   ]
  },
  {
@@ -180,6 +211,9 @@
   "kaynaklar": [
    "https://www.turkiyegazetesi.com.tr/ekonomi/kredi-karti-puanlari-yil-sonunda-silinecek-mi-tuketicilere-kritik-uyari-1838513",
    "https://www.sozcu.com.tr/kredi-karti-kullananlar-icin-son-6-gun-sifirlanacak-paralar-boyle-iade-edilecek-p393301"
+  ],
+  "foto_ara": [
+   "credit cards"
   ]
  },
  {
@@ -199,6 +233,9 @@
   "kaynaklar": [
    "https://www.gidabulteni.com/tarim/ciftcinin-son-5-gunu-132-bin-600-tllik-destek-icin-hafta-sonu-nobeti/4798",
    "https://www.durusthaber.com/kayseride-cks-icin-son-gun-31-aralik-hafta-sonu-da-acik/281719"
+  ],
+  "foto_ara": [
+   "Turkey wheat field"
   ]
  },
  {
@@ -218,7 +255,12 @@
   "kaynaklar": [
    "https://tr.euronews.com/2026/12/26/uludagda-telesiyej-arizasi-mahsur-kalan-64-kisi-kurtarildi",
    "https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalan-64-kisi-kurtarildi/4171625"
-  ]
+  ],
+  "foto_ara": [
+   "Uludağ ski",
+   "Uludağ"
+  ],
+  "video": "https://www.youtube.com/watch?v=5WC1ElGIE58"
  },
  {
   "no": "20261226-japonya-kar-ucus",
@@ -237,6 +279,10 @@
   "kaynaklar": [
    "https://www.ekonomim.com/dunya/japonyada-kar-firtinasi-hava-ulasimini-vurdu-117-ucus-iptal-edildi-haberi-939999",
    "https://rayhaber.com/2026/12/japonya-new-chitose-havalimani-26-aralik-kar-gelen-ucuslar-askiya-alindi/"
+  ],
+  "foto_ara": [
+   "New Chitose Airport snow",
+   "New Chitose Airport"
   ]
  },
  {
@@ -256,6 +302,9 @@
   "kaynaklar": [
    "https://www.ensonhaber.com/2027-yilinda-milyonlari-ilgilendiren-yeni-duzenlemeler-h1594508",
    "https://www.superkanaltv.com/2027-issizlik-maasi-belli-oldu-en-dusuk-17-bin-55-tl-en-yuksek-34-bin-111-tl"
+  ],
+  "foto_ara": [
+   "Turkish lira banknotes"
   ]
  },
  {
@@ -275,6 +324,9 @@
   "kaynaklar": [
    "https://www.cnnturk.com/turkiye/van-muradiyede-deprem-nedeniyle-okullara-4-gun-ara-verildi-3513997",
    "https://www.evrensel.net/haber/6015704/van-in-muradiye-ilcesinde-egitime-4-gun-ara-verildi"
+  ],
+  "foto_ara": [
+   "Muradiye Van"
   ]
  },
  {
@@ -313,6 +365,9 @@
   "kaynaklar": [
    "https://www.turkgun.com/dunya/cadda-boko-haram-saldirisi-56-asker-hayatini-kaybetti-145-yarali/429712",
    "https://www.star.com.tr/dunya/son-zamanlarin-en-olumcul-catismasi-orta-afrikada-kanli-teror-saldirisi-56-asker-oldu-haber-2062520/"
+  ],
+  "foto_ara": [
+   "Chadian soldiers"
   ]
  },
  {
@@ -332,6 +387,9 @@
   "kaynaklar": [
    "https://www.haberler.com/spor/dunya-hizli-ve-yildirim-satranc-sampiyonasi-nda-20560456-haberi/",
    "https://www.ensondakika.com.tr/gundem-ozeti-26-aralik-2026/770170/"
+  ],
+  "foto_ara": [
+   "World Rapid Blitz Chess Championship"
   ]
  },
  {
@@ -351,7 +409,10 @@
    "buyuk": "700 TL",
    "kucuk": "dava açarken yatırılacak avans",
    "simge": "terazi"
-  }
+  },
+  "foto_ara": [
+   "Istanbul Courthouse"
+  ]
  },
  {
   "no": "20261226-agaclandirilan-tapulu-arazi",
@@ -370,6 +431,9 @@
    "buyuk": "Arazi takası",
    "kucuk": "ağaçlandırılan tapulu yere karşılık",
    "simge": "agac"
-  }
+  },
+  "foto_ara": [
+   "Turkey forest plantation"
+  ]
  }
 ]
