@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Yeni haberleri denetler ve akis.json dosyasına ekler. Kullanım: python3 ekle.py yeni.json"""
+import datetime as dt, json, re, sys
+from urllib.parse import urlparse
+
+KAT = ["Türkiye", "Dünya", "Siyaset", "Ekonomi", "Eğitim", "Sağlık", "Teknoloji", "Spor", "Yerel"]
+YASAK = ("trthaber.com", "trt.net.tr", "tbmm.gov.tr")
+bugun = dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date()
+yeni = json.load(open(sys.argv[1], encoding="utf-8"))
+akis = json.load(open("akis.json", encoding="utf-8"))
+yazilan = open("yazilanlar.txt", encoding="utf-8").read().splitlines()
+
+
+def kok(t):
+    t = t.lower().replace("i̇", "i")
+    return {w[:5] for w in re.findall(r"\w+", t) if len(w) > 3}
+
+
+def benzer(a, b):
+    a, b = kok(a), kok(b)
+    return len(a & b) / max(1, min(len(a), len(b)))
+
+
+site = lambda u: re.sub(r"^(www|m|amp)\.", "", (urlparse(u).hostname or "").lower())
+hata, nolar = [], {x["no"] for x in akis}
+for i, h in enumerate(yeni):
+    ad = f"{i + 1}. haber ({str(h.get('baslik'))[:45]})"
+    e = []
+    for k in ("no", "baslik", "ozet", "metin", "kategori", "olay_tarihi"):
+        if not isinstance(h.get(k), str) or not h[k].strip():
+            e.append(f"{k} boş")
+    if not e:
+        if not re.fullmatch(r"[a-z0-9-]{6,80}", h["no"]) or h["no"] in nolar:
+            e.append("no geçersiz ya da kullanılmış")
+        if not 20 <= len(h["baslik"]) <= 110: e.append("başlık 20-110 karakter olmalı")
+        if not 40 <= len(h["ozet"]) <= 260: e.append("özet 40-260 karakter olmalı")
+        if not 450 <= len(h["metin"]) <= 4500: e.append("metin 450-4500 karakter olmalı")
+        if h["kategori"] not in KAT: e.append("kategori listede yok")
+        if "—" in h["baslik"] + h["ozet"] + h["metin"]: e.append("uzun çizgi kullanma")
+        if re.search(r"https?://", h["metin"]): e.append("metinde adres olmaz")
+        try:
+            if not 0 <= (bugun - dt.date.fromisoformat(h["olay_tarihi"])).days <= 2: e.append("olay son 2 günde olmalı")
+        except ValueError:
+            e.append("olay_tarihi YYYY-AA-GG olmalı")
+        s = {site(u) for u in h.get("kaynaklar") or [] if isinstance(u, str) and u.startswith("http")}
+        if len(s) < 2: e.append("iki ayrı siteden kaynak gerekli")
+        if any(x.endswith(YASAK) for x in s): e.append("bu kaynak kullanılmaz")
+        es = next((b for b in yazilan if benzer(b, h["baslik"]) >= 0.6), None)
+        if es: e.append("bu haber yazılmış: " + es)
+        nolar.add(h["no"]); yazilan.append(h["baslik"])
+    if e: hata.append(ad + ": " + ", ".join(e))
+if hata:
+    print("EKLENMEDİ\n" + "\n".join(hata)); sys.exit(1)
+sinir = (bugun - dt.timedelta(days=4)).isoformat()
+akis = yeni + [x for x in akis if x["olay_tarihi"] >= sinir]
+json.dump(akis, open("akis.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+open("yazilanlar.txt", "w", encoding="utf-8").write("\n".join(yazilan[-400:]) + "\n")
+print(f"{len(yeni)} haber eklendi, akışta {len(akis)} haber var.")
