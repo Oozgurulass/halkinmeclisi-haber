@@ -31,13 +31,13 @@
    "basla": "12"
   },
   "gorsel_ai": {
-   "surum": 4,
+   "surum": 7,
    "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Kocaeli_Uluslararas%C4%B1_Kongre_Merkezi.jpg/1280px-Kocaeli_Uluslararas%C4%B1_Kongre_Merkezi.jpg",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Kocaeli_Uluslararas%C4%B1_Kongre_Merkezi.jpg",
-    "kim": "Ucandairebaskani",
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2011-06-07_Basketball_in_hoop_still_shot.jpg/1280px-2011-06-07_Basketball_in_hoop_still_shot.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:2011-06-07_Basketball_in_hoop_still_shot.jpg",
+    "kim": "Ildar Sagdejev",
     "lisans": "CC BY-SA 4.0",
-    "ne": "Kocaeli genel şehir veya kongre merkezi görünümü"
+    "ne": "Basketbol potası"
    },
    "video": null,
    "hazir": null
