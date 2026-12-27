@@ -1,5 +1,39 @@
 [
  {
+  "no": "20261227-mardin-nusaybin-de-evde-karbonmonoksit-zehirlenmesinden",
+  "baslik": "Mardin Nusaybin'de evde karbonmonoksit zehirlenmesinden 2 kişi öldü",
+  "ozet": "Mardin'in Nusaybin ilçesinde iki akraba evlerinde ölü bulundu. Yapılan ilk incelemelerde ölümlerin karbonmonoksit gazından kaynaklandığı belirlendi.",
+  "metin": "Mardin ilinin Nusaybin ilçesinde acı bir olay yaşandı. Akşam saatlerinde Yenituran Mahallesi'ndeki bir konutta meydana gelen olayda, iki kişinin cansız bedenine ulaşıldı.\n\nAlınan bilgilere göre, 85 yaşındaki bir kişi ile 26 yaşındaki akrabasından bir süredir haber alamayan yakınları endişelenerek adrese gitti. Eve giren yakınları, iki kişiyi de hareketsiz şekilde yatarken buldu.\n\nDurumun bildirilmesi üzerine olay yerine sağlık, itfaiye ve polis ekipleri yönlendirildi. Ekiplerin adreste gerçekleştirdiği ilk incelemeler neticesinde, kişilerin karbonmonoksit gazından zehirlenerek hayatını kaybettiği tespit edildi.\n\nCenazeler, kesin ölüm nedenlerinin saptanabilmesi amacıyla otopsi işlemleri için morga kaldırıldı. Yetkililer olayla ilgili soruşturma başlatıldığını bildirdi.",
+  "kategori": "Türkiye",
+  "il": "Mardin",
+  "olay_tarihi": "2026-12-27",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "KARBONMONOKSİT",
+   "kucuk": "Olay yerinde ekiplerin inceleme çalışmalar",
+   "simge": "ev"
+  },
+  "kaynaklar": [
+   "https://www.cnnturk.com/yerel-haberler/mardin/nusaybinde-karbonmonoksit-gazindan-zehirlenen-2-kisi-oldu-3514386",
+   "https://www.sozcu.com.tr/karbonmonoksit-gazindan-zehirlenen-2-kisi-oldu-p394162",
+   "https://www.cumhuriyet.com.tr/turkiye/karbonmonoksit-gazindan-zehirlenen-2-kisi-hayatini-kaybetti-2568520"
+  ],
+  "kaynak_adlari": [
+   "CNN TÜRK",
+   "Sözcü",
+   "Cumhuriyet"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Mardin'den acı bir haber var. Nusaybin ilçesinde evlerinde hareketsiz bulunan iki kişi hayatını kaybetti.",
+   "anlatim": "Mardin'in Nusaybin ilçesine bağlı Yenituran Mahallesi'ndeki bir evde dünürlerinden haber alamayan yakınları durumu fark etti. Eve giren yakınların ihbarıyla adrese çok sayıda ekip sevk edildi. İlk incelemelerde, iki kişinin karbonmonoksit gazı nedeniyle yaşamını yitirdiği belirlendi.",
+   "kapanis": "Olayla ilgili soruşturma devam ediyor.",
+   "gecis": "Gelişmeleri aktarmaya devam edeceğiz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20261227-uluslararasi-uzay-istasyonu-nda-sogutma-arizasi-icin-ik",
   "baslik": "Uluslararası Uzay İstasyonu'nda soğutma arızası için ikinci uzay yürüyüşü",
   "ozet": "İstasyonun soğutma sistemindeki arızayı gidermek için iki astronot yeniden dışarı çıktı. Çalışmaların tamamlanması için 29 Aralık'ta yeni bir yürüyüş planlanabileceği bildirildi.",
