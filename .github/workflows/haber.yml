@@ -1,7 +1,7 @@
 name: Haber botu
 on:
   schedule:
-    - cron: "11,41 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,7 +25,14 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 haber.py
+      - name: Yapay zekâ görselleri seçsin
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 gorsel.py
       - name: Siteye gönder
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
