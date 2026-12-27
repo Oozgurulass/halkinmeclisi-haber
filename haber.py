@@ -2,13 +2,13 @@
 """Haber botu. GitHub'da kendiliğinden çalışır (.github/workflows/haber.yml), kimseden izin beklemez.
 1. Resmî haber kanallarının YouTube'a yeni koyduğu videoları okur.
 2. En az iki ayrı kanalın verdiği olayı seçer. Magazin, burç, bahis, tartışma programı ve reklam alınmaz.
-3. Yapay zekâ videoları izler: gerçek olay görüntüsü mü, eski mi, yayına uygun mu? Uygun videosu olmayan haber atlanır.
+3. Yapay zekâ videoları bilgi almak için izler. Kanalların videosu sitede gösterilmez (site sahibinin kararı, 27.12.2026).
 4. Haberi kendi cümleleriyle yazar, ikinci bir istekle videolardaki bilgilere göre denetler, ekle.py ile akis.json dosyasına koyar.
-Video indirilmez, sitede YouTube'un resmî oynatıcısıyla açılır."""
+Haberin resmini ve videosunu gorsel.py seçer."""
 import datetime as dt, json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
-EN_COK = int(os.environ.get("EN_COK") or 2)
+EN_COK = int(os.environ.get("EN_COK") or 3)
 SAKLA = os.environ.get("SAKLA") or "/tmp/hm/videolar.json"
 MODELLER = [m for m in (os.environ.get("HABER_MODEL"), "gemini-3.5-flash-lite", "gemini-3.7-flash", "gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.8-flash") if m]
 KANAL = {"NTV": "UC9TDTjbOjFB9jADmPhSAPsw", "CNN TÜRK": "UCV6zcRug6Hqp1UX_FdyUeBg", "Habertürk": "UCn6dNfiRE_Xunu7iMyvD7AA", "Sözcü": "UCOulx_rep5O4i9y6AyDqVvw", "TRT Haber": "UCBgTP2LOFVPmq15W-RH-WXA",
@@ -52,21 +52,23 @@ def videolar():
     return {k: x for k, x in v.items() if not re.search(MAGAZIN, kucult(x["baslik"]))}
 
 
-def gemini(istek, video=None):
+def gemini(istek, video=None, ekler=None):
     """Google'a sorar, JSON cevap döner. Modelin günlük ücretsiz hakkı bitince sıradaki modele geçer."""
     istek += "\n\nYalnız geçerli bir JSON nesnesi döndür, başka hiçbir şey yazma."
     kok = "https://generativelanguage.googleapis.com/v1beta/"
     son = ""
     for m in list(MODELLER):
         for i in range(2):
-            if video:  # ilk iki buçuk dakika, düşük çözünürlük: hızlı ve ücretsiz hakka uygun
+            if ekler:  # resim ya da kısa video dosyaları: gözle denetim
+                u, g = f"{kok}models/{m}:generateContent", {"contents": [{"role": "user", "parts": ekler + [{"text": istek}]}], "generationConfig": {"mediaResolution": "MEDIA_RESOLUTION_LOW"}}
+            elif video:  # ilk iki buçuk dakika, düşük çözünürlük: hızlı ve ücretsiz hakka uygun
                 u, g = f"{kok}models/{m}:generateContent", {"contents": [{"role": "user", "parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + video}, "videoMetadata": {"startOffset": "0s", "endOffset": "150s"}}, {"text": istek}]}], "generationConfig": {"mediaResolution": "MEDIA_RESOLUTION_LOW"}}
             else:
                 u, g = kok + "interactions", {"model": m, "input": [{"type": "text", "text": istek}]}
             r = urllib.request.Request(u, json.dumps(g).encode(), {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
             try:
                 c = json.load(urllib.request.urlopen(r, timeout=100))
-                t = "".join(x.get("text", "") for x in c["candidates"][0]["content"]["parts"] if not x.get("thought")) if video else "".join(x.get("text", "") for s in c["steps"] if s.get("type") == "model_output" for x in s["content"] if x.get("type") == "text")
+                t = "".join(x.get("text", "") for x in c["candidates"][0]["content"]["parts"] if not x.get("thought")) if video or ekler else "".join(x.get("text", "") for s in c["steps"] if s.get("type") == "model_output" for x in s["content"] if x.get("type") == "text")
                 return json.loads(t[t.index("{") : t.rindex("}") + 1], strict=False)
             except urllib.error.HTTPError as e:
                 son = f"{m} {e.code}: " + re.sub(r"\s+", " ", e.read().decode("utf-8", "replace"))[:200]
@@ -209,7 +211,7 @@ def ekle(h):
 
 
 def hazirla(nolar, v):
-    """Olayın videolarını izler; en az iki kanaldan bilgi ve en az bir uygun gerçek görüntü yoksa boş döner."""
+    """Olayın videolarını izler; en az iki kanaldan bilgi yoksa boş döner."""
     kaynak, iyi = [], []
     for no in nolar[:6]:
         if v[no]["kanal"] in {x["kanal"] for x in kaynak} and (iyi or len({v[k]["kanal"] for k in nolar}) > len(kaynak) + 1):
@@ -222,13 +224,13 @@ def hazirla(nolar, v):
             print("  izlenemedi:", v[no]["kanal"], str(e)[:140]); continue
         uygun = z.get("gercek_goruntu") is True and z.get("eski") is False and z.get("uygunsuz") is False and z.get("kanal_yuzu") is False and float(z.get("kalite") or 0) >= 5
         print(f"  {v[no]['kanal']}: {'uygun' if uygun else 'elendi'}, {str(z.get('sebep'))[:110]}", flush=True)
-        if len(str(z.get("dokum") or "")) >= 200:
+        if len(str(z.get("dokum") or "")) >= 200 and z.get("eski") is not True:
             kaynak.append({**v[no], "no": no, "dokum": str(z["dokum"])[:5000]})
         if uygun:
             iyi.append((float(z["kalite"]), no)); v[no]["basla"] = int(float(z.get("basla") or 0))
-        if iyi and len({x["kanal"] for x in kaynak}) >= 2:
+        if len({x["kanal"] for x in kaynak}) >= 2:
             break
-    return (kaynak, max(iyi)[1]) if iyi and len({x["kanal"] for x in kaynak}) >= 2 else (None, None)
+    return (kaynak, max(iyi)[1] if iyi else kaynak[0]["no"]) if len({x["kanal"] for x in kaynak}) >= 2 else (None, None)
 
 
 def main():
@@ -249,7 +251,7 @@ def main():
                 print("  bu olay yazılmış, atlandı"); continue
             kaynak, video = hazirla(nolar, v)
             if not video:
-                print("  uygun gerçek görüntü yok, atlandı"); continue
+                print("  iki kanaldan bilgi alınamadı, atlandı"); continue
             uyari = ""
             for _ in range(2):
                 h, metin = yazdir(kaynak, uyari)
