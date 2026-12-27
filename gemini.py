@@ -8,16 +8,43 @@ import datetime as dt
 
 SURUM, SES, MODEL = 3, "Kore", os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash-tts"
 TARZ = "Professional Turkish national TV news anchor, native Istanbul accent. Serious, confident and natural, brisk even pace, clear emphasis on key facts, varied intonation. Long pause between stories. Not robotic, not dramatic."
-GRUP = 6  # bir istekte okunan haber: ücretsiz hak istek sayısıyla sınırlı olduğu için haberler birlikte okutulur
+GRUP = 8  # bir istekte okunan haber: ücretsiz hak istek sayısıyla sınırlı olduğu için haberler birlikte okutulur
 
 
 class HakBitti(Exception):
     pass
 
 
+_modeller = None
+
+
+def modeller():
+    """Aynı sesi (Kore) okuyabilen Google modelleri. Her modelin günlük ücretsiz hakkı ayrıdır; birinin hakkı bitince sıradaki denenir."""
+    global _modeller
+    if _modeller is None:
+        _modeller = [MODEL]
+        try:
+            r = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000", headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+            l = [m["name"].split("/")[-1] for m in json.load(urllib.request.urlopen(r, timeout=30)).get("models", [])]
+            _modeller += sorted((m for m in l if "tts" in m and m != MODEL), key=lambda m: ("flash" not in m, [-int(x) for x in re.findall(r"\d+", m)[:2]]))
+        except (OSError, ValueError, KeyError) as e:
+            print("Model listesi alınamadı:", e)
+        print("Ses modelleri:", ", ".join(_modeller), flush=True)
+    return _modeller
+
+
 def iste(metin):
-    """Google'dan ses ister, (dalga, örnek hızı) döner."""
-    govde = {"model": MODEL, "input": [{"type": "user_input", "content": [{"type": "text", "text": metin, "annotations": [{"type": "speech_metadata", "style": TARZ}]}]}],
+    """Google'dan ses ister, (dalga, örnek hızı) döner. Hakkı biten ya da çalışmayan model listeden düşer."""
+    while modeller():
+        try:
+            return tek_iste(metin, modeller()[0])
+        except (HakBitti, RuntimeError, OSError) as e:
+            print(f"{_modeller.pop(0)} kullanılamadı:", str(e)[:260], flush=True)
+    raise HakBitti("hiçbir modelde hak kalmadı")
+
+
+def tek_iste(metin, model):
+    govde = {"model": model, "input": [{"type": "user_input", "content": [{"type": "text", "text": metin, "annotations": [{"type": "speech_metadata", "style": TARZ}]}]}],
              "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": SES}]}}
     r = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", json.dumps(govde).encode(), {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
     for deneme in range(3):
@@ -134,19 +161,23 @@ if __name__ == "__main__":
     kayit = json.load(open("ses.json", encoding="utf-8"))
     var = {k["anahtar"] for k in kayit if k.get("surum", 0) >= SURUM}
     haberler = json.load(open("akis.json", encoding="utf-8"))
-    is_ = [(anahtar(h), h["baslik"], [h["baslik"].strip(), *cumleler(h["ozet"])]) for h in haberler]
-    # Haber videosu oynarken okunan ayrıntılı anlatım, özetin yanında ayrı bir ses olarak hazırlanır.
-    is_ += [(anahtar({"baslik": h["baslik"], "ozet": h["yayin"]["anlatim"]}), h["baslik"], cumleler(h["yayin"]["anlatim"])) for h in haberler if (h.get("yayin") or {}).get("anlatim")]
+    # Haberin özeti ile ayrıntılı anlatımı art arda gelir ki ikisini aynı ses okusun.
+    is_ = []
+    for h in haberler:
+        is_.append((anahtar(h), h["baslik"], [h["baslik"].strip(), *cumleler(h["ozet"])]))
+        if (h.get("yayin") or {}).get("anlatim"):
+            is_.append((anahtar({"baslik": h["baslik"], "ozet": h["yayin"]["anlatim"]}), h["baslik"], cumleler(h["yayin"]["anlatim"])))
     akis = {a for a, _, _ in is_}
     dun = (simdi.date() - dt.timedelta(days=1)).isoformat()
     is_ += [(k["anahtar"], k["baslik"], [x[2] for x in k["alt"]]) for k in reversed(kayit) if k["anahtar"] not in akis and k["tarih"] >= dun and k.get("alt")]
     is_ = [x for x in is_ if x[0] not in var][:24]
     n = 0
-    # Hak boşa gitmesin: doğal ses, grup dolunca ya da üç saatlik turda istenir. Beklerken haberi yedek ses okur.
-    if os.environ.get("GEMINI_API_KEY") and (len(is_) >= GRUP or os.environ.get("GITHUB_EVENT_NAME") == "schedule"):
+    # Günde 10 istek hakkı var. Boşa gitmesin diye doğal ses yalnız dolu grupla istenir, üç saatlik turda yarım grup da olur. Beklerken haberi yedek ses okur.
+    en_az = GRUP // 2 if os.environ.get("GITHUB_EVENT_NAME") == "schedule" else GRUP
+    if os.environ.get("GEMINI_API_KEY") and len(is_) >= en_az:
         try:
             for i in range(0, len(is_), GRUP):
-                if i and len(is_) - i < GRUP and os.environ.get("GITHUB_EVENT_NAME") != "schedule":
+                if len(is_) - i < en_az:
                     break
                 n += oku(is_[i : i + GRUP])
         except HakBitti as e:
