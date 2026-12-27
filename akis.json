@@ -75,7 +75,7 @@
    "basla": "12"
   },
   "gorsel_ai": {
-   "surum": 4,
+   "surum": 6,
    "resim": {
     "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/1280px-Knesset_front_side_-_2022.jpg",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
@@ -83,12 +83,7 @@
     "lisans": "CC BY-SA 4.0",
     "ne": "İsrail Meclis Binası (Knesset)"
    },
-   "video": {
-    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/31/%D7%94%D7%96%D7%94%D7%A8%D7%AA_%D7%9E%D7%9B%D7%AA%D7%96%D7%99%D7%AA.webm/%D7%94%D7%96%D7%94%D7%A8%D7%AA_%D7%9E%D7%9B%D7%AA%D7%96%D7%99%D7%AA.webm.480p.vp9.webm",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%96%D7%94%D7%A8%D7%AA_%D7%9E%D7%9B%D7%AA%D7%96%D7%99%D7%AA.webm",
-    "kim": "יורם שורק",
-    "lisans": "CC0"
-   },
+   "video": null,
    "hazir": null
   }
  },
