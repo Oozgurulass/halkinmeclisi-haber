@@ -4,7 +4,7 @@
 set -u
 git config user.name "Haber botu"; git config user.email "haber-botu@users.noreply.github.com"
 gonder() {
-  git add akis.json yazilanlar.txt
+  git add akis.json yazilanlar.txt rakamlar.json
   git diff --cached --quiet && { echo "Yeni bir şey yok."; return 0; }
   git commit -q -m "Haberler: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
   for i in 1 2 3 4 5; do
@@ -19,6 +19,7 @@ for t in 1 2 3 4 5; do
   git fetch -q origin main && git reset -q --hard origin/main
   python3 haber.py && gonder   # haber önce yayına çıkar, görseli arkadan gelir
   python3 gorsel.py && gonder
+  [ "$t" -eq 1 ] && python3 rakam_oto.py && gonder   # kira oranı ayda bir
   [ "$t" -lt 5 ] && sleep 720
 done
 exit 0
