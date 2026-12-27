@@ -1,5 +1,37 @@
 [
  {
+  "no": "20261227-balikcilarin-agina-takilan-yavru-akdeniz-foku-kurtarild",
+  "baslik": "Balıkçıların ağına takılan yavru Akdeniz foku kurtarıldı",
+  "ozet": "Aydın'ın Didim açıklarında balık avına çıkan teknenin ağına yavru bir Akdeniz foku takıldı. Sevimli misafir, balıkçıların yardımıyla tekrar denize bırakıldı.",
+  "metin": "Aydın'ın Didim açıklarında denize açılan balıkçılar av sırasında balık sürüsüne ağ attı. Balık sürüsünü takip eden yavru bir Akdeniz foku da atılan ağa takıldı. Durumu fark eden balıkçılar teknede kısa süreli şaşkınlık yaşadı. Balıkçılardan biri fok balığına \"Tombişim, gel buraya\" diyerek sevgi gösterisinde bulundu.\n\nBalıkçılar daha sonra fokun etrafındaki ağı ve balıkları temizleyerek hayvanı kurtarmaya çalıştı. Duyarlı balıkçıların desteğiyle yavru fok balığı teknenin kenarından kayarak yeniden denize bırakıldı ve gözden kayboldu.",
+  "kategori": "Yerel",
+  "il": "Aydın",
+  "olay_tarihi": "2026-12-27",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "FOK",
+   "kucuk": "Ağa takılan yavru Akdeniz foku",
+   "simge": "megafon"
+  },
+  "kaynaklar": [
+   "https://www.youtube.com/watch?v=0dqoeAMic54",
+   "https://www.youtube.com/watch?v=dQiqlgwtTAk"
+  ],
+  "kaynak_adlari": [
+   "Sözcü",
+   "Habertürk"
+  ],
+  "video": "https://www.youtube.com/watch?v=0dqoeAMic54",
+  "yayin": {
+   "anons": "Balık avı için denize açılan teknenin ağına sürpriz bir misafir takıldı. Yavru Akdeniz fokunun kurtarılma anları kameralara yansıdı.",
+   "anlatim": "Aydın'ın Didim açıklarında balıkçılar av sırasında attıkları ağda yavru bir Akdeniz foku buldu. Teknede şaşkınlık yaratan olayda balıkçılar hemen yardıma koştu. Yavru fok balığı ağlardan ve balıklardan temizlenerek denize yönlendirildi. Hayvan teknenin kenarından kayarak özgürlüğüne kavuştu.",
+   "kapanis": "Doğanın bu güzel anı izleyenlerin içini ısıttı.",
+   "gecis": "Haberlerimize devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20261227-istanbul-pendik-te-apartmanda-siddetli-patlama-5-yarali",
   "baslik": "İstanbul Pendik'te Apartmanda Şiddetli Patlama: 5 Yaralı",
   "ozet": "İstanbul'un Pendik ilçesindeki 5 katlı bir apartmanda meydana gelen patlama sonucu binanın bir kısmı çöktü. Olayda biri ağır 5 kişi yaralanırken, ilk belirlemelere göre patlamanın doğal gaz kaynaklı olduğu düşünülüyor.",
