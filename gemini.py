@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Haberleri Google Gemini'nin doğal kadın sesiyle okutur. GitHub'da kendiliğinden çalışır (.github/workflows/seslendir.yml).
-Anahtar depoda durmaz, GitHub'ın gizli ayarındadır (GEMINI_API_KEY). Anahtar yoksa ya da günlük ücretsiz hak bittiyse haber ses.py sesiyle kalır."""
+Anahtar depoda durmaz, GitHub'ın gizli ayarındadır (GEMINI_API_KEY). Günlük ücretsiz hak 10 istektir. Hak bittiyse haber sessiz kalmaz: ses.py sesiyle hemen okunur, hak yenilenince doğal sesle değiştirilir."""
 import base64, io, json, os, re, subprocess, sys, time, urllib.error, urllib.request, wave
 import numpy as np
 from ses import anahtar, cumleler, okunus, simdi, sinirlar, sozluk
@@ -26,7 +26,7 @@ def iste(metin):
             break
         except urllib.error.HTTPError as e:
             yazi = e.read().decode("utf-8", "replace")[:400]
-            if e.code == 429 and deneme == 2:
+            if e.code == 429 and (deneme == 2 or "per day" in yazi):
                 raise HakBitti(yazi)
             if e.code not in (429, 500, 502, 503, 504) or deneme == 2:
                 raise RuntimeError(f"Google {e.code}: {yazi}")
@@ -81,10 +81,10 @@ def kaydet(y, sr, okunan, gosterilen, yol):
     return round(len(y) / sr, 1), alt
 
 
-def yaz(a, baslik, sure, alt, motor="gemini"):
+def yaz(a, baslik, sure, alt, motor="gemini", surum=SURUM):
     """ses.json içine haberin yeni sesini koyar."""
     l = [k for k in json.load(open("ses.json", encoding="utf-8")) if k["anahtar"] != a]
-    l.append({"anahtar": a, "baslik": baslik, "sure": sure, "spiker": "ana", "surum": SURUM, "motor": motor, "tarih": simdi.date().isoformat(), "alt": alt})
+    l.append({"anahtar": a, "baslik": baslik, "sure": sure, "spiker": "ana", "surum": surum, "motor": motor, "tarih": simdi.date().isoformat(), "alt": alt})
     json.dump(l, open("ses.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
 
@@ -113,9 +113,24 @@ def oku(grup):
     return n
 
 
+def yedek(is_, en_cok=12):
+    """Doğal sesin yetişemediği haberleri ses.py modeliyle okur. Sürümü düşük yazılır ki doğal ses gelince yerini alsın."""
+    if not is_:
+        return 0
+    import ses
+    ses.DENEME = 3
+    m, n = ses.model(), 0
+    for a, b, p in is_[:en_cok]:
+        try:
+            sure, alt = ses.oku(m, [(c, False) for c in p], "ana", f"ses/{a}.mp3")
+            yaz(a, b, sure, alt, "yedek", 2); n += 1
+            print("yedek sesle okundu:", b[:70], flush=True)
+        except Exception as e:  # bir haber okunamazsa ötekiler beklemesin
+            print("OLMADI:", e, b[:60])
+    return n
+
+
 if __name__ == "__main__":
-    if not os.environ.get("GEMINI_API_KEY"):
-        print("GEMINI_API_KEY eklenmemiş. Haberler yedek sesle kalır."); sys.exit(0)
     kayit = json.load(open("ses.json", encoding="utf-8"))
     var = {k["anahtar"] for k in kayit if k.get("surum", 0) >= SURUM}
     haberler = json.load(open("akis.json", encoding="utf-8"))
@@ -127,9 +142,17 @@ if __name__ == "__main__":
     is_ += [(k["anahtar"], k["baslik"], [x[2] for x in k["alt"]]) for k in reversed(kayit) if k["anahtar"] not in akis and k["tarih"] >= dun and k.get("alt")]
     is_ = [x for x in is_ if x[0] not in var][:24]
     n = 0
-    try:
-        for i in range(0, len(is_), GRUP):
-            n += oku(is_[i : i + GRUP])
-    except HakBitti as e:
-        print("Bugünkü ücretsiz hak bitti, kalan haberler sonra okunur.", e)
-    print(f"{n} haber okundu, {len(is_) - n} haber kaldı.")
+    # Hak boşa gitmesin: doğal ses, grup dolunca ya da üç saatlik turda istenir. Beklerken haberi yedek ses okur.
+    if os.environ.get("GEMINI_API_KEY") and (len(is_) >= GRUP or os.environ.get("GITHUB_EVENT_NAME") == "schedule"):
+        try:
+            for i in range(0, len(is_), GRUP):
+                if i and len(is_) - i < GRUP and os.environ.get("GITHUB_EVENT_NAME") != "schedule":
+                    break
+                n += oku(is_[i : i + GRUP])
+        except HakBitti as e:
+            print("Bugünkü ücretsiz hak bitti.", e)
+        except (RuntimeError, OSError) as e:
+            print("Doğal ses alınamadı:", e)
+    sesli = {k["anahtar"] for k in json.load(open("ses.json", encoding="utf-8")) if k.get("surum", 0) >= 2}
+    y = yedek([x for x in is_ if x[0] in akis and x[0] not in sesli])
+    print(f"{n} haber doğal sesle, {y} haber yedek sesle okundu.")
