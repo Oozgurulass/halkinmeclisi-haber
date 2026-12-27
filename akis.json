@@ -123,8 +123,14 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/The_statue_of_Mehmet_Akif_Ersoy.jpg/1280px-The_statue_of_Mehmet_Akif_Ersoy.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:The_statue_of_Mehmet_Akif_Ersoy.jpg",
+    "kim": "Abdul Rahman Abdul Kudus",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Mehmet Akif Ersoy heykeli, müze evi"
+   },
    "video": null,
    "hazir": null
   }
@@ -205,8 +211,14 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Konya_City_View.jpg/1280px-Konya_City_View.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Konya_City_View.jpg",
+    "kim": "Roarting",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Konya’dan genel görünüm"
+   },
    "video": null,
    "hazir": null
   }
@@ -325,13 +337,13 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
+   "surum": 5,
    "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Derebucak%27ta_leylekler_bacada_-_panoramio.jpg/1280px-Derebucak%27ta_leylekler_bacada_-_panoramio.jpg",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Derebucak%27ta_leylekler_bacada_-_panoramio.jpg",
-    "kim": "abdullah ünlü",
-    "lisans": "CC BY-SA 3.0",
-    "ne": "Derebucak'ta leylekler yuvası"
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/22.01.2012_Konya%27da_K%C4%B1%C5%9F_-_panoramio.jpg/1280px-22.01.2012_Konya%27da_K%C4%B1%C5%9F_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:22.01.2012_Konya%27da_K%C4%B1%C5%9F_-_panoramio.jpg",
+    "kim": "Hüseyin Öcal",
+    "lisans": "CC BY 3.0",
+    "ne": "Konya’da kar altındaki binalar, arşiv"
    },
    "video": null,
    "hazir": null
@@ -371,8 +383,14 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/PortSudan_center_harbour.jpg/1280px-PortSudan_center_harbour.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:PortSudan_center_harbour.jpg",
+    "kim": "Bertramz",
+    "lisans": "CC BY 3.0",
+    "ne": "Sudan’ın doğusundaki Port Sudan limanı"
+   },
    "video": null,
    "hazir": null
   }
