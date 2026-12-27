@@ -31,6 +31,18 @@
    "kapanis": "Olayla ilgili soruşturma devam ediyor.",
    "gecis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Eski_Mardin_8.jpg/1280px-Eski_Mardin_8.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Eski_Mardin_8.jpg",
+    "kim": "Hamdigumus",
+    "lisans": "CC0",
+    "ne": "Mardin tarihi sokak ve evleri"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
