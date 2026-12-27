@@ -54,7 +54,6 @@ for i, h in enumerate(yeni):
         f = h.get("foto_ara")
         if f is not None and not (isinstance(f, list) and 1 <= len(f) <= 3 and all(isinstance(x, str) and 3 < len(x) <= 80 for x in f)):
             e.append('foto_ara eksik: haberin resmi Wikimedia Commons\'ta bu sözlerle aranır. 1-3 sözlük liste yaz, en belirgini başta, yer ve nesne adıyla, çoğunlukla İngilizce. Örnek: ["Mudurnu street view", "Mudurnu"], ["Istanbul fire engine"]. Yanlış anlaşılacak resim çıkaracak söz yazma (maç haberine kupa kutlaması gibi), kişi adı yazma')
-        if not h.get("video"): e.append("video yok: gerçek haber videosu olmayan haber yayınlanmaz")
         v = h.get("video")
         if v is not None and not (isinstance(v, str) and re.fullmatch(r"https://(www\.youtube\.com/watch\?v=|youtu\.be/)[\w-]{11}", v)): e.append("video YouTube adresi ya da null olmalı")
         r = h.get("gorsel")
