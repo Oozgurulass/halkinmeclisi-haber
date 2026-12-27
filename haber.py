@@ -54,16 +54,19 @@ def videolar():
 
 def gemini(istek, video=None):
     """Google'a sorar, JSON cevap döner. Modelin günlük ücretsiz hakkı bitince sıradaki modele geçer."""
-    g = [{"type": "text", "text": istek + "\n\nYalnız geçerli bir JSON nesnesi döndür, başka hiçbir şey yazma."}]
-    if video:
-        g.append({"type": "video", "uri": "https://www.youtube.com/watch?v=" + video})
+    istek += "\n\nYalnız geçerli bir JSON nesnesi döndür, başka hiçbir şey yazma."
+    kok = "https://generativelanguage.googleapis.com/v1beta/"
     son = ""
     for m in list(MODELLER):
         for i in range(2):
-            r = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", json.dumps({"model": m, "input": g}).encode(), {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+            if video:  # ilk iki buçuk dakika, düşük çözünürlük: hızlı ve ücretsiz hakka uygun
+                u, g = f"{kok}models/{m}:generateContent", {"contents": [{"role": "user", "parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + video}, "videoMetadata": {"startOffset": "0s", "endOffset": "150s"}}, {"text": istek}]}], "generationConfig": {"mediaResolution": "MEDIA_RESOLUTION_LOW"}}
+            else:
+                u, g = kok + "interactions", {"model": m, "input": [{"type": "text", "text": istek}]}
+            r = urllib.request.Request(u, json.dumps(g).encode(), {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
             try:
-                c = json.load(urllib.request.urlopen(r, timeout=300))
-                t = "".join(x.get("text", "") for s in c["steps"] if s.get("type") == "model_output" for x in s["content"] if x.get("type") == "text")
+                c = json.load(urllib.request.urlopen(r, timeout=100))
+                t = "".join(x.get("text", "") for x in c["candidates"][0]["content"]["parts"] if not x.get("thought")) if video else "".join(x.get("text", "") for s in c["steps"] if s.get("type") == "model_output" for x in s["content"] if x.get("type") == "text")
                 return json.loads(t[t.index("{") : t.rindex("}") + 1], strict=False)
             except urllib.error.HTTPError as e:
                 son = f"{m} {e.code}: " + re.sub(r"\s+", " ", e.read().decode("utf-8", "replace"))[:200]
@@ -71,11 +74,15 @@ def gemini(istek, video=None):
                     raise ValueError(son)
                 if e.code >= 500 and i == 0:
                     time.sleep(20); continue
-            except (ValueError, KeyError, OSError) as e:
+            except TimeoutError:
+                son = f"{m}: 100 saniyede cevap gelmedi"
+                if video:
+                    raise ValueError(son)
+            except (ValueError, KeyError, IndexError, OSError) as e:
                 son = f"{m}: {type(e).__name__} {str(e)[:80]}"
                 if i == 0:
                     continue
-            print("  Gemini:", son)
+            print("  Gemini:", son, flush=True)
             MODELLER.remove(m)
             break
     raise HakBitti(son)
