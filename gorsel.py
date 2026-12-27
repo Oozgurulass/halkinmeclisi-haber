@@ -12,11 +12,11 @@ from haber import HakBitti, gemini, simdi
 # Göze dayalı seçimde önce güçlü modeller denenir.
 haber.MODELLER.sort(key=lambda m: "lite" in m)
 
-EN_COK = int(os.environ.get("GORSEL_COK") or 8)
+EN_COK = int(os.environ.get("GORSEL_COK") or 5)
 SURUM = 4
 AJAN = {"User-Agent": "HalkinMeclisiHaber/1.0 (https://www.halkinmeclisi.com.tr)"}
 LISANS = re.compile(r"^(CC0|CC BY(-SA)? [1-4]\.0|Public domain)$", re.I)
-KOTU = re.compile(r"\b(map|harita|logo|flag|bayrak|coat of arms|diagram|chart|graph|screenshot|poster|stamp|animation|1[89]\d\d)\b", re.I)
+KOTU = re.compile(r"\b(map|location|locator|konum|harita|specimen|logo|flag|bayrak|coat of arms|diagram|chart|graph|screenshot|poster|stamp|animation|1[89]\d\d)\b", re.I)
 # Sitede hazır duran, elle denetlenmiş videolar (app/Support/Klip.php).
 HAZIR = {}
 
@@ -48,7 +48,7 @@ def ara(soz, video):
             if i.get("width", 0) < 1000 or o < 1.6 or not 6 <= (i.get("duration") or 0) <= 75 or len(t) < 2:
                 continue
             a |= {"kucuk": t["240p"], "video": t["480p"], "sure": round(i["duration"])}
-        elif i.get("mime") not in ("image/jpeg", "image/png"):
+        elif i.get("mime") != "image/jpeg":
             continue
         s.append(a)
     return s
