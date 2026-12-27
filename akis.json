@@ -125,10 +125,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Bodrum_Castle_%282017%29.jpg/1280px-Bodrum_Castle_%282017%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Bodrum_Castle_(2017).jpg",
+    "kim": "Serhio Magpie",
+    "lisans": "CC BY 4.0",
+    "ne": "Bodrum Kalesi ve limanı"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
