@@ -31,13 +31,13 @@
    "basla": "31"
   },
   "gorsel_ai": {
-   "surum": 4,
+   "surum": 5,
    "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/ISS036-E-4074_-_View_of_Cuba--Coast_of_Guant%C3%A1namo_Province.jpg/1280px-ISS036-E-4074_-_View_of_Cuba--Coast_of_Guant%C3%A1namo_Province.jpg",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS036-E-4074_-_View_of_Cuba--Coast_of_Guant%C3%A1namo_Province.jpg",
-    "kim": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Sp",
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Navy_070404-N-5459S-046_The_guided_missile_destroyer_USS_Carney_%28DDG_64%29_underway_in_the_Caribbean_during_a_training_exercise.jpg/1280px-US_Navy_070404-N-5459S-046_The_guided_missile_destroyer_USS_Carney_%28DDG_64%29_underway_in_the_Caribbean_during_a_training_exercise.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:US_Navy_070404-N-5459S-046_The_guided_missile_destroyer_USS_Carney_%28DDG_64%29_underway_in_the_Caribbean_during_a_training_exercise.jpg",
+    "kim": "U.S. Navy",
     "lisans": "Public domain",
-    "ne": "Guantanamo bölgesi ve Küba kıyılarının uzaydan görünümü"
+    "ne": "ABD donanmasına ait bir muhrip"
    },
    "video": null,
    "hazir": null
@@ -124,13 +124,13 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
+   "surum": 5,
    "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Alt%C4%B1nkum%2C_Didim%2C_Turkey%2C_shoreline.jpg/1280px-Alt%C4%B1nkum%2C_Didim%2C_Turkey%2C_shoreline.jpg",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Alt%C4%B1nkum,_Didim,_Turkey,_shoreline.jpg",
-    "kim": "Frunze103",
-    "lisans": "CC0",
-    "ne": "Didim Altınkum kıyısı ve deniz görüntüsü"
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Young_monk_seal.jpg/1280px-Young_monk_seal.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Young_monk_seal.jpg",
+    "kim": "Wanax01",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Yavru Akdeniz foku"
    },
    "video": null,
    "hazir": null
@@ -212,8 +212,14 @@
    "basla": "17"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Wateroverlast_Side.JPG/1280px-Wateroverlast_Side.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Wateroverlast_Side.JPG",
+    "kim": "Erik1980",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Antalya Side'de su baskını"
+   },
    "video": null,
    "hazir": null
   }
@@ -246,8 +252,14 @@
    "anlatim": "Tutuklu bulunan dört kişi 25 Aralık Cuma günü şartlı olarak serbest bırakıldı. İki kişi hakkında ev hapsi, iki kişi hakkında yurt dışına çıkış yasağı kararı verildi. Tahliye kararı, soruşturmanın bittiği anlamına gelmiyor. Soruşturma yaklaşık 456 bin yatırımcıyı ilgilendiriyor. Kapatılan fonlardaki varlıklar satıldıkça, kalan ödemeler yatırımcılara dağıtılacak."
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%C4%B0stanbul_Adalet_Saray%C4%B1_%28%C3%87a%C4%9Flayan%29.jpg/1280px-%C4%B0stanbul_Adalet_Saray%C4%B1_%28%C3%87a%C4%9Flayan%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Adalet_Saray%C4%B1_%28%C3%87a%C4%9Flayan%29.jpg",
+    "kim": "Jelican9",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul Adalet Sarayı, Çağlayan"
+   },
    "video": null,
    "hazir": null
   }
@@ -281,13 +293,13 @@
    "anlatim": "Kaza, 26 Aralık Cumartesi akşamı Mudurnu'nun Feriz köyündeki karlı yayla yolunda meydana geldi. Kontrolden çıkan arazi aracı uçuruma yuvarlandı. Sağlık, jandarma ve AFAD ekipleri, kar nedeniyle aracın yanına ulaşmakta zorlandı. Yaralı kişi ambulansla hastaneye götürüldü. Kazanın nedeni henüz belli değil, inceleme sürüyor."
   },
   "gorsel_ai": {
-   "surum": 4,
+   "surum": 5,
    "resim": {
-    "adres": "https://upload.wikimedia.org/wikipedia/commons/0/02/Bolu_location_Mudurnu.png",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Bolu_location_Mudurnu.png",
-    "kim": "Batuhan duz",
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Mudurnu_street_view_in_2019_2850.jpg/1280px-Mudurnu_street_view_in_2019_2850.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mudurnu_street_view_in_2019_2850.jpg",
+    "kim": "Dosseman",
     "lisans": "CC BY-SA 4.0",
-    "ne": "Mudurnu ilçesinin konumu"
+    "ne": "Mudurnu, Bolu"
    },
    "video": null,
    "hazir": null
@@ -320,13 +332,13 @@
    "anlatim": "Uyarı Muratpaşa, Kepez, Konyaaltı, Aksu, Serik, Kemer, Kumluca ve Döşemealtı ilçelerini kapsıyor. Kıyılarda dolu ve hortum tehlikesi de bulunuyor. Antalya ile Anamur arasındaki denizde rüzgârın hızı saatte 75 kilometreye kadar çıkabilir. Vatandaşların dere yataklarından ve alt geçitlerden uzak durması isteniyor."
   },
   "gorsel_ai": {
-   "surum": 4,
+   "surum": 5,
    "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Turkey_%28Istanbul%29_Rain_drops_%21%21_%2830899353385%29.jpg/1280px-Turkey_%28Istanbul%29_Rain_drops_%21%21_%2830899353385%29.jpg",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Turkey_(Istanbul)_Rain_drops_!!_(30899353385).jpg",
-    "kim": "Güldem Üstün from Istanbul, TURKEY",
-    "lisans": "CC BY 2.0",
-    "ne": "Yağmur damlaları ve kırmızı dallar"
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Rain_is_gone_-_Flickr_-_shioshvili.jpg/1280px-Rain_is_gone_-_Flickr_-_shioshvili.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Rain_is_gone_-_Flickr_-_shioshvili.jpg",
+    "kim": "Vladimer Shioshvili",
+    "lisans": "CC BY-SA 2.0",
+    "ne": "Yağmurlu cam"
    },
    "video": null,
    "hazir": null
@@ -356,6 +368,18 @@
   ],
   "yayin": {
    "anlatim": "İniş ve kalkışlar pazar günü yerel saatle altı ile on iki arasında askıya alındı. Hizbullah destekçileri cumartesi günü havalimanı yolunda toplandı, yola toprak döktü ve lastik yaktı. Uçuş ekipleri ve havalimanı çalışanları işlerine ulaşamadı. Bazı yolcular valizleriyle yürümek zorunda kaldı. Beyrut'a uçacak yolcuların, evden çıkmadan önce havayolundan bilgi alması gerekiyor."
+  },
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Beirut_Airport_DSC_0439.JPG/1280px-Beirut_Airport_DSC_0439.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Beirut_Airport_DSC_0439.JPG",
+    "kim": "Captainm",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Beyrut Havalimanı"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -380,7 +404,19 @@
   "foto_ara": [
    "Boğazlıyan",
    "Yozgat"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sivas-Yozgat_il_s%C4%B1n%C4%B1r%C4%B1.JPG/1280px-Sivas-Yozgat_il_s%C4%B1n%C4%B1r%C4%B1.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Sivas-Yozgat_il_s%C4%B1n%C4%B1r%C4%B1.JPG",
+    "kim": "Cano58",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Sivas-Yozgat kara yolu, il sınırı"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-beylikduzu-bina-yangini",
@@ -405,7 +441,19 @@
   "foto_ara": [
    "Istanbul fire engine",
    "Beylikdüzü"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Fire_trucks_in_Istanbul.jpg/1280px-Fire_trucks_in_Istanbul.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Fire_trucks_in_Istanbul.jpg",
+    "kim": "Kurmanbek",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul itfaiyesi"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261227-elektrik-tedarikci-siniri",
@@ -430,7 +478,19 @@
   "foto_ara": [
    "electricity meter",
    "Electricity pylon Turkey"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Utility_poles_turkish_style_07.jpg/1280px-Utility_poles_turkish_style_07.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Utility_poles_turkish_style_07.jpg",
+    "kim": "gunduzhan",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Elektrik direği"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261227-kadinlar-basketbol-kupa-finali",
@@ -453,7 +513,19 @@
   ],
   "foto_ara": [
    "basketball court hall"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2011-06-07_Basketball_in_hoop_still_shot.jpg/1280px-2011-06-07_Basketball_in_hoop_still_shot.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:2011-06-07_Basketball_in_hoop_still_shot.jpg",
+    "kim": "Ildar Sagdejev",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Basketbol potası"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-kart-puani-yil-sonu",
@@ -475,7 +547,19 @@
   ],
   "foto_ara": [
    "credit cards"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Carte_bancaire_Visa.jpg/1280px-Carte_bancaire_Visa.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Carte_bancaire_Visa.jpg",
+    "kim": "Bpierreb",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Banka kartı"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-cks-son-gun",
@@ -497,7 +581,19 @@
   ],
   "foto_ara": [
    "Turkey wheat field"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Wheat_field_in_Sivas_Province.jpg/1280px-Wheat_field_in_Sivas_Province.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Wheat_field_in_Sivas_Province.jpg",
+    "kim": "Maurice Flesier",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Sivas'ta buğday tarlası"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-uludag-telesiyej",
@@ -524,6 +620,18 @@
   "video": "https://www.youtube.com/watch?v=5WC1ElGIE58",
   "yayin": {
    "anlatim": "Arıza, 26 Aralık Cumartesi günü bir otele ait telesiyejde meydana geldi. Bölgeye AFAD, jandarma, itfaiye ve sağlık ekipleri gönderildi. Kurtarma çalışmasında sekiz ayrı noktada yaklaşık 100 kişi görev aldı. İndirilenler sağlık kontrolünden geçirildi. Arızanın nedeni ilk açıklamalarda yer almadı."
+  },
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Uludag_Kayak_merkezi.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Uludag_Kayak_merkezi.jpg",
+    "kim": "Cetintas555",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Uludağ kayak merkezi"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -547,7 +655,19 @@
   "foto_ara": [
    "New Chitose Airport snow",
    "New Chitose Airport"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Snowing_Shin-Chitose_Airport_20090220.JPG/1280px-Snowing_Shin-Chitose_Airport_20090220.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Snowing_Shin-Chitose_Airport_20090220.JPG",
+    "kim": "aokomoriuta",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Karlı New Chitose Havalimanı, Japonya"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-issizlik-odenegi-2027",
@@ -591,7 +711,19 @@
   ],
   "foto_ara": [
    "Muradiye Van"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Today%27s_a_work_day.jpg/1280px-Today%27s_a_work_day.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Today%27s_a_work_day.jpg",
+    "kim": "Mercedes Steph",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Boş sınıf"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-yilbasi-kar-7-il",
@@ -610,7 +742,19 @@
   "kaynaklar": [
    "https://www.egetelgraf.com/yilbasinda-kar-yagacak-iller-belli-oldu-meteoroloji-7-ili-acikladi",
    "https://www.sonmuhur.com/yilbasinda-kar-yagacak-iller-belli-oldu-izmirde-hava-nasil-olacak-5-gunluk-hava-raporu-yayinlandi"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kar_k%C4%B1%C5%9F_devam_burta%C5%9F_-_panoramio.jpg/1280px-Kar_k%C4%B1%C5%9F_devam_burta%C5%9F_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Kar_k%C4%B1%C5%9F_devam_burta%C5%9F_-_panoramio.jpg",
+    "kim": "nami yildirim",
+    "lisans": "CC BY 3.0",
+    "ne": "Yoğun kar yağışı"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-cad-devriye-saldirisi",
@@ -654,7 +798,19 @@
   ],
   "foto_ara": [
    "World Rapid Blitz Chess Championship"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Chess_game_Staunton_No._6.jpg/1280px-Chess_game_Staunton_No._6.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6.jpg",
+    "kim": "Wilfredo Rodríguez",
+    "lisans": "CC0",
+    "ne": "Satranç tahtası"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-dava-gider-avansi-2027",
@@ -676,7 +832,19 @@
   },
   "foto_ara": [
    "Istanbul Courthouse"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ankara_Adliyesi_giri%C5%9Fi.jpg/1280px-Ankara_Adliyesi_giri%C5%9Fi.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_Adliyesi_giri%C5%9Fi.jpg",
+    "kim": "Justinianus",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Ankara Adliyesi"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-agaclandirilan-tapulu-arazi",
@@ -698,6 +866,18 @@
   },
   "foto_ara": [
    "Turkey forest plantation"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Road%2C_Akyatan_Forest.jpg/1280px-Road%2C_Akyatan_Forest.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Road%2C_Akyatan_Forest.jpg",
+    "kim": "Zeynel Cebeci",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Akyatan Ormanı, Adana"
+   },
+   "video": null,
+   "hazir": null
+  }
  }
 ]
