@@ -33,15 +33,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
-   "video": {
-    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/25/Hande_Yener_Beni_Sev_Edin_D%C5%BEeko_edition%2C_Fenerbahce_v_Gaziantep_FK_13082023.webm/Hande_Yener_Beni_Sev_Edin_D%C5%BEeko_edition%2C_Fenerbahce_v_Gaziantep_FK_13082023.webm.480p.vp9.webm",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Hande_Yener_Beni_Sev_Edin_D%C5%BEeko_edition,_Fenerbahce_v_Gaziantep_FK_13082023.webm",
-    "kim": "Bjelica",
-    "lisans": "CC BY-SA 4.0"
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Fenerbahce_manager_Jose_Mourinho_and_Ali_Ko%C3%A7%2C_June_2024.jpg/1280px-Fenerbahce_manager_Jose_Mourinho_and_Ali_Ko%C3%A7%2C_June_2024.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Fenerbahce_manager_Jose_Mourinho_and_Ali_Ko%C3%A7,_June_2024.jpg",
+    "kim": "Hilmi Hacaloğlu",
+    "lisans": "Public domain",
+    "ne": "Fenerbahçe yönetimi ve kulüp ortamı"
    },
-   "hazir": null
+   "video": null,
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -122,10 +124,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Esenyurt_25_No%27lu_ASM.jpg/1280px-Esenyurt_25_No%27lu_ASM.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Esenyurt_25_No%27lu_ASM.jpg",
+    "kim": "Türkdüzenlemeci28",
+    "lisans": "CC0",
+    "ne": "Esenyurt Aile Sağlığı Merkezi"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -432,11 +441,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Aksaray.jpg/1280px-Aksaray.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Aksaray.jpg",
+    "kim": "Boubacar Amadou Cisse",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Aksaray şehir görünümü"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   }
  },
  {
