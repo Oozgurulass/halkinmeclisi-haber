@@ -1,5 +1,49 @@
 [
  {
+  "no": "20261227-galatasaray-fenerbahce-kadinlar-turkiye-kupasi-finali-y",
+  "baslik": "Galatasaray-Fenerbahçe Kadınlar Türkiye Kupası finali yarıda kaldı",
+  "ozet": "Kocaeli'de oynanan basketbol final maçında tribün olayları ve sahaya atılan maddeler nedeniyle karşılaşmaya ara verildi. Hakemlerin soyunma odasına gitmesinin ardından salonun boşaltılmasına karar verildi.",
+  "metin": "Halkbank Türkiye Kupası final karşılaşmasında Galatasaray Çağdaş Faktoring ile Fenerbahçe arasında oynanan maçta tribünlerde yaşanan olaylar nedeniyle ara verildi. \n\nKocaeli'de gerçekleşen mücadelede, tribünlerden sahaya yabancı madde ve yanıcı maddeler atıldığı, ayrıca küfürlü tezahüratlar yapıldığı aktarıldı. Karşılaşma sırasında olaylar nedeniyle sık sık duraksamalar yaşandı. A Haber ve NTV yayınlarında aktarılan bilgilere göre, maçın üçüncü çeyreğinde Galatasaray'ın 42-35 üstün olduğu sırada ortamın yeniden gerildiği ve hakemlerin kararıyla karşılaşmanın ikinci kez ya da üçüncü defa soyunma odasına gidilerek durdurulduğu belirtildi. Olaylar sebebiyle salonda anonslar yapıldığı ve tribünlerin boşaltılmasına karar verildiği ifade edildi.\n\nSaha zemininin atılan maddeler nedeniyle olumsuz etkilendiği, maçın ilerleyen dakikalarda devam edip etmeyeceğinin yapılacak incelemelerin ardından netleşeceği bildirildi. Polisin salonda ve çevrede güvenlik önlemlerini artırdığı kaydedildi.",
+  "kategori": "Spor",
+  "il": "Kocaeli",
+  "olay_tarihi": "2026-12-27",
+  "son_gun": "2026-12-28",
+  "son_dakika": true,
+  "gorsel": {
+   "buyuk": "FİNAL",
+   "kucuk": "Galatasaray-Fenerbahçe maçında olaylar",
+   "simge": "top"
+  },
+  "kaynaklar": [
+   "https://www.youtube.com/watch?v=OR9_AcRapoM",
+   "https://www.youtube.com/watch?v=_LOE3LXQc8A"
+  ],
+  "kaynak_adlari": [
+   "NTV",
+   "A Haber"
+  ],
+  "video": "https://www.youtube.com/watch?v=OR9_AcRapoM",
+  "yayin": {
+   "anons": "Kocaeli'de oynanan Galatasaray Çağdaş Faktoring ile Fenerbahçe arasındaki Kadınlar Türkiye Kupası finalinde, tribün olayları nedeniyle maç yarıda kaldı.",
+   "anlatim": "Galatasaray ile Fenerbahçe arasındaki basketbol final maçında tribünlerden sahaya yabancı ve yanıcı maddeler atıldı. Küfürlü tezahüratların ve olayların artması üzerine hakemler soyunma odasına gitti ve maç üçüncü çeyrekte durdu. Güvenlik önlemlerinin artırıldığı salonda tribünlerin boşaltılmasına karar verildi.",
+   "kapanis": "Karşılaşmanın geleceğine ilişkin kararın kısa süre içinde netleşmesi bekleniyor.",
+   "gecis": "Spor gündemindeki bu gelişmenin ardından diğer haberlerle devam ediyoruz.",
+   "basla": "12"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Kocaeli_Uluslararas%C4%B1_Kongre_Merkezi.jpg/1280px-Kocaeli_Uluslararas%C4%B1_Kongre_Merkezi.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Kocaeli_Uluslararas%C4%B1_Kongre_Merkezi.jpg",
+    "kim": "Ucandairebaskani",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Kocaeli genel şehir veya kongre merkezi görünümü"
+   },
+   "video": null,
+   "hazir": null
+  }
+ },
+ {
   "no": "20261227-abd-savas-gemileri-kuba-aciklarinda-trump-tan-iki-hafta",
   "baslik": "ABD Savaş Gemileri Küba Açıklarında: Trump'tan İki Hafta Süre",
   "ozet": "ABD savaş gemilerinin Küba açıklarına demirlemesi ve Guantanamo Üssü'ne asker sevkiyatı bölgede gerilimi artırdı. Başkan Donald Trump, olası bir askeri müdahaleye iki hafta içinde karar vereceklerini açıkladı.",
@@ -684,7 +728,19 @@
   ],
   "foto_ara": [
    "Turkish lira banknotes"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Empty_road_in_Istanbul_city.JPG/1280px-Empty_road_in_Istanbul_city.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Empty_road_in_Istanbul_city.JPG",
+    "kim": "Ibrahim Husain Meraj",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İŞKUR binası ve önündeki sokak"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-muradiye-okul-deprem",
@@ -771,7 +827,13 @@
   ],
   "foto_ara": [
    "Chadian soldiers"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261226-dunya-satranc-istanbul",
