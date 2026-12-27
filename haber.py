@@ -136,6 +136,7 @@ Biçim:
 {{"dokum": "videoda söylenen ve ekranda yazan bütün bilgiler: ne, nerede, ne zaman, kim, sayılar, kim ne açıkladı. En az 500 karakter, tahmin ekleme",
 "gercek_goruntu": olayın veya yerinin gerçek hareketli görüntüsü videonun önemli bölümündeyse true; yalnız stüdyo, konuşan kişi, fotoğraf, grafik veya animasyonsa false,
 "basla": gerçek olay görüntüsünün ilk başladığı saniye, tam sayı; stüdyo ve sunucu bölümü atlanır,
+"kanal_yuzu": görüntünün çoğunda başka kanalın sunucusu, stüdyosu, bölünmüş ekranı ya da ekranı kaplayan büyük yazı bandı varsa true; yalnız köşede küçük logo ya da ajans filigranı varsa false,
 "eski": görüntü eski ya da arşivse, başka olaya aitse true,
 "uygunsuz": ceset, ağır yara, aşırı kan, cinsel içerik, yüzü açık mağdur çocuk, plaka, kimlik, adres gibi kişisel bilgi, işkence varsa true,
 "kalite": görüntü ve ses kalitesi 1-10,
@@ -219,7 +220,7 @@ def hazirla(nolar, v):
             z = izle(no, v[no])
         except ValueError as e:
             print("  izlenemedi:", v[no]["kanal"], str(e)[:140]); continue
-        uygun = z.get("gercek_goruntu") is True and z.get("eski") is False and z.get("uygunsuz") is False and float(z.get("kalite") or 0) >= 5
+        uygun = z.get("gercek_goruntu") is True and z.get("eski") is False and z.get("uygunsuz") is False and z.get("kanal_yuzu") is False and float(z.get("kalite") or 0) >= 5
         print(f"  {v[no]['kanal']}: {'uygun' if uygun else 'elendi'}, {str(z.get('sebep'))[:110]}", flush=True)
         if len(str(z.get("dokum") or "")) >= 200:
             kaynak.append({**v[no], "no": no, "dokum": str(z["dokum"])[:5000]})
