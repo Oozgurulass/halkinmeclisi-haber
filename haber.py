@@ -234,6 +234,8 @@ def main():
     if not os.environ.get("GEMINI_API_KEY"):
         sys.exit("GEMINI_API_KEY eklenmemiş.")
     v = videolar()
+    # Bir videosu haber olmuş olay ikinci kez yazılmaz.
+    eski = set(re.findall(r"watch\?v=([\w-]{11})", open("akis.json", encoding="utf-8").read()))
     n = 0
     try:
         o = olaylar(v, open("yazilanlar.txt", encoding="utf-8").read().splitlines()) if len(v) > 1 else []
@@ -242,6 +244,8 @@ def main():
             if n >= EN_COK:
                 break
             print("-", konu[:90], f"({len(nolar)} video)", flush=True)
+            if eski & set(nolar):
+                print("  bu olay yazılmış, atlandı"); continue
             kaynak, video = hazirla(nolar, v)
             if not video:
                 print("  uygun gerçek görüntü yok, atlandı"); continue
