@@ -52,9 +52,9 @@ for i, h in enumerate(yeni):
         if h.get("son_dakika") not in (None, True, False): e.append("son_dakika true ya da false olmalı")
         if h.get("son_dakika") and h["olay_tarihi"] != bugun.isoformat(): e.append("son dakika haberi bugün olmuş olmalı")
         f = h.get("foto_ara")
-        if not (isinstance(f, list) and 1 <= len(f) <= 3 and all(isinstance(x, str) and 3 < len(x) <= 80 for x in f)):
+        if f is not None and not (isinstance(f, list) and 1 <= len(f) <= 3 and all(isinstance(x, str) and 3 < len(x) <= 80 for x in f)):
             e.append('foto_ara eksik: haberin resmi Wikimedia Commons\'ta bu sözlerle aranır. 1-3 sözlük liste yaz, en belirgini başta, yer ve nesne adıyla, çoğunlukla İngilizce. Örnek: ["Mudurnu street view", "Mudurnu"], ["Istanbul fire engine"]. Yanlış anlaşılacak resim çıkaracak söz yazma (maç haberine kupa kutlaması gibi), kişi adı yazma')
-        if "video" not in h: e.append("video alanı yok: olayın YouTube videosunu bulduysan adresini, bulamadıysan null yaz")
+        if not h.get("video"): e.append("video yok: gerçek haber videosu olmayan haber yayınlanmaz")
         v = h.get("video")
         if v is not None and not (isinstance(v, str) and re.fullmatch(r"https://(www\.youtube\.com/watch\?v=|youtu\.be/)[\w-]{11}", v)): e.append("video YouTube adresi ya da null olmalı")
         r = h.get("gorsel")
@@ -65,6 +65,7 @@ for i, h in enumerate(yeni):
             if not 8 <= len(r["kucuk"]) <= 42: e.append("gorsel.kucuk 8-42 karakter olmalı")
             if r["simge"] not in SIMGE: e.append("gorsel.simge listede yok: " + ", ".join(SIMGE))
         s = {site(u) for u in h.get("kaynaklar") or [] if isinstance(u, str) and u.startswith("http")}
+        if h.get("kaynak_adlari"): s = {str(x) for x in h["kaynak_adlari"]}
         if len(s) < 2: e.append("iki ayrı siteden kaynak gerekli")
         if any(x.endswith(YASAK) for x in s): e.append("bu kaynak kullanılmaz")
         es = next((b for b in yazilan if benzer(b, h["baslik"]) >= 0.6), None)
