@@ -165,6 +165,16 @@ def gemini(istek, video=None, ekler=None):
 HALK = re.compile(r"\b(zam(mı|lı|la|lar)?\b|maaş|ücret|emekli|ikramiye|promosyon|kira|aidat|fatura|elektrik|doğal ?gaz|akaryakıt|benzin|motorin|market|gıda|ekmek|fiyat|enflasyon|vergi|harç|trafik cezası|kredi|borç|konut|toki|tapu|imar|destek|yardım|ödeme|başvuru|alım|personel|işçi|memur|kpss|işkur|işsiz|sgk|sigorta|prim|esnaf|çiftçi|üretici|hayvancılık|hasat|okul|öğrenci|öğretmen|üniversite|burs|yurt|hastane|randevu|ilaç|doktor|hekim|aile hekim|ulaşım|otobüs|su kesinti|baraj|belediye|deprem|afet|konteyner|kar |tatil|engelli|kadın|çocuk|sivas)")
 
 
+def kokler(t):
+    """Başlıktaki anlamlı kelimelerin ilk beş harfi. Ekler farklı olsa da aynı olay tanınır."""
+    return {w[:5] for w in re.findall(r"\d{2,}|\w{4,}", kucult(t))} - {"türki", "yeni", "açıkl", "oldu", "aralı", "günce", "habe", "haber", "dakik", "belli"}
+
+
+def yazilmis(t, eski):
+    k = kokler(t)
+    return any(len(o := k & e) >= 3 and len(o) >= 0.5 * min(len(k), len(e)) for e in eski)
+
+
 def olaylar(v, yazilan):
     """Videoları olaylara ayırır; yalnız en az iki kanalda geçenler, önem sırasıyla."""
     say, nolar = {}, []
@@ -353,14 +363,20 @@ def main():
     akis = open("akis.json", encoding="utf-8").read()
     eski = set(re.findall(r"watch\?v=([\w-]{11})", akis)) | {u for x in json.loads(akis) for u in x.get("kaynaklar") or []}
     n = 0
+    yaz = open("yazilanlar.txt", encoding="utf-8").read().splitlines()
+    # Yazılmış olaylar listeden baştan çıkar, yapay zekânın seçtiği olaylar yeni haberlere kalır.
+    b = [kokler(x["baslik"]) for x in json.loads(akis)] + [kokler(x) for x in yaz[-80:]] + [kokler(v[k]["baslik"]) for k in eski if k in v]
+    yeni = {k: x for k, x in v.items() if k not in eski and not yazilmis(x["baslik"], b)}
+    print(f"{len(v) - len(yeni)} kayıt yazılmış haberlerle aynı, çıkarıldı.", flush=True)
+    v = yeni
     try:
-        o = olaylar(v, open("yazilanlar.txt", encoding="utf-8").read().splitlines()) if len(v) > 1 else []
+        o = olaylar(v, yaz) if len(v) > 1 else []
         print(f"{len(v)} kayıt, {len(o)} olay en az iki kaynakta.", flush=True)
         for konu, nolar in o:
             if n >= EN_COK:
                 break
             print("-", konu[:90], f"({len(nolar)} kayıt)", flush=True)
-            if eski & set(nolar):
+            if eski & set(nolar) or yazilmis(konu, b) or sum(yazilmis(v[k]["baslik"], b) for k in nolar) * 2 >= len(nolar):
                 print("  bu olay yazılmış, atlandı"); continue
             kaynak, video = hazirla(nolar, v)
             if not kaynak:
