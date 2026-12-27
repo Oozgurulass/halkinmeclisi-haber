@@ -29,6 +29,18 @@
    "kapanis": "Uluslararası Uzay İstasyonu'ndaki onarım çalışmalarını yakından takip etmeyi sürdüreceğiz.",
    "gecis": "Uzaydaki arızayı sizlere aktardık, şimdi bültenimize ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/STS-116_spacewalk_1.jpg/1280px-STS-116_spacewalk_1.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:STS-116_spacewalk_1.jpg",
+    "kim": "NASA",
+    "lisans": "Public domain",
+    "ne": "Uluslararası Uzay İstasyonu'nda uzay yürüyüşü yapan astronotlar"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -63,6 +75,12 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimize başka bir haberle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -95,6 +113,18 @@
    "kapanis": "İstihdam sürecine dair tüm gelişmeleri ekranlarınıza getirmeye devam edeceğiz.",
    "gecis": "Ekonomi bültenine diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Sugar_2xmacro.jpg/1280px-Sugar_2xmacro.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Sugar_2xmacro.jpg",
+    "kim": "Lauri Andler (Phantom)",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Şeker kristalleri yakın çekim"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -127,6 +157,12 @@
    "kapanis": "Konya'daki bina faciasına ilişkin adli ve teknik incelemeler tüm yönleriyle sürdürülüyor.",
    "gecis": "Gündemdeki diğer sıcak gelişmelere geçiyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -161,6 +197,12 @@
    "kapanis": "Olayla ilgili soruşturma devam ediyor.",
    "gecis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
