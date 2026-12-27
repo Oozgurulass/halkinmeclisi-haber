@@ -31,6 +31,12 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi ve dış politika haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -65,6 +71,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimize ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Moscow_05-2012_Kremlin_22.jpg/1280px-Moscow_05-2012_Kremlin_22.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Moscow_05-2012_Kremlin_22.jpg",
+    "kim": "A.Savin",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Moskova Kremlin Sarayı genel görünümü"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -99,6 +117,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültene ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Yalova_Sahil.jpg/1280px-Yalova_Sahil.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Yalova_Sahil.jpg",
+    "kim": "Aguzer ( mesaj )",
+    "lisans": "Public domain",
+    "ne": "Yalova sahili, sahil şeridi ve ağaçlar"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -133,6 +163,18 @@
    "kapanis": "Halkın Meclisi TV Ana Haber bülteni sona erdi, gelişmelerle yeniden karşınızda olacağız.",
    "gecis": "Gündemdeki diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tuzla_Sahil.jpg/1280px-Tuzla_Sahil.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Tuzla_Sahil.jpg",
+    "kim": "Tuzla Belediyesi",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Tuzla sahil ve ilçe genel görünümü"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -167,6 +209,12 @@
    "kapanis": "Sağlık alanındaki gelişmeleri takip etmeyi sürdüreceğiz.",
    "gecis": "Bültenimize ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
