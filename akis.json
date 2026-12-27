@@ -33,8 +33,14 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 7,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ILA_2018%2C_Sch%C3%B6nefeld_%281X7A5524%29.jpg/1280px-ILA_2018%2C_Sch%C3%B6nefeld_%281X7A5524%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ILA_2018%2C_Sch%C3%B6nefeld_%281X7A5524%29.jpg",
+    "kim": "Matti Blume",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Uçak kokpiti"
+   },
    "video": null,
    "hazir": null
   }
@@ -165,13 +171,13 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
+   "surum": 7,
    "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tuzla_Sahil.jpg/1280px-Tuzla_Sahil.jpg",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Tuzla_Sahil.jpg",
-    "kim": "Tuzla Belediyesi",
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lion_in_Mysore_zoo_01.jpg/1280px-Lion_in_Mysore_zoo_01.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Lion_in_Mysore_zoo_01.jpg",
+    "kim": "Rijin S",
     "lisans": "CC BY-SA 4.0",
-    "ne": "Tuzla sahil ve ilçe genel görünümü"
+    "ne": "Aslan"
    },
    "video": null,
    "hazir": null
@@ -211,8 +217,14 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 7,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Evangelismos_Hospital_DSC_1118a-1.jpg/1280px-Evangelismos_Hospital_DSC_1118a-1.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Evangelismos_Hospital_DSC_1118a-1.jpg",
+    "kim": "Kritheus",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Evangelismos Hastanesi, Atina"
+   },
    "video": null,
    "hazir": null
   }
@@ -249,6 +261,18 @@
    "kapanis": "Halkın Meclisi TV ana haber bülteni sona erdi, gelişmelerle yeniden karşınızda olacağız.",
    "gecis": "Gündemdeki diğer başlıklarla devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 7,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Container_city_after_the_2023_devastating_earthquakes_in_T%C3%BCrkiye.jpg/1280px-Container_city_after_the_2023_devastating_earthquakes_in_T%C3%BCrkiye.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Container_city_after_the_2023_devastating_earthquakes_in_T%C3%BCrkiye.jpg",
+    "kim": "Orhan Erkılıç (VOA)",
+    "lisans": "Public domain",
+    "ne": "Deprem konteyner kenti, Türkiye, 2023"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -423,13 +447,13 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
+   "surum": 7,
    "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ceyhan_River_-_Ceyhan_Nehri_07.JPG/1280px-Ceyhan_River_-_Ceyhan_Nehri_07.JPG",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Ceyhan_River_-_Ceyhan_Nehri_07.JPG",
-    "kim": "Zeynel Cebeci",
-    "lisans": "CC BY-SA 4.0",
-    "ne": "Ceyhan Nehri, Adana"
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Nissan_Navara_D40_-_Turkish_Police_car_-_Istanbul.jpg/1280px-Nissan_Navara_D40_-_Turkish_Police_car_-_Istanbul.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Nissan_Navara_D40_-_Turkish_Police_car_-_Istanbul.jpg",
+    "kim": "Brejnev",
+    "lisans": "CC0",
+    "ne": "Polis aracı"
    },
    "video": null,
    "hazir": null
@@ -881,13 +905,13 @@
    "Yozgat"
   ],
   "gorsel_ai": {
-   "surum": 5,
+   "surum": 7,
    "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sivas-Yozgat_il_s%C4%B1n%C4%B1r%C4%B1.JPG/1280px-Sivas-Yozgat_il_s%C4%B1n%C4%B1r%C4%B1.JPG",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Sivas-Yozgat_il_s%C4%B1n%C4%B1r%C4%B1.JPG",
-    "kim": "Cano58",
-    "lisans": "CC BY-SA 3.0",
-    "ne": "Sivas-Yozgat kara yolu, il sınırı"
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Emergency_Ambulance_%28Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%29_%28T%C3%BCrkiye%29.jpg/1280px-Emergency_Ambulance_%28Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%29_%28T%C3%BCrkiye%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Emergency_Ambulance_%28Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%29_%28T%C3%BCrkiye%29.jpg",
+    "kim": "Zalasem1",
+    "lisans": "CC BY 4.0",
+    "ne": "112 ambulansı"
    },
    "video": null,
    "hazir": null
@@ -918,13 +942,13 @@
    "Beylikdüzü"
   ],
   "gorsel_ai": {
-   "surum": 5,
+   "surum": 7,
    "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Fire_trucks_in_Istanbul.jpg/1280px-Fire_trucks_in_Istanbul.jpg",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Fire_trucks_in_Istanbul.jpg",
-    "kim": "Kurmanbek",
-    "lisans": "CC BY-SA 4.0",
-    "ne": "İstanbul itfaiyesi"
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Haramidere_G%C3%B6kdelenler_B%C3%B6lgesine_Beylikd%C3%BCz%C3%BC%27nden_Bak%C4%B1%C5%9F%2C_Nisan_2014_-_panoramio.jpg/1280px-Haramidere_G%C3%B6kdelenler_B%C3%B6lgesine_Beylikd%C3%BCz%C3%BC%27nden_Bak%C4%B1%C5%9F%2C_Nisan_2014_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Haramidere_G%C3%B6kdelenler_B%C3%B6lgesine_Beylikd%C3%BCz%C3%BC%27nden_Bak%C4%B1%C5%9F%2C_Nisan_2014_-_panoramio.jpg",
+    "kim": "buzkozan",
+    "lisans": "CC BY 3.0",
+    "ne": "Beylikdüzü'nden yüksek binalar"
    },
    "video": null,
    "hazir": null
