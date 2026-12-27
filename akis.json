@@ -31,6 +31,17 @@
    "kapanis": "Spor dünyasındaki tüm gelişmelerle yeniden birlikte olacağız.",
    "gecis": "Spor gündemindeki bu gelişmenin ardından diğer haberlerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/25/Hande_Yener_Beni_Sev_Edin_D%C5%BEeko_edition%2C_Fenerbahce_v_Gaziantep_FK_13082023.webm/Hande_Yener_Beni_Sev_Edin_D%C5%BEeko_edition%2C_Fenerbahce_v_Gaziantep_FK_13082023.webm.480p.vp9.webm",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Hande_Yener_Beni_Sev_Edin_D%C5%BEeko_edition,_Fenerbahce_v_Gaziantep_FK_13082023.webm",
+    "kim": "Bjelica",
+    "lisans": "CC BY-SA 4.0"
+   },
+   "hazir": null
   }
  },
  {
@@ -63,6 +74,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimize diğer haberlerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Dat%C3%A7a_k%C3%B6rmen_4.jpg/1280px-Dat%C3%A7a_k%C3%B6rmen_4.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Dat%C3%A7a_k%C3%B6rmen_4.jpg",
+    "kim": "Dostonunsakali",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Datça açıklarında deniz manzarası ve gün batımı"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -97,6 +120,12 @@
    "kapanis": "Sağlık hizmetlerindeki dijital gelişmeleri takip etmeyi sürdüreceğiz.",
    "gecis": "Bültenimize ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -131,6 +160,18 @@
    "kapanis": "Depremzedelerin yaralarının sarılması için yürütülen çalışmalar aralıksız devam ediyor.",
    "gecis": "Bölgedeki gelişmeleri aktarmaya devam edeceğiz, şimdi ekonomiden başlıklarla devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/City_of_Van_%28view_from_Van_Kalesi%29.jpg/1280px-City_of_Van_%28view_from_Van_Kalesi%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:City_of_Van_(view_from_Van_Kalesi).jpg",
+    "kim": "EvgenyGenkin",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Van şehri genel görünümü"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -395,7 +436,7 @@
    "resim": null,
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
