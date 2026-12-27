@@ -10,7 +10,7 @@ import xml.etree.ElementTree as ET
 
 EN_COK = int(os.environ.get("EN_COK") or 2)
 SAKLA = os.environ.get("SAKLA") or "/tmp/hm/videolar.json"
-MODELLER = [m for m in (os.environ.get("HABER_MODEL"), "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash") if m]
+MODELLER = [m for m in (os.environ.get("HABER_MODEL"), "gemini-3.5-flash-lite", "gemini-3.7-flash", "gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.8-flash") if m]
 KANAL = {"NTV": "UC9TDTjbOjFB9jADmPhSAPsw", "CNN TÜRK": "UCV6zcRug6Hqp1UX_FdyUeBg", "Habertürk": "UCn6dNfiRE_Xunu7iMyvD7AA", "Sözcü": "UCOulx_rep5O4i9y6AyDqVvw", "TRT Haber": "UCBgTP2LOFVPmq15W-RH-WXA",
          "Anadolu Ajansı": "UCVbZYhcirOke2vipxs4lT2w", "İhlas Haber Ajansı": "UC9dzpl4QlegNww6aHEEowyw", "TGRT Haber": "UCzgrZ-CndOoylh2_e72nSBQ", "Haber Global": "UCtc-a9ZUIg0_5HpsPxEO7Qg", "A Haber": "UCKQhfw-lzz0uKnE1fY1PsAA"}
 MAGAZIN = r"magazin|paparazzi|burç|astroloji|\bfal\b|ünlü (isim|oyuncu|şarkıcı|sunucu|model|manken)|fenomen|sevgilisi|aşk iddia|dekolte|bikini|\bdizi(si|nin|de)?\b|yeni bölüm|fragman|survivor|masterchef|reyting|iddaa|bahis|casino|piyango|loto\b|kombin|makyaj|diyet|tarifi|rüyada|#shorts|#canlı|canlı yayın|sponsor|katkılarıyla"
@@ -72,8 +72,8 @@ def gemini(istek, video=None):
                 son = f"{m} {e.code}: " + re.sub(r"\s+", " ", e.read().decode("utf-8", "replace"))[:200]
                 if e.code == 400 and video:
                     raise ValueError(son)
-                if e.code >= 500 and i == 0:
-                    time.sleep(20); continue
+                if (e.code >= 500 or e.code == 429) and i == 0:
+                    time.sleep(60 if e.code == 429 else 15); continue
             except TimeoutError:
                 son = f"{m}: 100 saniyede cevap gelmedi"
                 if video:
@@ -256,7 +256,7 @@ def main():
                 sg = h.get("son_gun") if re.fullmatch(r"\d{4}-\d\d-\d\d", str(h.get("son_gun") or "")) else None
                 kaynak.sort(key=lambda x: x["no"] != video)
                 tamam, cevap = ekle({"no": f"{simdi:%Y%m%d}-{slug(h['baslik'])}", "baslik": h["baslik"], "ozet": h["ozet"], "metin": h["metin"], "kategori": h.get("kategori"), "il": il if il and il.lower() != "null" else None, "olay_tarihi": str(h.get("olay_tarihi")), "son_gun": sg,
-                              "son_dakika": h.get("son_dakika") is True and h.get("olay_tarihi") == simdi.date().isoformat(), "gorsel": {"buyuk": str(h.get("gorsel_buyuk"))[:14].strip(), "kucuk": str(h.get("gorsel_kucuk"))[:42].strip(), "simge": h.get("simge")},
+                              "son_dakika": h.get("son_dakika") is True and h.get("olay_tarihi") == simdi.date().isoformat(), "gorsel": {"buyuk": str(h.get("gorsel_buyuk"))[:14].strip(), "kucuk": str(h.get("gorsel_kucuk"))[:42].strip(), "simge": h.get("simge") if h.get("simge") in SIMGE else "megafon"},
                               "kaynaklar": ["https://www.youtube.com/watch?v=" + x["no"] for x in kaynak], "kaynak_adlari": [x["kanal"] for x in kaynak], "video": "https://www.youtube.com/watch?v=" + video, "yayin": {**{k: h[k] for k in ("anons", "anlatim", "kapanis", "gecis")}, "basla": str(v[video].get("basla", 0))}})
                 if tamam:
                     n += 1; break
