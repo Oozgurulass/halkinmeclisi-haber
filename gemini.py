@@ -172,8 +172,8 @@ if __name__ == "__main__":
     is_ += [(k["anahtar"], k["baslik"], [x[2] for x in k["alt"]]) for k in reversed(kayit) if k["anahtar"] not in akis and k["tarih"] >= dun and k.get("alt")]
     is_ = [x for x in is_ if x[0] not in var][:24]
     n = 0
-    # Günde 10 istek hakkı var. Boşa gitmesin diye doğal ses yalnız dolu grupla istenir, üç saatlik turda yarım grup da olur. Beklerken haberi yedek ses okur.
-    en_az = GRUP // 2 if os.environ.get("GITHUB_EVENT_NAME") == "schedule" else GRUP
+    # Her modelin günde 10 istek hakkı var. Boşa gitmesin diye doğal ses en az yarım grupla istenir. Beklerken haberi yedek ses okur.
+    en_az = GRUP // 2
     if os.environ.get("GEMINI_API_KEY") and len(is_) >= en_az:
         try:
             for i in range(0, len(is_), GRUP):
