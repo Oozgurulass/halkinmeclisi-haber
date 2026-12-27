@@ -31,6 +31,18 @@
    "kapanis": "Kar yağışının etkili olduğu bölgelerde tedbirler artırılırken, gelişmeler ekranlarınıza gelmeye devam edecek.",
    "gecis": "Haberimize devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Derebucak%27ta_leylekler_bacada_-_panoramio.jpg/1280px-Derebucak%27ta_leylekler_bacada_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Derebucak%27ta_leylekler_bacada_-_panoramio.jpg",
+    "kim": "abdullah ünlü",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Derebucak'ta leylekler yuvası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -65,6 +77,12 @@
    "kapanis": "Bölgedeki gelişmeler haber merkezimiz tarafından takip edilmeye devam edecek.",
    "gecis": "Günün diğer gelişmelerine geçiyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
