@@ -31,14 +31,9 @@
    "basla": "31"
   },
   "gorsel_ai": {
-   "surum": 1,
+   "surum": 3,
    "resim": null,
-   "video": {
-    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/34/KC-135_Stratotanker_refuels_Fighter_Aircraft_during_Operation_Epic_Fury_%281001787%29.webm/KC-135_Stratotanker_refuels_Fighter_Aircraft_during_Operation_Epic_Fury_%281001787%29.webm.480p.vp9.webm",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:KC-135_Stratotanker_refuels_Fighter_Aircraft_during_Operation_Epic_Fury_(1001787).webm",
-    "kim": "[null Courtesy]",
-    "lisans": "Public domain"
-   },
+   "video": null,
    "hazir": null
   }
  },
@@ -74,14 +69,15 @@
    "basla": "12"
   },
   "gorsel_ai": {
-   "surum": 1,
-   "resim": null,
-   "video": {
-    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/31/%D7%94%D7%96%D7%94%D7%A8%D7%AA_%D7%9E%D7%9B%D7%AA%D7%96%D7%99%D7%AA.webm/%D7%94%D7%96%D7%94%D7%A8%D7%AA_%D7%9E%D7%9B%D7%AA%D7%96%D7%99%D7%AA.webm.480p.vp9.webm",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%96%D7%94%D7%A8%D7%AA_%D7%9E%D7%9B%D7%AA%D7%96%D7%99%D7%AA.webm",
-    "kim": "יורם שורק",
-    "lisans": "CC0"
+   "surum": 3,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/20150812_August_2015_in_Tel_Aviv-_Protest_against_the_construction_of_the_Tel_Aviv_Light_Rail_22.jpg/1280px-20150812_August_2015_in_Tel_Aviv-_Protest_against_the_construction_of_the_Tel_Aviv_Light_Rail_22.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:20150812_August_2015_in_Tel_Aviv-_Protest_against_the_construction_of_the_Tel_Aviv_Light_Rail_22.jpg",
+    "kim": "Rakoon",
+    "lisans": "CC0",
+    "ne": "Tel Aviv'de düzenlenen protesto gösterisi ve kalabalık"
    },
+   "video": null,
    "hazir": null
   }
  },
@@ -117,14 +113,8 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 1,
-   "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Young_monk_seal.jpg/1280px-Young_monk_seal.jpg",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Young_monk_seal.jpg",
-    "kim": "Wanax01",
-    "lisans": "CC BY-SA 4.0",
-    "ne": "Denizde yüzen yavru Akdeniz foku"
-   },
+   "surum": 3,
+   "resim": null,
    "video": null,
    "hazir": null
   }
@@ -161,7 +151,7 @@
    "basla": "17"
   },
   "gorsel_ai": {
-   "surum": 1,
+   "surum": 3,
    "resim": null,
    "video": null,
    "hazir": null
@@ -199,16 +189,10 @@
    "basla": "17"
   },
   "gorsel_ai": {
-   "surum": 1,
-   "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Wateroverlast_Side.JPG/1280px-Wateroverlast_Side.JPG",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Wateroverlast_Side.JPG",
-    "kim": "Erik1980 at Dutch Wikipedia",
-    "lisans": "CC BY-SA 3.0",
-    "ne": "Antalya'da şiddetli sağanak sonrası su basan site ve havuz"
-   },
+   "surum": 3,
+   "resim": null,
    "video": null,
-   "hazir": "sel5"
+   "hazir": null
   }
  },
  {
@@ -239,8 +223,14 @@
    "anlatim": "Tutuklu bulunan dört kişi 25 Aralık Cuma günü şartlı olarak serbest bırakıldı. İki kişi hakkında ev hapsi, iki kişi hakkında yurt dışına çıkış yasağı kararı verildi. Tahliye kararı, soruşturmanın bittiği anlamına gelmiyor. Soruşturma yaklaşık 456 bin yatırımcıyı ilgilendiriyor. Kapatılan fonlardaki varlıklar satıldıkça, kalan ödemeler yatırımcılara dağıtılacak."
   },
   "gorsel_ai": {
-   "surum": 1,
-   "resim": null,
+   "surum": 3,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%C4%B0stanbul_Adalet_Saray%C4%B1_%28%C3%87a%C4%9Flayan%29.jpg/1280px-%C4%B0stanbul_Adalet_Saray%C4%B1_%28%C3%87a%C4%9Flayan%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Adalet_Saray%C4%B1_(%C3%87a%C4%9Flayan).jpg",
+    "kim": "Jelican9",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul Adalet Sarayı"
+   },
    "video": null,
    "hazir": null
   }
@@ -272,6 +262,12 @@
   "video": "https://www.youtube.com/watch?v=q1EgfzkV_2M",
   "yayin": {
    "anlatim": "Kaza, 26 Aralık Cumartesi akşamı Mudurnu'nun Feriz köyündeki karlı yayla yolunda meydana geldi. Kontrolden çıkan arazi aracı uçuruma yuvarlandı. Sağlık, jandarma ve AFAD ekipleri, kar nedeniyle aracın yanına ulaşmakta zorlandı. Yaralı kişi ambulansla hastaneye götürüldü. Kazanın nedeni henüz belli değil, inceleme sürüyor."
+  },
+  "gorsel_ai": {
+   "surum": 3,
+   "resim": null,
+   "video": null,
+   "hazir": "teleferik1"
   }
  },
  {
@@ -299,6 +295,18 @@
   ],
   "yayin": {
    "anlatim": "Uyarı Muratpaşa, Kepez, Konyaaltı, Aksu, Serik, Kemer, Kumluca ve Döşemealtı ilçelerini kapsıyor. Kıyılarda dolu ve hortum tehlikesi de bulunuyor. Antalya ile Anamur arasındaki denizde rüzgârın hızı saatte 75 kilometreye kadar çıkabilir. Vatandaşların dere yataklarından ve alt geçitlerden uzak durması isteniyor."
+  },
+  "gorsel_ai": {
+   "surum": 3,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Antalya_Bight.jpg/1280px-Antalya_Bight.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Antalya_Bight.jpg",
+    "kim": "Joe Wallace",
+    "lisans": "CC BY-SA 2.0",
+    "ne": "Antalya sahil ve körfez manzarası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
