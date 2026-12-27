@@ -16,7 +16,7 @@ EN_COK = int(os.environ.get("GORSEL_COK") or 5)
 SURUM = 4
 AJAN = {"User-Agent": "HalkinMeclisiHaber/1.0 (https://www.halkinmeclisi.com.tr)"}
 LISANS = re.compile(r"^(CC0|CC BY(-SA)? [1-4]\.0|Public domain)$", re.I)
-KOTU = re.compile(r"\b(map|location|locator|konum|harita|specimen|logo|flag|bayrak|coat of arms|diagram|chart|graph|screenshot|poster|stamp|animation|1[89]\d\d)\b", re.I)
+KOTU = re.compile(r"\b(map|location|locator|konum|harita|specimen|logo|flag|bayrak|coat of arms|diagram|chart|graph|screenshot|poster|stamp|animation|ai[- ]generated|midjourney|stable diffusion|dall-?e|render|illustration|painting|1[89]\d\d)\b", re.I)
 # Bu haberlerde başka bir olayın hareketli görüntüsü yanıltır, yalnız yer fotoğrafı kullanılır.
 AGIR = re.compile(r"savaş|saldırı|protesto|gösteri|operasyon|cinayet|asker|çatışma|öldü|ölü|hayatını|gözaltı|tutuk|tahliye")
 # Sitede hazır duran, elle denetlenmiş videolar (app/Support/Klip.php).
@@ -42,7 +42,7 @@ def ara(soz, video):
         i = (x.get("videoinfo") or x.get("imageinfo") or [{}])[0]
         m = {k: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", str(v.get("value") or "")))).strip() for k, v in (i.get("extmetadata") or {}).items()}
         ad, o = re.sub(r"\.\w+$", "", x["title"][5:]), (i.get("width") or 0) / max(1, i.get("height") or 1)
-        if not LISANS.match(m.get("LicenseShortName", "")) or m.get("Restrictions") or not 1.2 <= o <= 2.4 or KOTU.search(ad.replace("_", " ")) or not i.get("thumburl"):
+        if not LISANS.match(m.get("LicenseShortName", "")) or re.search(r"ai[- ]generated|artificial intelligence|midjourney|stable diffusion|dall-?e|yapay zek", m.get("ImageDescription", ""), re.I) or m.get("Restrictions") or not 1.2 <= o <= 2.4 or KOTU.search(ad.replace("_", " ")) or not i.get("thumburl"):
             continue
         a = {"ad": ad[:110], "ne": m.get("ImageDescription", "")[:160], "kim": (m.get("Artist") or "Bilinmiyor")[:60], "lisans": m["LicenseShortName"], "sayfa": i.get("descriptionurl", ""), "adres": i["thumburl"].split("?")[0]}
         if video:
@@ -119,6 +119,7 @@ Biçim: {{"gorunmeli": "kısa", "resim": ["2-4 kelimelik Wikimedia Commons arama
     c = gemini(f"""Bir televizyon kanalının titiz görsel denetçisisin. Yukarıda haber için bulunmuş adaylar var: R resim, V videonun bir karesi. Her birine gerçekten bak.
 
 Seçme kuralı: İzleyici görüntüyü görünce haberle ilgisini hemen anlamalı. "Bunun haberle ne ilgisi var" dedirtecek görüntüyü SEÇME.
+GERÇEK FOTOĞRAF ŞARTI: Yalnız fotoğraf makinesiyle çekilmiş gerçek görüntü seçilir. Yapay zekâ üretimi, çizim, montaj, bilgisayar canlandırması ve tablo elenir.
 KESİN YASAK: Türkiye haberinde yabancı ülkede çekilmiş görüntü. Yabancı tabela, yabancı dilde yazı, yabancı plaka, yabancı itfaiye, polis, ambulans veya hastane görünen ya da açıklamasında yabancı yer adı yazan aday elenir. Yurt dışı haberinde de başka ülkenin görüntüsü elenir. Yalnız nerede çekildiği hiç anlaşılmayan yakın plan nesne (para, ilaç, kredi kartı, satranç tahtası) serbesttir.
 YAZILARI OKU: Resimdeki tabela, bina, araç ve pankart yazılarını tek tek oku. Haberde geçmeyen başka bir ilçe, il, kurum veya şirket adı okunuyorsa o adayı ele (örnek: Beylikdüzü yangınına üzerinde "Alibeyköy İtfaiye İstasyonu" yazan bina olmaz). Adında veya açıklamasında başka bir ilçe ya da il geçen aday da elenir.
 Anma ve tarih haberinde o kişinin müze evi, heykeli, anıtı, odası veya eseri (10) yer görüntüsünden önce gelir.
