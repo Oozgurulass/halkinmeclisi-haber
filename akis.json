@@ -31,6 +31,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi bülteniyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg/1280px-Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+    "kim": "Petar Milošević",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Sırbistan Belgrad'da Aziz Sava Katedrali"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -65,6 +77,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimize ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Zonguldak2.jpg/1280px-Zonguldak2.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Zonguldak2.jpg",
+    "kim": "Bertramz",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Zonguldak genel görünümü"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -99,6 +123,12 @@
    "kapanis": "Hava koşullarına ve güncel tahminlere karşı dikkatli ve tedbirli olunması öneriliyor.",
    "gecis": "Gündemdeki diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
