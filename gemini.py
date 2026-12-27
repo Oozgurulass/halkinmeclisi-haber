@@ -118,7 +118,10 @@ if __name__ == "__main__":
         print("GEMINI_API_KEY eklenmemiş. Haberler yedek sesle kalır."); sys.exit(0)
     kayit = json.load(open("ses.json", encoding="utf-8"))
     var = {k["anahtar"] for k in kayit if k.get("surum", 0) >= SURUM}
-    is_ = [(anahtar(h), h["baslik"], [h["baslik"].strip(), *cumleler(h["ozet"])]) for h in json.load(open("akis.json", encoding="utf-8"))]
+    haberler = json.load(open("akis.json", encoding="utf-8"))
+    is_ = [(anahtar(h), h["baslik"], [h["baslik"].strip(), *cumleler(h["ozet"])]) for h in haberler]
+    # Haber videosu oynarken okunan ayrıntılı anlatım, özetin yanında ayrı bir ses olarak hazırlanır.
+    is_ += [(anahtar({"baslik": h["baslik"], "ozet": h["yayin"]["anlatim"]}), h["baslik"], cumleler(h["yayin"]["anlatim"])) for h in haberler if (h.get("yayin") or {}).get("anlatim")]
     akis = {a for a, _, _ in is_}
     dun = (simdi.date() - dt.timedelta(days=1)).isoformat()
     is_ += [(k["anahtar"], k["baslik"], [x[2] for x in k["alt"]]) for k in reversed(kayit) if k["anahtar"] not in akis and k["tarih"] >= dun and k.get("alt")]
