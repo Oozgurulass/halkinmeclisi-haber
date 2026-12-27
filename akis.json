@@ -260,7 +260,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -297,10 +298,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg",
+    "kim": "mikemacmarketing",
+    "lisans": "CC BY 2.0",
+    "ne": "Akıllı telefon ekranındaki sosyal medya uygulama simgeleri"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -1685,10 +1693,17 @@
    "Chadian soldiers"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/The_National_and_Nomadic_Guard_of_Chad_in_N%27Djamena%2C_during_the_2019_Independence_Day_parade.jpg/1280px-The_National_and_Nomadic_Guard_of_Chad_in_N%27Djamena%2C_during_the_2019_Independence_Day_parade.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:The_National_and_Nomadic_Guard_of_Chad_in_N%27Djamena,_during_the_2019_Independence_Day_parade.jpg",
+    "kim": "André Kodmadjingar (VOA)",
+    "lisans": "Public domain",
+    "ne": "Çad askeri geçit töreni"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
