@@ -8,11 +8,11 @@ Haberin resmini ve videosunu gorsel.py seçer."""
 import datetime as dt, json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
-EN_COK = int(os.environ.get("EN_COK") or 3)
+EN_COK = int(os.environ.get("EN_COK") or 5)
 SAKLA = os.environ.get("SAKLA") or "/tmp/hm/videolar.json"
 MODELLER = [m for m in (os.environ.get("HABER_MODEL"), "gemini-3.5-flash-lite", "gemini-3.7-flash", "gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.8-flash") if m]
 KANAL = {"NTV": "UC9TDTjbOjFB9jADmPhSAPsw", "CNN TÜRK": "UCV6zcRug6Hqp1UX_FdyUeBg", "Habertürk": "UCn6dNfiRE_Xunu7iMyvD7AA", "Sözcü": "UCOulx_rep5O4i9y6AyDqVvw", "TRT Haber": "UCBgTP2LOFVPmq15W-RH-WXA",
-         "Anadolu Ajansı": "UCVbZYhcirOke2vipxs4lT2w", "İhlas Haber Ajansı": "UC9dzpl4QlegNww6aHEEowyw", "TGRT Haber": "UCzgrZ-CndOoylh2_e72nSBQ", "Haber Global": "UCtc-a9ZUIg0_5HpsPxEO7Qg", "A Haber": "UCKQhfw-lzz0uKnE1fY1PsAA"}
+         "Anadolu Ajansı": "UCVbZYhcirOke2vipxs4lT2w", "İhlas Haber Ajansı": "UC9dzpl4QlegNww6aHEEowyw", "TGRT Haber": "UCzgrZ-CndOoylh2_e72nSBQ", "Haber Global": "UCtc-a9ZUIg0_5HpsPxEO7Qg", "A Haber": "UCKQhfw-lzz0uKnE1fY1PsAA", "Demirören Haber Ajansı": "UCxdpqtb0HIOdH7RGyfgmJbA", "ANKA": "UCO9AQtN33IP53uiImJ_59OQ"}
 MAGAZIN = r"magazin|paparazzi|burç|astroloji|\bfal\b|ünlü (isim|oyuncu|şarkıcı|sunucu|model|manken)|fenomen|sevgilisi|aşk iddia|dekolte|bikini|\bdizi(si|nin|de)?\b|yeni bölüm|fragman|survivor|masterchef|reyting|iddaa|bahis|casino|piyango|loto\b|kombin|makyaj|diyet|tarifi|rüyada|#shorts|#canlı|canlı yayın|sponsor|katkılarıyla"
 KAT = ["Türkiye", "Dünya", "Siyaset", "Ekonomi", "Eğitim", "Sağlık", "Teknoloji", "Spor", "Yerel"]
 SIMGE = ["para", "dunya", "araba", "kalp", "takvim", "belge", "top", "kep", "yuzde", "arti", "kisi", "simsek", "ev", "terazi", "fabrika", "ilac", "kopru", "kart", "bebek", "pompa", "altin", "sut", "tabak", "gunes", "yagmur", "sepet", "kar", "otobus", "agac", "telefon", "megafon", "basak"]
@@ -105,7 +105,7 @@ DAHA ÖNCE YAZILANLAR:
 VİDEOLAR:
 {l}
 
-Biçim: {{"olaylar": [{{"konu": "kısa ad", "onem": 1-10, "videolar": [numara, ...]}}]}} En çok 10 olay.""")
+Biçim: {{"olaylar": [{{"konu": "kısa ad", "onem": 1-10, "videolar": [numara, ...]}}]}} Yalnız en büyük olaylarla yetinme: iki kanalda geçen ekonomi, sağlık, eğitim, ulaşım, hava, spor, dünya ve yerel haberlerin hepsini say. Daha önce yazılan olayı listeye koyma. En çok 20 olay.""")
     s = []
     for o in sorted(c.get("olaylar", []), key=lambda o: -float(o.get("onem") or 0)):
         k = [nolar[int(i)] for i in o.get("videolar", []) if str(i).isdigit() and int(i) < len(nolar)]
