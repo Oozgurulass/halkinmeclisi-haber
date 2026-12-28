@@ -31,6 +31,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimize ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Havana_-_Harbor_entrance.jpg/1280px-Havana_-_Harbor_entrance.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Havana_-_Harbor_entrance.jpg",
+    "kim": "Roberts & Co., Havana (publisher)",
+    "lisans": "Public domain",
+    "ne": "Havana Limanı girişi ve Morro Kalesi kartpostalı"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -63,6 +75,12 @@
    "kapanis": "Halkın Meclisi TV ana haber bülteni sona erdi, gelişmelerle yeniden karşınızda olacağız.",
    "gecis": "Ekonomi ve üretim başlıklarıyla devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -97,6 +115,18 @@
    "kapanis": "Sapanca Gölündeki su seviyesi artışına dair gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimize ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Acarlar_Floodplain_Forest_%28Acarlar_G%C3%B6l%C3%BC_Longozu%29%2C_Karasu%2C_Sakarya%2C_Turkey_02.jpg/1280px-Acarlar_Floodplain_Forest_%28Acarlar_G%C3%B6l%C3%BC_Longozu%29%2C_Karasu%2C_Sakarya%2C_Turkey_02.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Acarlar_Floodplain_Forest_(Acarlar_G%C3%B6l%C3%BC_Longozu),_Karasu,_Sakarya,_Turkey_02.jpg",
+    "kim": "Murat Özsoy 1958",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Sapanca Gölü ve yürüyüş yolu"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -131,10 +161,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/33700_Tepe-G%C3%BClnar-Mersin%2C_Turkey_-_panoramio.jpg/1280px-33700_Tepe-G%C3%BClnar-Mersin%2C_Turkey_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:33700_Tepe-G%C3%BClnar-Mersin,_Turkey_-_panoramio.jpg",
+    "kim": "MERMERCİ ÖZGÜR",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Mersin Gülnar dağ ve yol manzarası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -628,7 +665,7 @@
    "resim": null,
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
