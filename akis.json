@@ -1,5 +1,39 @@
 [
  {
+  "no": "20261228-solunum-yolu-enfeksiyonlari-artarken-hastanelerde-yogun",
+  "baslik": "Solunum yolu enfeksiyonları artarken hastanelerde yoğunluk yaşanıyor",
+  "ozet": "Solunum yolu enfeksiyonları ve grip vakalarındaki artış hastanelerde yoğunluk oluştururken, uzmanlar aşı çağrısında bulundu. Sağlık Bakanlığı ise artışın mevsimsel olduğunu belirtti.",
+  "metin": "Solunum yolu enfeksiyonlarıyla hastanelere yapılan başvurularda yaşanan artış, acil servislerdeki yoğunluk ve yatak kapasitesi konularını yeniden gündeme taşıdı. Sağlık Bakanlığı, vaka artışının mevsimsel olduğunu ve mevcut aşamada bir salgın bulunmadığını vurgularken, sahadaki hekimler ise başvuru sayısındaki yükselişin klinik tabloyu ağırlaştırdığını ifade ediyor.\n\nAcil Tıp Uzmanı Doç. Dr. Ömerul Faruk Aydın, muayene ve tetkikleri tamamlanan hastaların yatış beklerken aynı sedyelerde beklemek zorunda kaldığını, oksijen desteğine ihtiyaç duyan ve taburcu edilemeyen vakaların yeni hastalara alan açmayı zorlaştırdığını belirtti. Aydın, sorunun yalnızca hastalık sayısından değil, sistemin bu yükselişe ne kadar hazırlandığından kaynaklandığını dile getirdi. PCR test sonuçlarında tek bir virüse rastlanmadığını, influenza A(H1N1)pdm09 ile birlikte SARS-CoV-2, rinovirüsler, parainfluenza ve adenovirüslere de sıkça ulaşıldığı aktarıldı.\n\nDiğer yandan, aşı tedarikindeki gecikmelerin risk grubundaki bireyleri etkilediği ifade edildi. Uzmanlar, özellikle yaşlılar, kronik hastalığı bulunanlar ve bağışıklık sistemi baskılanmış kişilerin aşılanmasının önemine dikkat çekiyor.\n\nDünya Sağlık Örgütünün verilerine göre, küresel COVID-19 test pozitiflik oranı yüzde 10 seviyesine yükseldi. Dünya genelinde virüsler dolaşımını sürdürürken, mevcut veriler yeni bir pandemi başladığını göstermiyor. Avrupa genelinde de benzer bir tablo görülüyor. Komşu ülke Yunanistan'da grip ve Kovid-19 vakaları artış gösterirken, uzmanlar son 8 yılın en yoğun grip dönemlerinden birinin yaşanabileceği uyarısında bulunarak risk grubundaki vatandaşlara aşı çağrısı yaptı.",
+  "kategori": "Sağlık",
+  "il": null,
+  "olay_tarihi": "2026-12-28",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "10",
+   "kucuk": "Hastanelerde solunum yolu yoğunluğu",
+   "simge": "ilac"
+  },
+  "kaynaklar": [
+   "https://www.cumhuriyet.com.tr/saglik/solunum-yolu-enfeksiyonlarinda-yasanan-artis-hastanelerde-hizmeti-aksatiyor-2568543",
+   "https://www.haberturk.com/dunya/yunanistan-da-grip-vakalarindaki-artis-hastanelerde-yogunluga-neden-oldu-3938244",
+   "https://www.haberturk.com/bilgi/foto/covid-geri-mi-geldi-koronavirus-salgini-mi-basliyor-dso-den-vaka-artisi-ve-yeni-varyant-aciklamasi-3937457"
+  ],
+  "kaynak_adlari": [
+   "Cumhuriyet",
+   "Habertürk",
+   "Habertürk"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Solunum yolu enfeksiyonlarında yaşanan artış hastanelerde yoğunluğa yol açarken, uzmanlardan ve sağlık otoritelerinden art arda uyarılar geliyor. Komşu ülkede ve dünyada son durum ne, hastanelerdeki yoğunluğun sebebi nedir?",
+   "anlatim": "Hastanelerin acil servislerinde solunum yolu enfeksiyonları nedeniyle yoğunluk yaşanırken, Sağlık Bakanlığı artışın mevsimsel olduğunu belirtiyor. Uzmanlar ise PCR testlerinde çoklu virüslere rastlandığını ve yatış bekleyen hastaların servis kapasitelerini zorladığını aktarıyor. Dünya Sağlık Örgütü verilerine göre küresel test pozitiflik oranı yüzde 10'a yükselirken, yeni bir pandemi durumu bulunmuyor.",
+   "kapanis": "Sağlık gündemindeki gelişmeleri aktarmaya devam edeceğiz.",
+   "gecis": "Bültenimiz ekonomi haberleriyle devam ediyor.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20261228-is-sagligi-ve-guvenligi-politika-belgesi-resmi-gazete-d",
   "baslik": "İş sağlığı ve güvenliği politika belgesi Resmi Gazete'de yayımlandı",
   "ozet": "2027 ile 2031 yılları arasındaki dönemi kapsayan yeni iş sağlığı ve güvenliği politika belgesi Resmi Gazete'de yayımlandı. Tüm iş yerlerini ve çalışanları hedefleyen belge, Çalışma ve Sosyal Güvenlik Bakanlığı koordinasyonunda hazırlandı.",
