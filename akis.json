@@ -29,6 +29,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Sıradan haberlerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Hatay_K%C4%B1r%C4%B1khan_G%C3%B6lba%C5%9F%C4%B1.jpg/1280px-Hatay_K%C4%B1r%C4%B1khan_G%C3%B6lba%C5%9F%C4%B1.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Hatay_K%C4%B1r%C4%B1khan_G%C3%B6lba%C5%9F%C4%B1.jpg",
+    "kim": "Ahmet Yasin Balcıoğlu",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Hatay'ın Kırıkhan ilçesindeki Gölbaşı Gölü'nden bir görünüm"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -63,6 +75,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ana haber bültenimiz diğer önemli başlıklarla sürüyor.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hakkari.jpg/1280px-Hakkari.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Hakkari.jpg",
+    "kim": "VOA",
+    "lisans": "Public domain",
+    "ne": "Hakkari şehir genel görünümü ve dağlar"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -95,6 +119,12 @@
    "kapanis": "Savunma sanayisindeki bu gelişmeleri yakından takip etmeyi sürdüreceğiz.",
    "gecis": "Ekonomi bülteniyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -127,6 +157,18 @@
    "kapanis": "Tüketicilerin haklarını korumak için attığı adımları takip etmeye devam edeceğiz.",
    "gecis": "Ekonomi bülteni ile devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Antalya%2C_Turkey_2022_-_TerraCity.jpg/1280px-Antalya%2C_Turkey_2022_-_TerraCity.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Antalya,_Turkey_2022_-_TerraCity.jpg",
+    "kim": "Sharon Hahn Darlin",
+    "lisans": "CC BY 2.0",
+    "ne": "Antalya'da bir alışveriş merkezi"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -161,6 +203,18 @@
    "kapanis": "Halkın Meclisi TV ana haber bülteni sona erdi, esen kalın.",
    "gecis": "Gündemin diğer başlıklarıyla devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Cevahir_Shopping_Mall_in_Istanbul.jpg/1280px-Cevahir_Shopping_Mall_in_Istanbul.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cevahir_Shopping_Mall_in_Istanbul.jpg",
+    "kim": "CherryX",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Cevahir Alışveriş Merkezi içi"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
