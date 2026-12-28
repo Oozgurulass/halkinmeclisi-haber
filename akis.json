@@ -1,5 +1,37 @@
 [
  {
+  "no": "20261228-akkuyu-nukleer-guc-santrali-nde-ilk-elektrik-sebekeye-v",
+  "baslik": "Akkuyu Nükleer Güç Santrali'nde ilk elektrik şebekeye verilecek",
+  "ozet": "Mersin'deki Akkuyu Nükleer Güç Santrali'nde birinci ünitede nükleer yakıtla ilgili işlemler başladı. İlk elektriğin şebekeye verilmesi 4 ay içinde planlanıyor.",
+  "metin": "Mersin'in Gülnar ilçesinde yapımı süren Akkuyu Nükleer Güç Santrali'nde Yıl Sonu Değerlendirme Toplantısı gerçekleştirildi. Birinci Güç Ünitesi Ana Kontrol Odası'ndaki programa Enerji ve Tabii Kaynaklar Bakan Yardımcısı Zafer Demircan ve Rusya Devlet Nükleer Enerji Kuruluşu Rosatom Genel Müdürü Aleksey Likhachev katıldı.\n\nToplantıda, Akkuyu Nükleer AŞ Genel Müdürü Sergei Butckikh ve Genel Müdür Birinci Yardımcısı ve Teknik Direktörü Andrey Zhukov, projede gelinen aşama ve fiziksel başlatma programı çalışmaları hakkında bilgi verdi. Programda ayrıca iki mühendise Nükleer Düzenleme Kurumu tarafından verilen yetki belgeleri takdim edildi ve nükleer yakıtla gerçekleşecek fiziksel başlatma işlemlerine ilişkin video izlendi.\n\n## İlk Yakıt İşlemleri Başladı\n\nRosatom Genel Müdürü Aleksey Likhachev, yıl sonuna kadar başlatma işlemlerine geçileceğini taahhüt ettiklerini belirterek pandemi, depremler ve yaptırımlara rağmen fiziksel başlatma aşamasına geçildiğini ifade etti. Gerçek nükleer yakıtla çalışmaya geçildiğini belirten Likhachev, nükleer yakıtla ilgili işlemlerin başladığını açıkladı.\n\nKontrol sürecinin ardından nükleer yakıtın reaktöre yükleneceğini, ardından reaktörün gücünün artırılacağını belirten Likhachev, bu işlemler için önümüzdeki yılın ilk üç aylık döneminin öngörüldüğünü kaydetti. Mart sonu ile nisan başı itibarıyla üretilen ilk elektriğin Türkiye'nin elektrik şebekesine istikrarlı bir şekilde verilmeye başlanmasını ümit ettiklerini dile getirdi.\n\n## Sinop NGS İçin Plan Önerisi\n\nAkkuyu Nükleer AŞ sermayesine bir Türk şirketinin ortak olmasına yönelik görüşmelerin sürdüğünü belirten Likhachev, Sinop'ta yapılması planlanan nükleer güç santraline ilişkin de açıklamalarda bulundu. Karadeniz kıyısındaki Sinop sahasına ilişkin paylaşılan verilerden hareketle Sinop NGS için kavramsal bir genel yerleşim planı önerdiklerini aktaran Likhachev, Akkuyu'ya benzer coğrafi yapısı nedeniyle deniz suyu kullanım teknolojilerinin orada da uygulanabileceğini ifade etti.",
+  "kategori": "Ekonomi",
+  "il": "Mersin",
+  "olay_tarihi": "2026-12-28",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "AKKUYU",
+   "kucuk": "Akkuyu Nükleer Güç Santrali",
+   "simge": "fabrika"
+  },
+  "kaynaklar": [
+   "https://www.haberturk.com/ekonomi/akkuyu-da-ilk-elektrik-4-ay-icinde-verilecek-3938390",
+   "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-ilk-elektrigin-4-ay-icinde-sebekeye-verilmesi-planlaniyor/4173241"
+  ],
+  "kaynak_adlari": [
+   "Habertürk",
+   "Anadolu Ajansı"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Mersin'deki Akkuyu Nükleer Güç Santrali'nde nükleer yakıtla ilgili işlemler başladı. Üretilecek ilk elektriğin şebekeye verilmesi hedefleniyor.",
+   "anlatim": "Mersin'in Gülnar ilçesindeki Akkuyu Nükleer Güç Santrali'nde değerlendirme toplantısı düzenlendi. Programda birinci ünitede nükleer yakıtla fiziksel başlatma işlemleri ele alındı. Yetkililer, nükleer yakıt işlemlerinin başladığını ve sürecin ardından ilk elektriğin şebekeye aktarılmasının planlandığını bildirdi.",
+   "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
+   "gecis": "Ekonomi bülteni ile devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20261228-turksat-6a-yorungesinde-iki-yili-geride-birakti",
   "baslik": "Türksat 6A yörüngesinde iki yılı geride bıraktı",
   "ozet": "Türkiye'nin ilk yerli haberleşme uydusu uzaydaki ikinci yılını tamamladı. Uydu, bu süreçte Dünya etrafında 732 tur attı.",
