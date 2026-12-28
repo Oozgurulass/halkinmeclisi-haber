@@ -31,6 +31,12 @@
    "kapanis": "Ekonomi gündemindeki gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomideki bu gelişmelerin ardından şimdi haber turumuza devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -65,6 +71,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomideki diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Presidential_Palace_Main.jpg/1280px-Presidential_Palace_Main.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Presidential_Palace_Main.jpg",
+    "kim": "Metuboy",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Cumhurbaşkanlığı Külliyesi ana giriş kapısı"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -97,6 +115,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Merkez haber merkezimizle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cankurtaran%2C_Denizli_%2805072024%29_-_53837008216.jpg/1280px-Cankurtaran%2C_Denizli_%2805072024%29_-_53837008216.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cankurtaran,_Denizli_(05072024)_-_53837008216.jpg",
+    "kim": "Kadı Kadı",
+    "lisans": "CC BY 2.0",
+    "ne": "Denizli karayolu manzarası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -131,6 +161,18 @@
    "kapanis": "Gıda güvenliği denetimlerine ilişkin gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Gündemdeki diğer haberlerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/TC_Tar%C4%B1m_ve_Orman_Bakanl%C4%B1%C4%9F%C4%B1%2C_T%C3%BCrk_Bayra%C4%9F%C4%B1_inik.jpg/1280px-TC_Tar%C4%B1m_ve_Orman_Bakanl%C4%B1%C4%9F%C4%B1%2C_T%C3%BCrk_Bayra%C4%9F%C4%B1_inik.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:TC_Tar%C4%B1m_ve_Orman_Bakanl%C4%B1%C4%9F%C4%B1,_T%C3%BCrk_Bayra%C4%9F%C4%B1_inik.jpg",
+    "kim": "Modern primat",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "T.C. Tarım ve Orman Bakanlığı ana binası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -163,6 +205,18 @@
    "kapanis": "Kamu personeli alımına ilişkin tüm detayları aktardık.",
    "gecis": "Ekonomi turumuz devam ediyor.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ak_Saray_-_Presidential_Palace_Ankara_2014_002.jpg/1280px-Ak_Saray_-_Presidential_Palace_Ankara_2014_002.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ak_Saray_-_Presidential_Palace_Ankara_2014_002.jpg",
+    "kim": "Ex13",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Cumhurbaşkanlığı Külliyesi binası Ankara"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
