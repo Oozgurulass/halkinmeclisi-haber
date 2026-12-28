@@ -7,7 +7,7 @@ import hak
 from ses import anahtar, cumleler, okunus, simdi, sinirlar, sozluk
 import datetime as dt
 
-SURUM, SES, MODEL = 3, "Kore", os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash-tts"
+SURUM, SES, MODEL = 4, "Kore", os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash-tts"
 # Kısa tutulur: uzun tarif, sesin haberden habere değişmesine yol açar.
 TARZ = "Calm professional Turkish TV news anchor, steady pace."
 GRUP = 4  # bir istekte okunan haber. Daha kalabalık grupta ses sona doğru kalınlaşıyor (28.12.2026 ölçümü: 216 Hz ile başlayıp 176 Hz ile bitti)
@@ -21,14 +21,15 @@ _modeller = None
 
 
 def modeller():
-    """Aynı sesi (Kore) okuyabilen Google modelleri. Her modelin günlük ücretsiz hakkı ayrıdır; birinin hakkı bitince sıradaki denenir."""
+    """Aynı sesi (Kore) okuyabilen Google modelleri. Her modelin günlük ücretsiz hakkı ayrıdır; birinin hakkı bitince sıradaki denenir.
+    3.8'den eski modeller kullanılmaz: sesleri boğuk ve hızlı, site sahibi beğenmedi (29.12.2026)."""
     global _modeller
     if _modeller is None:
         _modeller = [MODEL]
         try:
             r = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000", headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
             l = [m["name"].split("/")[-1] for m in json.load(urllib.request.urlopen(r, timeout=30)).get("models", [])]
-            _modeller += sorted((m for m in l if "tts" in m and m != MODEL), key=lambda m: ("flash" not in m, [-int(x) for x in re.findall(r"\d+", m)[:2]]))
+            _modeller += sorted((m for m in l if "tts" in m and "3.8" in m and m != MODEL), key=lambda m: ("flash" not in m, [-int(x) for x in re.findall(r"\d+", m)[:2]]))
         except (OSError, ValueError, KeyError) as e:
             print("Model listesi alınamadı:", e)
         print("Ses modelleri:", ", ".join(_modeller), flush=True)
@@ -46,25 +47,12 @@ def iste(metin):
 
 
 def tek_iste(metin, model):
-    if "3.8" not in model:  # eski modeller tarifi ayrı alanda almaz, metnin başında alır
-        return eski_iste(metin, model)
     govde = {"model": model, "input": [{"type": "user_input", "content": [{"type": "text", "text": metin, "annotations": [{"type": "speech_metadata", "style": TARZ}]}]}],
              "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": SES}]}}
     r = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", json.dumps(govde).encode(), {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
     c = gonder(r)
     b = next(x["data"] for s in reversed(c["steps"]) if s.get("type") == "model_output" for x in s["content"] if x.get("type") == "audio")
     return coz(base64.b64decode(b))
-
-
-def eski_iste(metin, model):
-    govde = {"contents": [{"parts": [{"text": "Read aloud in Turkish as a " + TARZ[0].lower() + TARZ[1:] + "\n\n" + metin.replace("<long pause>", "[long pause]")}]}],
-             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": SES}}}}}
-    r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", json.dumps(govde).encode(), {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
-    c = gonder(r)
-    try:
-        return coz(base64.b64decode(next(x["inlineData"]["data"] for x in c["candidates"][0]["content"]["parts"] if "inlineData" in x)))
-    except (KeyError, IndexError, StopIteration):
-        raise RuntimeError("ses gelmedi: " + json.dumps(c)[:200])
 
 
 def gonder(r):
@@ -177,7 +165,7 @@ def yedek(is_, en_cok=12):
 
 if __name__ == "__main__":
     kayit = json.load(open("ses.json", encoding="utf-8"))
-    var = {k["anahtar"] for k in kayit if k.get("surum", 0) >= SURUM}
+    var = {k["anahtar"] for k in kayit if k.get("surum", 0) >= 3 and not k.get("kotu")}  # "kotu": beğenilmeyen ses, yeniden okunur
     haberler = json.load(open("akis.json", encoding="utf-8"))
     # Haber bir kez ve tam okunur: ayrıntılı anlatım. Anlatımı olmayan haberde başlık ve özet okunur.
     is_ = []

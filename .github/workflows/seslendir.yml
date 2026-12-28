@@ -5,6 +5,7 @@ on:
     paths: [akis.json]
   schedule:
     - cron: "47 */3 * * *"
+    - cron: "6,26 8 * * *"  # 11.06 ve 11.26: ücretsiz hak yenilenince bekleyen haberler doğal sesle okunur
   workflow_dispatch:
 permissions:
   contents: write
