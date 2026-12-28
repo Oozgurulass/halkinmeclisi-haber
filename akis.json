@@ -31,6 +31,12 @@
    "kapanis": "Halkın Meclisi TV ana haber bülteni sona erdi, gelişmelerle yeniden karşınızda olacağız.",
    "gecis": "Uzay teknolojilerindeki bu gelişmenin ardından şimdi ekonomideki son duruma bakıyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -65,6 +71,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültene ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mu%C4%9Fla_188.JPG/1280px-Mu%C4%9Fla_188.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mu%C4%9Fla_188.JPG",
+    "kim": "Perencal",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Muğla genel görünümü"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -99,6 +117,18 @@
    "kapanis": "Sağlık alanındaki yeni araç alımları ve törene ilişkin gelişmeler izleyicilerimize bu şekilde aktarıldı.",
    "gecis": "Bültene ekonomi gelişmeleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Emergency_Ambulance_%28Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%29_%28T%C3%BCrkiye%29.jpg/1280px-Emergency_Ambulance_%28Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%29_%28T%C3%BCrkiye%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Emergency_Ambulance_(Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1)_(T%C3%BCrkiye).jpg",
+    "kim": "Zalasem1",
+    "lisans": "CC BY 4.0",
+    "ne": "Sağlık Bakanlığı 112 ambulansı"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -177,10 +207,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/03_-_Friedrich-Bayer-Stra%C3%9Fe%2C_Leverkusen%2C_Germany.jpg/1280px-03_-_Friedrich-Bayer-Stra%C3%9Fe%2C_Leverkusen%2C_Germany.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:03_-_Friedrich-Bayer-Stra%C3%9Fe,_Leverkusen,_Germany.jpg",
+    "kim": "Hermann Herter",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Leverkusen'de bir sokak tabelası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -398,7 +435,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
