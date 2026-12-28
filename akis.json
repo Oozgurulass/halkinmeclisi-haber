@@ -29,6 +29,18 @@
    "kapanis": "Halkın Meclisi TV bağımsız bülteni sona erdi, gelişmelerle yeniden karşınızda olacağız.",
    "gecis": "Siber güvenikteki son durum ekonomiyi ve günlük yaşamı nasıl etkiliyor, sırada bu var.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "kim": "BalticServers.com",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Bir veri merkezindeki sunucu odası ve sunucu rafları"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -61,6 +73,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Stüdyoda gündemin diğer başlıklarıyla devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bridge_Over_Seyhan_River.JPG/1280px-Bridge_Over_Seyhan_River.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Bridge_Over_Seyhan_River.JPG",
+    "kim": "Zeynel Cebeci",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Adana'da Tarsus-Adana-Gaziantep otoyolu köprüsü"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -95,6 +119,12 @@
    "kapanis": "Yeni yılın tüm insanlığa sağlık ve huzur getirmesi dileğiyle.",
    "gecis": "Ekonomi dünyasındaki son gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -575,6 +605,18 @@
    "kapanis": "Kamu istihdamı ve çalışma hayatındaki gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi ve çalışma hayatındaki diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/K%C4%B1y%C4%B1_Emniyeti_Genel_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC%2C_%C3%9Csk%C3%BCdar.jpg/1280px-K%C4%B1y%C4%B1_Emniyeti_Genel_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC%2C_%C3%9Csk%C3%BCdar.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:K%C4%B1y%C4%B1_Emniyeti_Genel_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC,_%C3%9Csk%C3%BCdar.jpg",
+    "kim": "Tarih",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Kıyı Emniyeti Genel Mürlüğü binası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -829,6 +871,12 @@
    "kapanis": "Kamu istihdamındaki bu gelişmeleri sizlere aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi bültenine piyasa verileriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
