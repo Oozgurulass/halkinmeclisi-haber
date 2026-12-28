@@ -1,5 +1,103 @@
 [
  {
+  "no": "20261228-avrupa-genelinde-siber-saldirilar-son-ceyrekte-hizla-ar",
+  "baslik": "Avrupa genelinde siber saldırılar son çeyrekte hızla arttı",
+  "ozet": "Avrupa genelinde siber saldırı vakaları son çeyrekte yüzde 207 oranında artış gösterdi. Uzmanlar olası ödeme kesintilerine karşı vatandaşlara nakit bulundurma çağrısı yapıyor.",
+  "metin": "Avrupa genelinde son dönemde telekomünikasyondan perakendeye, ulaşımdan enerjiye kadar pek çok sektör siber saldırıların hedefi oldu. Güvenlik raporlarına göre, kıta genelinde son 12 ayda binlerce siber olay kayda geçti. Özellikle son çeyrekte vaka sayısının önceki döneme kıyasla yüzde 207 oranında artış gösterdiği bildirildi.\n\nYetkililer ve güvenlik kurumları, yapay zeka araçlarının saldırı sürelerini kısalttığına dikkat çekti. Daha önce haftalar süren sızma işlemlerinin artık çok daha kısa sürelerde gerçekleştirilebildiği ifade edildi. Saldırganların yapay zekayı kod yazma ve güvenlik açığı tarama süreçlerinde aktif olarak kullandığı kaydedildi.\n\n## Şirketler ve kurumlar hedef alındı\n\nAralık ayının son günlerinde pek çok büyük şirket ve tedarikçi firmalar peş peşe saldırı duyuruları yaptı. İngiltere'deki bir telekomünikasyon şirketi ile bazı hava yolu firmaları ve enerji şirketleri siber saldırılardan etkilendi. Fransa, Almanya, İspanya ve Hollanda gibi ülkelerde perakende, faturalama ve kamu hizmetleri sunan platformlarda geçici aksamalar yaşandı.\n\nSadece dijital veri sızıntıları değil, fiziksel yaşamı etkileyen olaylar da rapor edildi. Fransa başta olmak üzere bazı Avrupa ülkelerinde süpermarketlerin soğutma sistemlerine uzaktan müdahale edildiği ve gıdaların zarar gördüğü açıklandı.\n\n## Vatandaşlara nakit önerisi\n\nÖdeme sistemlerinde yaşanabilecek olası kesintilere karşı kurumlar hanelere tedbir çağrısında bulundu. Avrupa Komisyonu'nun kriz hazırlık rehberinde, vatandaşların ilk 72 saatlik temel ihtiyaçlarını karşılayabilecek kadar nakit parayı acil durum çantasında bulundurması tavsiye edildi.",
+  "kategori": "Teknoloji",
+  "il": null,
+  "olay_tarihi": "2026-12-28",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "YÜZDE 207",
+   "kucuk": "Avrupa'da siber saldırı artışı",
+   "simge": "telefon"
+  },
+  "kaynaklar": [
+   "https://www.sozcu.com.tr/avrupa-da-siber-saldirilar-son-ceyrekte-yuzde-207-artti-p394305",
+   "https://www.aa.com.tr/tr/dunya/avrupada-siber-saldirilar-son-ceyrekte-yuzde-207-artti/4173035"
+  ],
+  "kaynak_adlari": [
+   "Sözcü",
+   "Anadolu Ajansı"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Avrupa'da siber saldırılar son çeyrekte rekor düzeyde arttı. Yapay zeka destekli saldırılar günlük yaşamı ve ödeme sistemlerini nasıl etkiliyor?",
+   "anlatim": "Avrupa genelinde son çeyrekte siber saldırı vakalarında yüzde 207 oranında artış yaşandı. Telekomünikasyon, enerji ve ulaşım sektörleri hedef alınırken, ödeme sistemlerindeki olası kesintilere karşı vatandaşlara ilk 72 saatlik acil ihtiyaçlar için nakit bulundurma önerisi yapıldı.",
+   "kapanis": "Halkın Meclisi TV bağımsız bülteni sona erdi, gelişmelerle yeniden karşınızda olacağız.",
+   "gecis": "Siber güvenikteki son durum ekonomiyi ve günlük yaşamı nasıl etkiliyor, sırada bu var.",
+   "basla": "0"
+  }
+ },
+ {
+  "no": "20261228-adana-da-seyir-halindeki-isci-servisi-tamamen-yandi",
+  "baslik": "Adana'da seyir halindeki işçi servisi tamamen yandı",
+  "ozet": "Adana otoyolunda ilerleyen işçi minibüsü henüz bilinmeyen nedenle alev aldı. Sürücünün aracı kenara çekmesiyle işçiler yara almadan kurtuldu.",
+  "metin": "Adana'da Tarsus-Adana-Gaziantep otoyolunda sabah saatlerinde yaşanan olayda, işçileri taşıyan bir servis minibüsü seyir halindeyken henüz belirlenemeyen bir sebeple alev aldı.\n\nAraçta ilerleyenler dumanları fark etti. Sürücü soğukkanlılıkla aracı yolun sağına ve emniyet şeridine çekti. İçerideki işçiler hızla araçtan inerek güvenli bir alana geçti. Sürücünün tahliyenin ardından yaptığı ihbar üzerine olay yerine itfaiye ekipleri sevk edildi.\n\nEkiplerin müdahalesiyle yangın söndürüldü ancak servis minibüsü tamamen yanarak kullanılamaz ve hurda hale geldi. Yetkililer yangının çıkış nedenini araştırmak için inceleme başlattı.",
+  "kategori": "Yerel",
+  "il": "Adana",
+  "olay_tarihi": "2026-12-28",
+  "son_gun": "2026-12-29",
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "ALEV",
+   "kucuk": "Yanan servis minibüsü",
+   "simge": "otobus"
+  },
+  "kaynaklar": [
+   "https://www.haberturk.com/gundem/adana-da-iscileri-tasiyan-minibus-alev-topuna-dondu-3938350",
+   "https://www.sozcu.com.tr/isci-servisi-alev-topuna-dondu-canlarini-zor-kurtardilar-p394306"
+  ],
+  "kaynak_adlari": [
+   "Habertürk",
+   "Sözcü"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Adana'da otoyolda seyreden işçi servisinden dumanlar yükseldi, araç kısa sürede alev topuna döndü. Şans eseri yaralanan olmadı.",
+   "anlatim": "Tarsus-Adana-Gaziantep otoyolunda işçileri taşıyan minibüs seyir halindeyken bilinmeyen bir nedenle yandı. Sürücü aracı emniyet şeridine çekerek içerideki işçileri tahliye etmeyi başardı. İhbar üzerine gelen itfaiye ekipleri alevleri söndürdü. Olayda yaralanan olmazken minibüs tamamen yanarak kullanılamaz hale geldi.",
+   "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
+   "gecis": "Stüdyoda gündemin diğer başlıklarıyla devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
+  "no": "20261228-2027-yilbasi-tatili-ve-31-aralik-mesai-durumu",
+  "baslik": "2027 yılbaşı tatili ve 31 Aralık mesai durumu",
+  "ozet": "Yılbaşı tatili 1 Ocak Cuma günü resmi tatil olarak uygulanacak ve hafta sonuyla birleşecek. 31 Aralık Perşembe günü ise okullarda eğitim ve kamu kurumlarında mesai normal düzeninde sürecek.",
+  "metin": "Yeni yıla sayılı günler kala milyonlarca öğrenci ve çalışan yılbaşı tatili takvimini araştırmaya başladı. 2027 yılının ilk günü olan 1 Ocak Cuma günü, Ulusal Bayram ve Genel Tatiller Kanunu kapsamında resmi tatil olarak idrak edilecek.\n\n## 31 Aralık Perşembe günü tatil mi\n\nUlusal Bayram ve Genel Tatiller Hakkında Kanun'a göre 31 Aralık resmi tatil kapsamında yer almıyor. Ek bir idari izin kararı alınmadığı takdirde, yılın son günü olan 31 Aralık Perşembe tarihinde okullarda eğitim tam gün devam edecek. İlkokul, ortaokul ve liselerde dersler her zamanki saatlerinde işlenecek, üniversiteler ise kendi akademik takvimlerine göre faaliyetini sürdürecek.\n\nKamu kurumları, bankalar, borsalar, valilikler, kaymakamlıklar, belediyeler, nüfus müdürlükleri ve vergi daireleri perşembe günü normal çalışma düzeniyle hizmet vermeye devam edecek. Özel sektörde ise çalışma saatleri ve olası izinler şirketlerin kendi kararları doğrultusunda şekillenecek.\n\n## Tatil süresi ve çalışma düzeni\n\n1 Ocak Cuma gününün resmi tatil olması sayesinde, hafta sonu tatili yapan çalışanlar ve öğrenciler cuma, cumartesi ve pazar olmak üzere toplam üç gün tatil yapma imkanı bulacak. Normal mesai ve eğitim hayatı 4 Ocak Pazartesi günü yeniden başlayacak.",
+  "kategori": "Türkiye",
+  "il": null,
+  "olay_tarihi": "2026-12-28",
+  "son_gun": "2027-01-01",
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "3 GÜN",
+   "kucuk": "Yılbaşı tatili takvimi açıklandı",
+   "simge": "takvim"
+  },
+  "kaynaklar": [
+   "https://www.cnnturk.com/egitim/31-aralik-okullar-tatil-mi-yarim-gun-mu-yilbasinda-okullar-tatil-mi-31-aralik-persembe-okul-var-mi-meb-takvimine-gore-yilbasi-tatili-3514243",
+   "https://www.ntv.com.tr/turkiye/galeri-31-aralik-persembe-yarim-gun-mu-okullar-tatil-mi-1-ocak-resmi-tatil-mi-1757595",
+   "https://www.cumhuriyet.com.tr/yasam/yilbasi-tatili-kac-gun-olacak-yilbasi-tatili-hafta-sonuyla-birlesiyor-mu-31-aralik-persembe-tatil-mi-2568601"
+  ],
+  "kaynak_adlari": [
+   "CNN TÜRK",
+   "NTV",
+   "Cumhuriyet"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Milyonlarca vatandaşın merakla beklediği yılbaşı tatili takvimi netleşti. 31 Aralık Perşembe günü okullarda ve kamu kurumlarında mesai düzeni nasıl olacak?",
+   "anlatim": "Yeni yıla giriş yapılırken 1 Ocak Cuma gününün resmi tatil olduğu bildirildi. 31 Aralık Perşembe gününün resmi tatil veya yarım gün statüsünde bulunmadığı kaydedildi. Okullarda ve kamu kurumlarında normal mesai düzeninin süreceği aktarıldı. Hafta sonuyla birleşen tatilin üç gün süreceği açıklandı.",
+   "kapanis": "Yeni yılın tüm insanlığa sağlık ve huzur getirmesi dileğiyle.",
+   "gecis": "Ekonomi dünyasındaki son gelişmelerle devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20261228-okul-mudurunun-supheli-olumune-iliskin-sorusturmada-2-k",
   "baslik": "Okul müdürünün şüpheli ölümüne ilişkin soruşturmada 2 kişi tutuklandı",
   "ozet": "İstanbul'da bir lise müdürünün Yalova'da ölü bulunmasıyla ilgili soruşturmada iki kişi tutuklandı. Olay öncesinde yapay zeka görüntüleriyle şantaj yapıldığı iddia edildi.",
