@@ -10,7 +10,7 @@ import datetime as dt
 SURUM, SES, MODEL = 3, "Kore", os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash-tts"
 # Kısa tutulur: uzun tarif, sesin haberden habere değişmesine yol açar.
 TARZ = "Calm professional Turkish TV news anchor, steady pace."
-GRUP = 8  # bir istekte okunan haber: ücretsiz hak istek sayısıyla sınırlı olduğu için haberler birlikte okutulur
+GRUP = 4  # bir istekte okunan haber. Daha kalabalık grupta ses sona doğru kalınlaşıyor (28.12.2026 ölçümü: 216 Hz ile başlayıp 176 Hz ile bitti)
 
 
 class HakBitti(Exception):
