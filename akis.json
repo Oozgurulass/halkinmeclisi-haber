@@ -29,6 +29,12 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi bülteni ile devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -65,10 +71,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/T%C3%BCrksat_6A_maketi.jpg/1280px-T%C3%BCrksat_6A_maketi.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:T%C3%BCrksat_6A_maketi.jpg",
+    "kim": "Kayra",
+    "lisans": "CC BY 4.0",
+    "ne": "Türksat 6A uydusunun maketi"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -464,11 +477,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/View_of_underground_shelter_at_Ludlow_Massacre_site.jpg/1280px-View_of_underground_shelter_at_Ludlow_Massacre_site.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:View_of_underground_shelter_at_Ludlow_Massacre_site.jpg",
+    "kim": "Jenshields1972",
+    "lisans": "CC0",
+    "ne": "Yeraltı sığınağı kapağı ve tel örgü"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
@@ -508,7 +527,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -545,10 +565,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Amasya_12.jpg/1280px-Amasya_12.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Amasya_12.jpg",
+    "kim": "Zeynel Cebeci",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Amasya şehir merkezi ve Yeşilırmak manzarası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
