@@ -6,7 +6,7 @@
 4. Seçilen video ayrıca baştan sona izlenir: kanal logosu, yazı, reklam, ilgisiz bölüm varsa elenir.
 Sonuç akis.json içinde "gorsel_ai" alanına yazılır, site resmi ve videoyu oradan alır."""
 import base64, datetime as dt, html, json, os, re, sys, urllib.parse, urllib.request
-import haber
+import hak, haber
 from haber import HakBitti, gemini, simdi
 
 # Göze dayalı seçimde önce güçlü modeller denenir.
@@ -83,7 +83,7 @@ def sec(h, yasak):
         s["resim"] = s["resim"] or y["resim"]
         if not (s["video"] or s["hazir"]):
             s["video"], s["hazir"] = y["video"], y["hazir"]
-        if s["resim"] and (s["video"] or s["hazir"]):
+        if s["resim"]:  # resim bulunduysa yalnız video için ikinci arama yapılmaz, ücretsiz hak habere kalır
             break
     return s
 
@@ -175,6 +175,8 @@ def main():
     for h in yeni + bos:
         if h["olay_tarihi"] < son or n >= EN_COK:
             continue
+        if hak.kalan() < 0:
+            print("Bu saatin payı bitti, görseller sonraki turda sürer."); break
         o = eski(h)
         print("-", h["baslik"][:90], flush=True)
         try:

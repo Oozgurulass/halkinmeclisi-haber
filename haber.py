@@ -7,6 +7,7 @@
 Haberin resmini ve videosunu gorsel.py seçer."""
 import datetime as dt, json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 import html, urllib.robotparser
+import hak
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
@@ -128,7 +129,7 @@ def gemini(istek, video=None, ekler=None):
     istek += "\n\nYalnız geçerli bir JSON nesnesi döndür, başka hiçbir şey yazma."
     kok = "https://generativelanguage.googleapis.com/v1beta/"
     son = ""
-    for m in list(MODELLER):
+    for m in [m for m in MODELLER if hak.acik(m)]:
         for i in range(2):
             if ekler:  # resim ya da kısa video dosyaları: gözle denetim
                 u, g = f"{kok}models/{m}:generateContent", {"contents": [{"role": "user", "parts": ekler + [{"text": istek}]}], "generationConfig": {"mediaResolution": "MEDIA_RESOLUTION_LOW"}}
@@ -137,12 +138,16 @@ def gemini(istek, video=None, ekler=None):
             else:
                 u, g = kok + "interactions", {"model": m, "input": [{"type": "text", "text": istek}]}
             r = urllib.request.Request(u, json.dumps(g).encode(), {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+            if "lite" in m:
+                hak.say()  # haberlerin çoğunu yazan modelin hakkı güne yayılır
             try:
                 c = json.load(urllib.request.urlopen(r, timeout=100))
                 t = "".join(x.get("text", "") for x in c["candidates"][0]["content"]["parts"] if not x.get("thought")) if video or ekler else "".join(x.get("text", "") for s in c["steps"] if s.get("type") == "model_output" for x in s["content"] if x.get("type") == "text")
                 return json.loads(t[t.index("{") : t.rindex("}") + 1], strict=False)
             except urllib.error.HTTPError as e:
                 son = f"{m} {e.code}: " + re.sub(r"\s+", " ", e.read().decode("utf-8", "replace"))[:200]
+                if e.code == 429 and "per day" in son:
+                    hak.bitti(m); break
                 if e.code == 400 and video:
                     raise ValueError(son)
                 if (e.code >= 500 or e.code == 429) and i == 0:
@@ -155,10 +160,10 @@ def gemini(istek, video=None, ekler=None):
                 son = f"{m}: {type(e).__name__} {str(e)[:80]}"
                 if i == 0:
                     continue
-            print("  Gemini:", son, flush=True)
             MODELLER.remove(m)
             break
-    raise HakBitti(son)
+        print("  Gemini:", son, flush=True)
+    raise HakBitti(son or "bütün modellerin günlük hakkı bitti")
 
 
 # Sitenin amacı: halkın geçimi, sorunu ve sesi. Bu konular öne geçer.
@@ -370,6 +375,9 @@ def main():
     if not os.environ.get("GEMINI_API_KEY"):
         sys.exit("GEMINI_API_KEY eklenmemiş.")
     v = videolar()
+    print("Bu saate düşen paydan kalan istek:", hak.kalan(), flush=True)
+    if hak.kalan() < 6:
+        print("Hak güne yayılıyor, bu turda haber yazılmadı."); return
     # Bir videosu haber olmuş olay ikinci kez yazılmaz.
     akis = open("akis.json", encoding="utf-8").read()
     eski = set(re.findall(r"watch\?v=([\w-]{11})", akis)) | {u for x in json.loads(akis) for u in x.get("kaynaklar") or []}
@@ -377,7 +385,8 @@ def main():
     yaz = open("yazilanlar.txt", encoding="utf-8").read().splitlines()
     # Yazılmış olaylar listeden baştan çıkar, yapay zekânın seçtiği olaylar yeni haberlere kalır.
     b = [kokler(x["baslik"]) for x in json.loads(akis)] + [kokler(x) for x in yaz[-80:]] + [kokler(v[k]["baslik"]) for k in eski if k in v]
-    yeni = {k: x for k, x in v.items() if k not in eski and not yazilmis(x["baslik"], b)}
+    atla = hak.denenmis()
+    yeni = {k: x for k, x in v.items() if k not in eski and k not in atla and not yazilmis(x["baslik"], b)}
     print(f"{len(v) - len(yeni)} kayıt yazılmış haberlerle aynı, çıkarıldı.", flush=True)
     v = yeni
     try:
@@ -386,12 +395,14 @@ def main():
         for konu, nolar in o:
             if n >= EN_COK:
                 break
+            if hak.kalan() < 5:
+                print("Bu saatin payı bitti, kalan olaylar sonraki turda."); break
             print("-", konu[:90], f"({len(nolar)} kayıt)", flush=True)
             if eski & set(nolar) or yazilmis(konu, b) or sum(yazilmis(v[k]["baslik"], b) for k in nolar) * 2 >= len(nolar):
                 print("  bu olay yazılmış, atlandı"); continue
             kaynak, video = hazirla(nolar, v)
             if not kaynak:
-                print("  iki kaynaktan bilgi alınamadı, atlandı"); continue
+                print("  iki kaynaktan bilgi alınamadı, atlandı"); hak.olmadi(nolar); continue
             uyari = ""
             for _ in range(3):
                 h, metin = yazdir(kaynak, uyari)
@@ -407,9 +418,11 @@ def main():
                               "kaynaklar": [x["no"] if x.get("yazi") else "https://www.youtube.com/watch?v=" + x["no"] for x in kaynak], "kaynak_adlari": [x["kanal"] for x in kaynak], "video": None if video.startswith("http") else "https://www.youtube.com/watch?v=" + video, "yayin": {**{k: h[k] for k in ("anons", "anlatim", "kapanis", "gecis")}, "basla": str(v[video].get("basla", 0))}})
                 if tamam:
                     n += 1; break
-                if "yazılmış" in cevap:
-                    break
+                if "yazılmış" in cevap or "son 2 günde" in cevap:
+                    hak.olmadi(nolar); break
                 uyari = "\nÖnceki denemende şu biçim sorunu vardı: " + cevap[:300] + "\n"
+            else:
+                hak.olmadi(nolar)
     except HakBitti as e:
         print("Gemini'nin bugünkü ücretsiz hakkı bitti ya da ulaşılamıyor, sonraki turda yeniden denenir.", e)
         if not n:
