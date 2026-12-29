@@ -31,6 +31,18 @@
    "kapanis": "Kurye sektöründeki belge düzenlemesi ve son gelişmelerle bültenimiz sona eriyor.",
    "gecis": "Ekonomi ve çalışma hayatındaki diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ulastirma%2C_Denizcilik_ve_Haberlesme_Bakanligi_-_panoramio_%287%29.jpg/1280px-Ulastirma%2C_Denizcilik_ve_Haberlesme_Bakanligi_-_panoramio_%287%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ulastirma,_Denizcilik_ve_Haberlesme_Bakanligi_-_panoramio_(7).jpg",
+    "kim": "Murat Feyzifar",
+    "lisans": "CC BY 3.0",
+    "ne": "Ulaştırma Bakanlığı binası ve otopark"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -87,7 +99,19 @@
   "kaynaklar": [
    "https://www.memurlar.net/haber/1188768/2027-gida-icin-donum-noktasi-etiket-ve-menulerde-koklu-degisim.html",
    "https://www.cumhuriyet.com.tr/turkiye/gida-etiketlerinde-kurallar-degisiyor-1-ocak-tan-itibaren-bu-urunler-raflarda-bulunamayacak-2564563"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Ankara_viskisi_mt.jpg/1280px-Ankara_viskisi_mt.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_viskisi_mt.jpg",
+    "kim": "awu kado",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Ankara etiketli paketli gıda ve içecek şişeleri"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-turizm-uydu-hesabi-istatistikleri-aciklandi",
@@ -246,7 +270,13 @@
   "kaynaklar": [
    "https://www.ntv.com.tr/turkiye/adiyamanda-39-buyuklugunde-deprem-1757719",
    "https://www.hurriyet.com.tr/gundem/son-dakika-adiyamanda-3-9-buyuklugunde-deprem-43430176"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-istanbul-yilbasi-agir-arac",
@@ -271,7 +301,19 @@
   "kaynaklar": [
    "https://www.cumhuriyet.com.tr/turkiye/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-8-ilceye-arac-kisitlamasi-2568822",
    "https://www.sozcu.com.tr/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-bu-araclar-8-ilceye-giremeyecek-p394508"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/TC_%C4%B0stanbul_Valili%C4%9Fi%2C_2022.jpg/1280px-TC_%C4%B0stanbul_Valili%C4%9Fi%2C_2022.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:TC_%C4%B0stanbul_Valili%C4%9Fi,_2022.jpg",
+    "kim": "Modern primat",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "T.C. İstanbul Valiliği binası"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-on-bes-il-kuvvetli-yagis",
@@ -296,7 +338,13 @@
   "kaynaklar": [
    "https://www.tgrthaber.com/gundem/29-aralik-2026-hava-durumu-meteoroloji-15-ili-tek-tek-acikladi-yogun-kar-ve-saganak-3379862",
    "https://www.hurriyet.com.tr/gundem/akom-ve-meteorolojiden-pes-pese-uyari-istanbulda-hava-8-derece-birden-degisecek-15-ilde-kuvvetli-yagis-sel-ruzgar-ve-don-bekleniyor-43430153"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-icra-ihalesi-yeni-kurallar",
