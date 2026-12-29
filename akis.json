@@ -101,11 +101,17 @@
    "https://www.cumhuriyet.com.tr/turkiye/gida-etiketlerinde-kurallar-degisiyor-1-ocak-tan-itibaren-bu-urunler-raflarda-bulunamayacak-2564563"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/9/99/Wall_of_Chai%2C_Turkey_%283861615196%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Wall_of_Chai,_Turkey_(3861615196).jpg",
+    "kim": "Peretz Partensky",
+    "lisans": "CC BY-SA 2.0",
+    "ne": "Türkiye’de bir markette çay rafı"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 0
+   "deneme": 3
   }
  },
  {
