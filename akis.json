@@ -34,7 +34,12 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "9GN5MFCHREM",
+   "hQ8c2TK2Iiw",
+   "S7cHgZljWrc"
+  ]
  },
  {
   "no": "20261229-kuryelerin-src-belgesi-alma-suresi-1-temmuz-2027-tarihi",
@@ -80,7 +85,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "ayRHE4Y015E",
+   "-mkj8Omtl_k",
+   "ljaRwy9UVko",
+   "g4W6SrOx2fA",
+   "diyvGYpqcfM"
+  ]
  },
  {
   "no": "20261229-motorin-indirim-beklentisi",
@@ -107,11 +119,22 @@
    "https://www.amedtv.com/ekonomi/akaryakita-once-indirim-sonra-zam-diyarbakirda-guncel-fiyatlar/418499"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Traffic_jam_in_Istanbul%27s_road.JPG/1280px-Traffic_jam_in_Istanbul%27s_road.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Traffic_jam_in_Istanbul%27s_road.JPG",
+    "kim": "Ibrahim Husain Meraj",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul'da trafikte araçlar ve taksiler"
+   },
    "video": null,
-   "hazir": null
-  }
+   "hazir": null,
+   "deneme": 1
+  },
+  "video_elenen": [
+   "7SBnuNuOQzM",
+   "3jSR5FJn4fA"
+  ]
  },
  {
   "no": "20261229-gida-etiketi-yeni-kurallar",
@@ -149,7 +172,11 @@
    "video": null,
    "hazir": null,
    "deneme": 3
-  }
+  },
+  "video_elenen": [
+   "ekKPuYR5S8I",
+   "WvIzN4vAQ3A"
+  ]
  },
  {
   "no": "20261229-turizm-uydu-hesabi-istatistikleri-aciklandi",
@@ -187,7 +214,12 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "S7cHgZljWrc",
+   "JwpAnb14y1A",
+   "uLk20O_jk5s"
+  ]
  },
  {
   "no": "20261229-kayseri-nin-pinarbasi-ilcesinde-3-5-buyuklugunde-deprem",
@@ -233,7 +265,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "S7cHgZljWrc",
+   "ljaRwy9UVko",
+   "dn3pJtvJyZ0",
+   "ayRHE4Y015E",
+   "JwpAnb14y1A"
+  ]
  },
  {
   "no": "20261229-tuik-yoksulluk-2026",
@@ -260,7 +299,12 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "JwpAnb14y1A",
+   "uLk20O_jk5s",
+   "Vj8q4Qzb0pk"
+  ]
  },
  {
   "no": "20261229-hazine-74-uzman-yardimcisi",
@@ -287,7 +331,10 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "_YrRrD2mFm4"
+  ]
  },
  {
   "no": "20261229-adiyaman-golbasi-deprem",
@@ -356,7 +403,10 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "hQ8c2TK2Iiw"
+  ]
  },
  {
   "no": "20261229-on-bes-il-kuvvetli-yagis",
@@ -387,7 +437,12 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "ljaRwy9UVko",
+   "diyvGYpqcfM",
+   "Pzydys7u0Ow"
+  ]
  },
  {
   "no": "20261229-icra-ihalesi-yeni-kurallar",
@@ -418,7 +473,14 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "hQ8c2TK2Iiw",
+   "z2-AWjubLVg",
+   "diyvGYpqcfM",
+   "aDghYo6R3do",
+   "JwpAnb14y1A"
+  ]
  },
  {
   "no": "20261228-fon-yatirimcilari-spk-eylemi",
@@ -448,7 +510,10 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "I0_QbK-gGIw"
+  ]
  },
  {
   "no": "20261228-semdinli-yildirim-uc-ev",
@@ -521,7 +586,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "hQ8c2TK2Iiw",
+   "dn3pJtvJyZ0",
+   "X5IfXngIVFE",
+   "9GN5MFCHREM",
+   "3_Y5wilDX_g"
+  ]
  },
  {
   "no": "20261228-leverkusen-iki-olu",
@@ -553,7 +625,14 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "RQVd2-3e1xA",
+   "9GN5MFCHREM",
+   "z2-AWjubLVg",
+   "uLk20O_jk5s",
+   "n0xSd3tVQPM"
+  ]
  },
  {
   "no": "20261228-kamerun-konser-izdihami",
@@ -622,7 +701,11 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "WvIzN4vAQ3A",
+   "dw6cQ4ZXde0"
+  ]
  },
  {
   "no": "20261228-kirsehir-mucur-tir-kazasi",
