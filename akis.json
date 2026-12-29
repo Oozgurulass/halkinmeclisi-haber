@@ -99,18 +99,29 @@
    "https://www.nethaber.com.tr/haber/sivas-merkezli-6-ilde-milyonluk-dolandiricilik-operasyonu-4-tutuklama-1080092"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sivas%2C_Sivas_Merkez-Sivas%2C_Turkey_-_panoramio.jpg/1280px-Sivas%2C_Sivas_Merkez-Sivas%2C_Turkey_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Sivas,_Sivas_Merkez-Sivas,_Turkey_-_panoramio.jpg",
+    "kim": "sametkoc",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Sivas merkez şehir görünümü, binalar ve meydan"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   },
   "video_elenen": [
    "2nFHb3NRjwE",
    "WvIzN4vAQ3A",
    "BDoremZFaYI",
    "xzO-fAqV8k0",
-   "g4W6SrOx2fA"
+   "g4W6SrOx2fA",
+   "ZtQhqkBL444",
+   "X5IfXngIVFE",
+   "Vj8q4Qzb0pk",
+   "JwpAnb14y1A",
+   "3jSR5FJn4fA"
   ]
  },
  {
@@ -155,7 +166,10 @@
    "ljaRwy9UVko",
    "ZtQhqkBL444",
    "RQVd2-3e1xA",
-   "CNZrTwY43Ms"
+   "CNZrTwY43Ms",
+   "qm7xoeYahfA",
+   "9VOl3uVMXMQ",
+   "0go6N_jpPys"
   ]
  },
  {
@@ -186,7 +200,8 @@
    "WvIzN4vAQ3A",
    "CJDBGug7S6k",
    "9VOl3uVMXMQ",
-   "3jSR5FJn4fA"
+   "3jSR5FJn4fA",
+   "xx32QchbEsY"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -730,7 +745,8 @@
    "hazir": null
   },
   "video_elenen": [
-   "hQ8c2TK2Iiw"
+   "hQ8c2TK2Iiw",
+   "GbIs5kYJxTA"
   ]
  },
  {
@@ -1181,7 +1197,8 @@
    "z2-AWjubLVg",
    "uLk20O_jk5s",
    "diyvGYpqcfM",
-   "ayRHE4Y015E"
+   "ayRHE4Y015E",
+   "qm7xoeYahfA"
   ]
  },
  {
@@ -1432,7 +1449,10 @@
    "video": null,
    "hazir": null,
    "deneme": 1
-  }
+  },
+  "video_elenen": [
+   "qm7xoeYahfA"
+  ]
  },
  {
   "no": "20261228-ege-denizindeki-depremler-muglada-buyuk-sarsinti-yaratm",
@@ -1849,7 +1869,9 @@
    "c9jih_GAHK0",
    "Ni71fVuOxIg",
    "JwpAnb14y1A",
-   "CJDBGug7S6k"
+   "CJDBGug7S6k",
+   "7SBnuNuOQzM",
+   "1MlvSA9LoTA"
   ]
  },
  {
@@ -1948,7 +1970,8 @@
   "video_elenen": [
    "CJDBGug7S6k",
    "n0xSd3tVQPM",
-   "g4W6SrOx2fA"
+   "g4W6SrOx2fA",
+   "xx32QchbEsY"
   ]
  },
  {
@@ -2349,7 +2372,12 @@
    "IekLK-nkvjE",
    "hQ8c2TK2Iiw",
    "X5IfXngIVFE",
-   "RQVd2-3e1xA"
+   "RQVd2-3e1xA",
+   "0go6N_jpPys",
+   "dw6cQ4ZXde0",
+   "c9jih_GAHK0",
+   "2nFHb3NRjwE",
+   "1MlvSA9LoTA"
   ]
  },
  {
@@ -2505,7 +2533,12 @@
    "hH9EzRvsVMM",
    "ZtQhqkBL444",
    "2nFHb3NRjwE",
-   "z2-AWjubLVg"
+   "z2-AWjubLVg",
+   "hQ8c2TK2Iiw",
+   "dn3pJtvJyZ0",
+   "diyvGYpqcfM",
+   "ayRHE4Y015E",
+   "Yl3E13sEYnE"
   ]
  },
  {
@@ -2601,7 +2634,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "xzO-fAqV8k0",
+   "aDghYo6R3do",
+   "dn3pJtvJyZ0",
+   "JwpAnb14y1A",
+   "2nFHb3NRjwE"
+  ]
  },
  {
   "no": "20261228-hakkari-de-duzenlenen-hava-destekli-operasyonda-320-kil",
@@ -2647,7 +2687,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "WvIzN4vAQ3A",
+   "dw6cQ4ZXde0",
+   "I0_QbK-gGIw",
+   "9VOl3uVMXMQ",
+   "2nFHb3NRjwE"
+  ]
  },
  {
   "no": "20261228-aselsan-ile-tusas-arasinda-milyon-dolarlik-anlasmalar-i",
@@ -2685,7 +2732,12 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "xx32QchbEsY",
+   "z2-AWjubLVg",
+   "n0xSd3tVQPM"
+  ]
  },
  {
   "no": "20261228-yilbasi-alisverisi-ve-tatil-yapacaklar-icin-kritik-uyar",
@@ -2729,7 +2781,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "kb3sqyJhZwg",
+   "ljaRwy9UVko",
+   "ZtQhqkBL444",
+   "WvIzN4vAQ3A",
+   "AVQ0mIG3qLQ"
+  ]
  },
  {
   "no": "20261228-ticaret-bakanligindan-avm-yonetimlerine-cuma-namazi-gen",
@@ -2775,7 +2834,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "ZtQhqkBL444",
+   "z2-AWjubLVg",
+   "ljaRwy9UVko",
+   "dw6cQ4ZXde0",
+   "diyvGYpqcfM"
+  ]
  },
  {
   "no": "20261228-kiyi-emniyeti-genel-mudurlugu-kadrolu-96-isci-alacak",
