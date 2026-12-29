@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://www.turkgun.com/ekonomi/2027-arabuluculuk-ucretleri-yeni-tarife/430472",
    "https://www.gazetekritik.com/gundem/2027-yili-arabuluculuk-ucretleri-belli-oldu-ilk-iki-saat-6-bin-tl-anlasma-alt-siniri-12-bin-tl/418032"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Iskenderun_Courthouse_6634.jpg/1280px-Iskenderun_Courthouse_6634.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Iskenderun_Courthouse_6634.jpg",
+    "kim": "Dosseman",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İskenderun Adalet Sarayı"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-kuryelerin-src-belgesi-alma-suresi-1-temmuz-2027-tarihi",
@@ -557,7 +569,19 @@
    "https://medyascope.tv/2026/12/28/kamerunda-tiakola-nin-konseri-oncesi-izdiham-en-az-21-kisi-hayatini-kaybetti/",
    "https://www.haberler.com/guncel/yaounde-de-tiakola-konseri-oncesi-izdihamda-21-20567320-haberi/",
    "https://www.turkgun.com/dunya/yaoundedeki-tiakola-konserinde-izdiham-olu-sayisi-21e-yukseldi/430075"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Primature_Yaound%C3%A9_Cameroun.jpg/1280px-Primature_Yaound%C3%A9_Cameroun.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Primature_Yaound%C3%A9_Cameroun.jpg",
+    "kim": "Frederic PAPY",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Kamerun'un başkenti Yaounde'de binalar ve meydan"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261228-kuba-abd-diplomatik-iliski",
