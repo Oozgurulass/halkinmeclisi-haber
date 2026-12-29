@@ -1144,10 +1144,17 @@
    "https://www.memurlar.net/haber/1188732/icra-ihalesinde-bedeli-yatirmayana-yuzde-5-ceza-donemi.html"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%C4%B0stanbul_Adalet_Saray%C4%B1_%28%C3%87a%C4%9Flayan%29.jpg/1280px-%C4%B0stanbul_Adalet_Saray%C4%B1_%28%C3%87a%C4%9Flayan%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Adalet_Saray%C4%B1_(%C3%87a%C4%9Flayan).jpg",
+    "kim": "Jelican9",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul Adalet Sarayı (Çağlayan)"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "hQ8c2TK2Iiw",
