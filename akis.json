@@ -25,12 +25,25 @@
    "https://ankahaber.net/haber/danistay-dan-kavcioglu-na-ret-danistay-1-dairesi-eski-bddk-baskani-hakkindaki-sorusturma-iznine-itirazi-reddetti-4478d035"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ankara_Atakule_view_from_tower_Constitutional_Courthouse_in_2006_15.jpg/1280px-Ankara_Atakule_view_from_tower_Constitutional_Courthouse_in_2006_15.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_Atakule_view_from_tower_Constitutional_Courthouse_in_2006_15.jpg",
+    "kim": "Dosseman",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Ankara Anayasa Mahkemesi ve şehir görünümü"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 2
-  }
+   "deneme": 3
+  },
+  "video_elenen": [
+   "hQ8c2TK2Iiw",
+   "S7cHgZljWrc",
+   "JwpAnb14y1A",
+   "hH9EzRvsVMM",
+   "Js_41AH8wl0"
+  ]
  },
  {
   "no": "20261229-aralik-enflasyon-anketi",
@@ -265,7 +278,8 @@
   ],
   "video_elenen": [
    "_YrRrD2mFm4",
-   "ryhCn7zoqc0"
+   "ryhCn7zoqc0",
+   "AfKkRD9H1fM"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -645,7 +659,8 @@
   },
   "video_elenen": [
    "7SBnuNuOQzM",
-   "3jSR5FJn4fA"
+   "3jSR5FJn4fA",
+   "MpuQQifAuXY"
   ]
  },
  {
@@ -799,7 +814,9 @@
    "c9jih_GAHK0",
    "btpJgAgjIro",
    "Ni71fVuOxIg",
-   "1MlvSA9LoTA"
+   "1MlvSA9LoTA",
+   "Pg92Th_A0Kc",
+   "MpuQQifAuXY"
   ]
  },
  {
@@ -875,7 +892,8 @@
    "deneme": 1
   },
   "video_elenen": [
-   "_YrRrD2mFm4"
+   "_YrRrD2mFm4",
+   "Pg92Th_A0Kc"
   ]
  },
  {
@@ -948,7 +966,8 @@
   },
   "video_elenen": [
    "hQ8c2TK2Iiw",
-   "GbIs5kYJxTA"
+   "GbIs5kYJxTA",
+   "RONUHXjlbow"
   ]
  },
  {
@@ -987,7 +1006,8 @@
    "Pzydys7u0Ow",
    "Ni71fVuOxIg",
    "8Z4Z_kDNeHc",
-   "ryhCn7zoqc0"
+   "ryhCn7zoqc0",
+   "Pg92Th_A0Kc"
   ]
  },
  {
@@ -1140,7 +1160,8 @@
    "dn3pJtvJyZ0",
    "X5IfXngIVFE",
    "9GN5MFCHREM",
-   "3_Y5wilDX_g"
+   "3_Y5wilDX_g",
+   "jf7q_dsergw"
   ]
  },
  {
@@ -1186,7 +1207,9 @@
    "3_Y5wilDX_g",
    "0NwRp5GNx3M",
    "Iq7jHx06sl4",
-   "nw3EK70LKKY"
+   "nw3EK70LKKY",
+   "jf7q_dsergw",
+   "Pg92Th_A0Kc"
   ]
  },
  {
@@ -1259,7 +1282,9 @@
   },
   "video_elenen": [
    "WvIzN4vAQ3A",
-   "dw6cQ4ZXde0"
+   "dw6cQ4ZXde0",
+   "MpuQQifAuXY",
+   "AfKkRD9H1fM"
   ]
  },
  {
@@ -1306,7 +1331,9 @@
    "xzO-fAqV8k0",
    "dn3pJtvJyZ0",
    "diyvGYpqcfM",
-   "3_Y5wilDX_g"
+   "3_Y5wilDX_g",
+   "MpuQQifAuXY",
+   "AfKkRD9H1fM"
   ]
  },
  {
@@ -1465,7 +1492,8 @@
    "BDoremZFaYI",
    "9VOl3uVMXMQ",
    "7SBnuNuOQzM",
-   "kM0aJ2xXPqY"
+   "kM0aJ2xXPqY",
+   "AfKkRD9H1fM"
   ]
  },
  {
@@ -1563,7 +1591,8 @@
    "_YrRrD2mFm4",
    "0go6N_jpPys",
    "USBIOrFZPCg",
-   "ryhCn7zoqc0"
+   "ryhCn7zoqc0",
+   "MpuQQifAuXY"
   ]
  },
  {
@@ -1720,7 +1749,9 @@
    "dn3pJtvJyZ0",
    "ayRHE4Y015E",
    "3_Y5wilDX_g",
-   "nw3EK70LKKY"
+   "nw3EK70LKKY",
+   "jf7q_dsergw",
+   "Pg92Th_A0Kc"
   ]
  },
  {
@@ -1879,7 +1910,8 @@
    "9GN5MFCHREM",
    "3_Y5wilDX_g",
    "0go6N_jpPys",
-   "Iq7jHx06sl4"
+   "Iq7jHx06sl4",
+   "jf7q_dsergw"
   ]
  },
  {
