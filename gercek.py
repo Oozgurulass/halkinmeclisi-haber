@@ -3,7 +3,7 @@
 Kaynak: Anadolu Ajansı ile İhlas Haber Ajansı'nın ve resmî kurumların kendi YouTube kanalları. Video indirilmez, kopyalanmaz, logosuna dokunulmaz;
 sitede YouTube'un kendi oynatıcısıyla, kaynağı yazılarak gösterilir. Sahibi başka sitede açılmasını kapattıysa kullanılmaz.
 Sonuç akis.json içinde "gercek_video" alanına yazılır."""
-import datetime as dt, json, os, sys, time
+import datetime as dt, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 import hak, haber
 from haber import HakBitti, acilir, al, gemini, kokler, simdi
@@ -15,6 +15,40 @@ RESMI = {"İçişleri Bakanlığı": "UCBdO3aKoDFKX6UqIsoZ7DKg", "Adalet Bakanl�
          "Millî Savunma Bakanlığı": "UCXBZBxOu3ZIb0fjHqPuU9tQ", "Sivas Belediyesi": "UCgG3xy_VvhO-Wiri1F0Gkuw"}
 SAKLA = os.path.join(os.path.dirname(haber.SAKLA), "resmi.json")
 EN_COK = 4
+
+
+def liste(kanal, sayfa):
+    """YouTube'un kendi hizmetinden kanalın son iki gündeki videoları (sayfa başına 50 video, günlük hakkın 1 birimi)."""
+    l, p, sinir = [], "", (simdi - dt.timedelta(hours=60)).astimezone(dt.timezone.utc).isoformat()
+    for _ in range(sayfa):
+        u = "https://www.googleapis.com/youtube/v3/playlistItems?" + urllib.parse.urlencode({"part": "snippet,contentDetails", "playlistId": "UU" + kanal[2:], "maxResults": 50, "pageToken": p})
+        c = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"x-goog-api-key": os.environ["YOUTUBE_KEY"]}), timeout=20))
+        for x in c.get("items", []):
+            z = x["contentDetails"].get("videoPublishedAt") or x["snippet"]["publishedAt"]
+            if z > sinir:
+                l.append((x["contentDetails"]["videoId"], x["snippet"]["title"].strip(), z, " ".join(x["snippet"].get("description", "").split())[:250]))
+        p = c.get("nextPageToken") or ""
+        if not p or not c["items"] or (c["items"][-1]["contentDetails"].get("videoPublishedAt") or "z") < sinir:
+            break
+    return l
+
+
+_yt = bool(os.environ.get("YOUTUBE_KEY"))  # anahtar yoksa kanalların herkese açık son 15 videosu okunur
+
+
+def kanal_videolari(kanal, sayfa):
+    global _yt
+    if _yt:
+        try:
+            return liste(kanal, sayfa)
+        except urllib.error.HTTPError as e:
+            y = " ".join(e.read().decode("utf-8", "replace").split())
+            print("  YouTube hizmeti:", e.code, y[:300], flush=True)
+            if e.code != 404:
+                _yt = False
+        except (OSError, ValueError, KeyError) as e:
+            print("  YouTube hizmeti:", type(e).__name__, str(e)[:80])
+    return akis(kanal)
 
 
 def akis(kanal):
@@ -36,7 +70,7 @@ def videolar():
     except (OSError, ValueError):
         v = {}
     for ad, k in {**{a: haber.KANAL[a] for a in AJANS}, **RESMI}.items():
-        for no, bas, z, ac in akis(k):
+        for no, bas, z, ac in kanal_videolari(k, 8 if ad in AJANS else 1):
             v[no] = {"kanal": ad, "baslik": bas, "zaman": z, "not": ac}
     try:  # haber.py'nin bu turda gördüğü ajans videoları
         v = {k: x for k, x in json.load(open(haber.SAKLA, encoding="utf-8")).items() if x["kanal"] in AJANS and not x.get("yazi")} | v

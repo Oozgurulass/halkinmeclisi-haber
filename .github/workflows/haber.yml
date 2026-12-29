@@ -24,5 +24,6 @@ jobs:
       - name: Haberleri bul, yaz, gönder
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
           GH_TOKEN: ${{ github.token }}
         run: bash dongu.sh
