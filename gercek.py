@@ -12,7 +12,7 @@ AJANS = {"Anadolu Ajansı", "İhlas Haber Ajansı"}
 RESMI = {"İçişleri Bakanlığı": "UCBdO3aKoDFKX6UqIsoZ7DKg", "Adalet Bakanlığı": "UCm1PCEiuQ8Jguliryk74Scg", "AFAD": "UCRxDfl6NwrVe9jnrci9QygQ", "Jandarma Genel Komutanlığı": "UCH9Xr8X_WjDWkCZn8YozrRg",
          "Sahil Güvenlik Komutanlığı": "UCx5qcbR09C-ZjB4eWbDFFEw", "Sağlık Bakanlığı": "UCZJnqMUewKd2OdHOJmOKGgQ", "Millî Eğitim Bakanlığı": "UC5pivY9xQEn-vWwCW4Okhzw", "Tarım ve Orman Bakanlığı": "UCq0ojLlKO4ssS5cQd5E9yZg",
          "Ticaret Bakanlığı": "UC9MQ2MVIMlRRzjPcsZFQ5PQ", "Sanayi ve Teknoloji Bakanlığı": "UChI_JJN9aD-YKegn4q7EHHQ", "Enerji ve Tabii Kaynaklar Bakanlığı": "UCIOigpJpQQDbadt7G07rPfw",
-         "Millî Savunma Bakanlığı": "UCXBZBxOu3ZIb0fjHqPuU9tQ", "TBMM": "UCJEn13vDGcJTyqe-hdpFP-g", "Sivas Belediyesi": "UCgG3xy_VvhO-Wiri1F0Gkuw"}
+         "Millî Savunma Bakanlığı": "UCXBZBxOu3ZIb0fjHqPuU9tQ", "Sivas Belediyesi": "UCgG3xy_VvhO-Wiri1F0Gkuw"}
 SAKLA = os.path.join(os.path.dirname(haber.SAKLA), "resmi.json")
 EN_COK = 4
 
