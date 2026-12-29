@@ -32,10 +32,17 @@
    "-mkj8Omtl_k"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Turkey_medical_ambulance%2C_Batman.jpg/1280px-Turkey_medical_ambulance%2C_Batman.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Turkey_medical_ambulance,_Batman.jpg",
+    "kim": "Zalasem1",
+    "lisans": "CC BY 4.0",
+    "ne": "Sağlık Bakanlığı 112 ambulansı"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -2705,7 +2712,10 @@
    "c9jih_GAHK0",
    "ZtQhqkBL444",
    "WvIzN4vAQ3A",
-   "RQVd2-3e1xA"
+   "RQVd2-3e1xA",
+   "3_Y5wilDX_g",
+   "1MlvSA9LoTA",
+   "0go6N_jpPys"
   ]
  },
  {
@@ -2976,7 +2986,12 @@
    "hQ8c2TK2Iiw",
    "g4W6SrOx2fA",
    "ekKPuYR5S8I",
-   "dw6cQ4ZXde0"
+   "dw6cQ4ZXde0",
+   "cxhjlqjNJQ4",
+   "_YrRrD2mFm4",
+   "ZtQhqkBL444",
+   "Yl3E13sEYnE",
+   "JwpAnb14y1A"
   ]
  },
  {
@@ -3023,7 +3038,9 @@
    "JwpAnb14y1A",
    "uLk20O_jk5s",
    "hQ8c2TK2Iiw",
-   "Po2OkL2cnig"
+   "Po2OkL2cnig",
+   "9GN5MFCHREM",
+   "2nFHb3NRjwE"
   ]
  },
  {
@@ -3127,7 +3144,12 @@
    "ljaRwy9UVko",
    "kb3sqyJhZwg",
    "g4W6SrOx2fA",
-   "S7cHgZljWrc"
+   "S7cHgZljWrc",
+   "Ni71fVuOxIg",
+   "Js_41AH8wl0",
+   "IekLK-nkvjE",
+   "8Z4Z_kDNeHc",
+   "0go6N_jpPys"
   ]
  },
  {
@@ -3174,7 +3196,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "WvIzN4vAQ3A",
+   "hRXh4OGCGP8",
+   "diyvGYpqcfM",
+   "Iq7jHx06sl4",
+   "CNZrTwY43Ms"
+  ]
  },
  {
   "no": "20261228-cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman",
@@ -3218,7 +3247,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "Yl3E13sEYnE",
+   "CJDBGug7S6k",
+   "9VOl3uVMXMQ",
+   "7SBnuNuOQzM",
+   "5VaGecrMwxg"
+  ]
  },
  {
   "no": "20261228-turkseker-259-surekli-isci-alimi-basvurulari-basladi",
@@ -3258,7 +3294,12 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "n0xSd3tVQPM",
+   "ljaRwy9UVko",
+   "7SBnuNuOQzM"
+  ]
  },
  {
   "no": "20261228-solunum-yolu-enfeksiyonlari-artarken-hastanelerde-yogun",
@@ -3304,7 +3345,13 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "_YrRrD2mFm4",
+   "kb3sqyJhZwg",
+   "RQVd2-3e1xA",
+   "9GN5MFCHREM"
+  ]
  },
  {
   "no": "20261228-is-sagligi-ve-guvenligi-politika-belgesi-resmi-gazete-d",
@@ -3350,7 +3397,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "WvIzN4vAQ3A",
+   "g4W6SrOx2fA",
+   "dw6cQ4ZXde0",
+   "3jSR5FJn4fA",
+   "16lvCVHyE8k"
+  ]
  },
  {
   "no": "20261228-mugla-nin-yuksek-kesimlerinde-karda-mahsur-kalanlar-kur",
@@ -3390,7 +3444,14 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "dn3pJtvJyZ0",
+   "Pzydys7u0Ow",
+   "0go6N_jpPys",
+   "z2-AWjubLVg",
+   "ljaRwy9UVko"
+  ]
  },
  {
   "no": "20261228-sirbistan-da-erken-cumhurbaskanligi-secimini-akademisye",
@@ -3529,7 +3590,14 @@
    "video": null,
    "hazir": null,
    "deneme": 1
-  }
+  },
+  "video_elenen": [
+   "Pzydys7u0Ow",
+   "ljaRwy9UVko",
+   "dn3pJtvJyZ0",
+   "ayRHE4Y015E",
+   "S7cHgZljWrc"
+  ]
  },
  {
   "no": "20261228-istanbul-fenerbahce-futbol-takimi-mert-hakan-yandas-ile",
@@ -3620,7 +3688,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "S7cHgZljWrc",
+   "dn3pJtvJyZ0",
+   "JwpAnb14y1A",
+   "3_Y5wilDX_g",
+   "0NwRp5GNx3M"
+  ]
  },
  {
   "no": "20261228-sakarya-saglik-haberleri-uzaktan-hasta-sisteminde-336-b",
