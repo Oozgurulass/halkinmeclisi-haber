@@ -452,7 +452,11 @@
    "0go6N_jpPys",
    "0NwRp5GNx3M",
    "uLk20O_jk5s",
-   "g4W6SrOx2fA"
+   "g4W6SrOx2fA",
+   "c9jih_GAHK0",
+   "btpJgAgjIro",
+   "Ni71fVuOxIg",
+   "1MlvSA9LoTA"
   ]
  },
  {
@@ -476,10 +480,17 @@
    "https://www.haberler.com/guncel/tuik-2026-yoksulluk-verilerini-acikladi-goreli-20571049-haberi/"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/200_T%C3%BCrk_Liras%C4%B1_front.jpg/1280px-200_T%C3%BCrk_Liras%C4%B1_front.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:200_T%C3%BCrk_Liras%C4%B1_front.jpg",
+    "kim": "Central Bank of the Republic of Turkey",
+    "lisans": "Public domain",
+    "ne": "200 Türk Lirası ön yüzü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "JwpAnb14y1A",
@@ -508,10 +519,17 @@
    "https://www.ekonomim.com/ekonomi/hazine-ve-maliye-bakanligi-74-personel-alacak-haberi-940341"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2025-05-02_MKE_General_Directorate_building_in_Ankara.jpg/1280px-2025-05-02_MKE_General_Directorate_building_in_Ankara.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:2025-05-02_MKE_General_Directorate_building_in_Ankara.jpg",
+    "kim": "Alexkom000",
+    "lisans": "CC BY 4.0",
+    "ne": "Ankara'da Hazine ve Maliye Bakanlığı'nın da bağlı olduğu genel kurum binası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "_YrRrD2mFm4"
@@ -935,7 +953,10 @@
    "uLk20O_jk5s",
    "JwpAnb14y1A",
    "z2-AWjubLVg",
-   "xzO-fAqV8k0"
+   "xzO-fAqV8k0",
+   "dn3pJtvJyZ0",
+   "diyvGYpqcfM",
+   "3_Y5wilDX_g"
   ]
  },
  {
@@ -1087,7 +1108,12 @@
    "AVQ0mIG3qLQ",
    "xzO-fAqV8k0",
    "kb3sqyJhZwg",
-   "hQ8c2TK2Iiw"
+   "hQ8c2TK2Iiw",
+   "Po2OkL2cnig",
+   "CJDBGug7S6k",
+   "BDoremZFaYI",
+   "9VOl3uVMXMQ",
+   "7SBnuNuOQzM"
   ]
  },
  {
@@ -1331,7 +1357,11 @@
    "0NwRp5GNx3M",
    "S7cHgZljWrc",
    "Ni71fVuOxIg",
-   "9GN5MFCHREM"
+   "9GN5MFCHREM",
+   "kb3sqyJhZwg",
+   "dn3pJtvJyZ0",
+   "ayRHE4Y015E",
+   "3_Y5wilDX_g"
   ]
  },
  {
@@ -1483,7 +1513,12 @@
    "z2-AWjubLVg",
    "ayRHE4Y015E",
    "aDghYo6R3do",
-   "Yz_ZRP-Rnkc"
+   "Yz_ZRP-Rnkc",
+   "RQVd2-3e1xA",
+   "Js_41AH8wl0",
+   "IekLK-nkvjE",
+   "9GN5MFCHREM",
+   "3_Y5wilDX_g"
   ]
  },
  {
@@ -1528,6 +1563,11 @@
    },
    "video": null,
    "hazir": null
+  },
+  "gercek_video": {
+   "no": "2nFHb3NRjwE",
+   "kanal": "İçişleri Bakanlığı",
+   "baslik": "Siber Suçlarla Mücadele Operasyonlarında 114 Kişi Yakalandı"
   }
  },
  {
@@ -1618,7 +1658,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "hQ8c2TK2Iiw",
+   "_YrRrD2mFm4",
+   "S7cHgZljWrc",
+   "RQVd2-3e1xA",
+   "I0_QbK-gGIw"
+  ]
  },
  {
   "no": "20261228-antalya-ve-mersin-de-olumsuz-hava-kosullari-kazalara-yo",
@@ -1662,7 +1709,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "xzO-fAqV8k0",
+   "ayRHE4Y015E",
+   "aDghYo6R3do",
+   "dn3pJtvJyZ0",
+   "3_Y5wilDX_g"
+  ]
  },
  {
   "no": "20261228-teknoloji-milyarderlerinin-kiyamet-hazirliklari-abd-de",
@@ -1709,7 +1763,13 @@
    "video": null,
    "hazir": null,
    "deneme": 2
-  }
+  },
+  "video_elenen": [
+   "RQVd2-3e1xA",
+   "9GN5MFCHREM",
+   "7SBnuNuOQzM",
+   "1PcXopw22bw"
+  ]
  },
  {
   "no": "20261228-tayfun-balistik-fuze-ailesinin-blok-2-ve-blok-3-testler",
@@ -1750,7 +1810,12 @@
    "video": null,
    "hazir": null,
    "deneme": 2
-  }
+  },
+  "video_elenen": [
+   "CJDBGug7S6k",
+   "n0xSd3tVQPM",
+   "g4W6SrOx2fA"
+  ]
  },
  {
   "no": "20261228-amasya-da-30-yildir-evladini-goremeyen-babadan-yardim-c",
@@ -1797,7 +1862,10 @@
    "video": null,
    "hazir": null,
    "deneme": 1
-  }
+  },
+  "video_elenen": [
+   "uLk20O_jk5s"
+  ]
  },
  {
   "no": "20261228-ulker-cevre-raporlama-platformu-cdp-2026-degerlendirmes",
@@ -1837,7 +1905,12 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "hQ8c2TK2Iiw",
+   "Pzydys7u0Ow",
+   "1PcXopw22bw"
+  ]
  },
  {
   "no": "20261228-kayip-olarak-aranan-koy-muhtari-sirnak-ta-arazide-olu-b",
@@ -1883,7 +1956,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "RQVd2-3e1xA",
+   "Js_41AH8wl0",
+   "IekLK-nkvjE",
+   "hQ8c2TK2Iiw",
+   "dn3pJtvJyZ0"
+  ]
  },
  {
   "no": "20261228-dondurulmus-gida-sektorunde-ihracat-hedefi-500-milyon-d",
@@ -1927,7 +2007,13 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "kb3sqyJhZwg",
+   "AVQ0mIG3qLQ",
+   "7SBnuNuOQzM",
+   "3C6f67Bj2Go"
+  ]
  },
  {
   "no": "20261228-avrupa-genelinde-siber-saldirilar-son-ceyrekte-hizla-ar",
@@ -1971,7 +2057,13 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "_YrRrD2mFm4",
+   "9GN5MFCHREM",
+   "dw6cQ4ZXde0",
+   "dn3pJtvJyZ0"
+  ]
  },
  {
   "no": "20261228-adana-da-seyir-halindeki-isci-servisi-tamamen-yandi",
