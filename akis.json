@@ -22,7 +22,13 @@
   "kaynaklar": [
    "https://www.sabah.com.tr/sivas/2026/12/29/sivas-merkezli-6-ilde-dolandiricilik-operasyonu-4-tutuklama",
    "https://www.nethaber.com.tr/haber/sivas-merkezli-6-ilde-milyonluk-dolandiricilik-operasyonu-4-tutuklama-1080092"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-dhmi-82-personel-basvuru",
@@ -48,7 +54,19 @@
    "https://www.nefes.com.tr/devlet-hava-meydanlari-isletmesi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-173480",
    "https://www.airportgundem.com/dhmiden-havalimanlarina-82-kisilik-istihdam-basvurular-30-aralikta-basliyor/",
    "https://www.gundemsivas.com/sivas-is-ilanlari/dhmi-sivas-nuri-demirag-havalimani-na-2-arff-memuru-alacak-2/503029"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/SIVAS_NURI_DEMIRAG_HAVAALANI.Airport_-_panoramio.jpg/1280px-SIVAS_NURI_DEMIRAG_HAVAALANI.Airport_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:SIVAS_NURI_DEMIRAG_HAVAALANI.Airport_-_panoramio.jpg",
+    "kim": "Kayhan ERTUGRUL",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Sivas Nuri Demirağ Havalimanı dış görünümü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261228-ercan-bm-helikopteri",
