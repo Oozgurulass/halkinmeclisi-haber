@@ -34,7 +34,13 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "7SBnuNuOQzM",
+   "nw3EK70LKKY",
+   "ekKPuYR5S8I",
+   "Ni71fVuOxIg"
+  ]
  },
  {
   "no": "20261229-bmgk-kuba-acil-toplanti",
@@ -72,6 +78,11 @@
    },
    "video": null,
    "hazir": null
+  },
+  "gercek_video": {
+   "no": "WvIzN4vAQ3A",
+   "kanal": "Anadolu Ajansı",
+   "baslik": "#AJet’in katkılarıyla hazırlanan 60 saniyede bugün"
   }
  },
  {
@@ -97,7 +108,18 @@
   "kaynaklar": [
    "https://www.memurlar.net/haber/1188813/bilgi-fisi-uygulamasi-1-ocak-tan-itibaren-sona-eriyor.html",
    "https://www.sabirgazetesi.com/1-ocak-2027de-bilgi-fisi-tamamen-kalkacak-mi"
-  ]
+  ],
+  "video_elenen": [
+   "uLk20O_jk5s",
+   "jK5cU3vHXwA",
+   "hH9EzRvsVMM"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-saglik-29-bin-personel-tercih",
@@ -129,7 +151,8 @@
    "CfNjcXZcWDE",
    "5VaGecrMwxg",
    "0go6N_jpPys",
-   "-mkj8Omtl_k"
+   "-mkj8Omtl_k",
+   "ryhCn7zoqc0"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -207,7 +230,8 @@
    "https://www.diken.com.tr/kuvvetli-kar-ve-saganak-yagis-geliyor-14-ile-sari-kodlu-uyari/"
   ],
   "video_elenen": [
-   "_YrRrD2mFm4"
+   "_YrRrD2mFm4",
+   "ryhCn7zoqc0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -311,7 +335,8 @@
    "CNZrTwY43Ms",
    "qm7xoeYahfA",
    "9VOl3uVMXMQ",
-   "0go6N_jpPys"
+   "0go6N_jpPys",
+   "ryhCn7zoqc0"
   ]
  },
  {
@@ -543,7 +568,8 @@
    "ZtQhqkBL444",
    "WvIzN4vAQ3A",
    "AVQ0mIG3qLQ",
-   "0NwRp5GNx3M"
+   "0NwRp5GNx3M",
+   "ryhCn7zoqc0"
   ]
  },
  {
@@ -926,7 +952,8 @@
    "diyvGYpqcfM",
    "Pzydys7u0Ow",
    "Ni71fVuOxIg",
-   "8Z4Z_kDNeHc"
+   "8Z4Z_kDNeHc",
+   "ryhCn7zoqc0"
   ]
  },
  {
@@ -1124,7 +1151,8 @@
    "X5IfXngIVFE",
    "3_Y5wilDX_g",
    "0NwRp5GNx3M",
-   "Iq7jHx06sl4"
+   "Iq7jHx06sl4",
+   "nw3EK70LKKY"
   ]
  },
  {
@@ -1402,7 +1430,8 @@
    "CJDBGug7S6k",
    "BDoremZFaYI",
    "9VOl3uVMXMQ",
-   "7SBnuNuOQzM"
+   "7SBnuNuOQzM",
+   "kM0aJ2xXPqY"
   ]
  },
  {
@@ -1499,7 +1528,8 @@
    "ljaRwy9UVko",
    "_YrRrD2mFm4",
    "0go6N_jpPys",
-   "USBIOrFZPCg"
+   "USBIOrFZPCg",
+   "ryhCn7zoqc0"
   ]
  },
  {
@@ -1655,7 +1685,8 @@
    "kb3sqyJhZwg",
    "dn3pJtvJyZ0",
    "ayRHE4Y015E",
-   "3_Y5wilDX_g"
+   "3_Y5wilDX_g",
+   "nw3EK70LKKY"
   ]
  },
  {
@@ -2019,7 +2050,8 @@
    "JwpAnb14y1A",
    "CJDBGug7S6k",
    "7SBnuNuOQzM",
-   "1MlvSA9LoTA"
+   "1MlvSA9LoTA",
+   "ryhCn7zoqc0"
   ]
  },
  {
@@ -2172,7 +2204,8 @@
   },
   "video_elenen": [
    "uLk20O_jk5s",
-   "7E5m2lAD9w8"
+   "7E5m2lAD9w8",
+   "ryhCn7zoqc0"
   ]
  },
  {
@@ -2325,7 +2358,8 @@
    "kb3sqyJhZwg",
    "AVQ0mIG3qLQ",
    "7SBnuNuOQzM",
-   "3C6f67Bj2Go"
+   "3C6f67Bj2Go",
+   "ryhCn7zoqc0"
   ]
  },
  {
