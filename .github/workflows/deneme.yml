@@ -1,0 +1,21 @@
+name: Deneme
+on:
+  push:
+    branches: [deneme-kaynak]
+permissions:
+  contents: read
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: /tmp/hm
+          key: videolar-yok
+          restore-keys: videolar-
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
+        run: python3 deneme.py
