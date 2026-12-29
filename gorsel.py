@@ -212,4 +212,8 @@ def main():
 
 
 if __name__ == "__main__":
+    # Önce olayın kendi videosu aranır (ajans ve kurum kanalları), sonra arşiv resmi.
+    import subprocess
+    sys.stdout.flush()
+    subprocess.run([sys.executable, "gercek.py"], check=False)
     main()
