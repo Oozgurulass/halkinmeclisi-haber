@@ -25,7 +25,12 @@
    "ryhCn7zoqc0",
    "ayRHE4Y015E",
    "USBIOrFZPCg",
-   "Pg92Th_A0Kc"
+   "Pg92Th_A0Kc",
+   "z2-AWjubLVg",
+   "uLk20O_jk5s",
+   "diyvGYpqcfM",
+   "aDghYo6R3do",
+   "ZtQhqkBL444"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -326,11 +331,17 @@
    "AfKkRD9H1fM"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Trabzon_Feb_2020_19_30_00_525000.jpeg/1280px-Trabzon_Feb_2020_19_30_00_525000.jpeg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Trabzon_Feb_2020_19_30_00_525000.jpeg",
+    "kim": "Robot8A",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Trabzon'da karla kaplı cadde ve araçlar"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
@@ -562,7 +573,8 @@
    "S7cHgZljWrc",
    "RQVd2-3e1xA",
    "JwpAnb14y1A",
-   "CNZrTwY43Ms"
+   "CNZrTwY43Ms",
+   "odTJMmxw9XA"
   ]
  },
  {
@@ -797,7 +809,8 @@
   "video_elenen": [
    "S7cHgZljWrc",
    "JwpAnb14y1A",
-   "uLk20O_jk5s"
+   "uLk20O_jk5s",
+   "odTJMmxw9XA"
   ]
  },
  {
@@ -962,10 +975,17 @@
    "https://www.hurriyet.com.tr/gundem/son-dakika-adiyamanda-3-9-buyuklugunde-deprem-43430176"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Disaster_and_Emergency_Management_Presidency.jpg/1280px-Disaster_and_Emergency_Management_Presidency.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Disaster_and_Emergency_Management_Presidency.jpg",
+    "kim": "Metuboy",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "AFAD Merkez Binası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "gercek_video": {
    "no": "S7cHgZljWrc",
@@ -1040,10 +1060,17 @@
    "https://www.hurriyet.com.tr/gundem/akom-ve-meteorolojiden-pes-pese-uyari-istanbulda-hava-8-derece-birden-degisecek-15-ilde-kuvvetli-yagis-sel-ruzgar-ve-don-bekleniyor-43430153"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Turkey_%28Istanbul%29_It_is_raining_now_%2823586538314%29.jpg/1280px-Turkey_%28Istanbul%29_It_is_raining_now_%2823586538314%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Turkey_(Istanbul)_It_is_raining_now_(23586538314).jpg",
+    "kim": "Güldem Üstün from Istanbul, TURKEY",
+    "lisans": "CC BY 2.0",
+    "ne": "Camdaki yağmur damlaları ve karla kaplı binalar"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "ljaRwy9UVko",
@@ -1125,7 +1152,8 @@
   },
   "video_elenen": [
    "I0_QbK-gGIw",
-   "7E5m2lAD9w8"
+   "7E5m2lAD9w8",
+   "odTJMmxw9XA"
   ]
  },
  {
@@ -1538,7 +1566,8 @@
    "9VOl3uVMXMQ",
    "7SBnuNuOQzM",
    "kM0aJ2xXPqY",
-   "AfKkRD9H1fM"
+   "AfKkRD9H1fM",
+   "odTJMmxw9XA"
   ]
  },
  {
@@ -2105,7 +2134,8 @@
    "I0_QbK-gGIw",
    "2nFHb3NRjwE",
    "RONUHXjlbow",
-   "Pg92Th_A0Kc"
+   "Pg92Th_A0Kc",
+   "odTJMmxw9XA"
   ]
  },
  {
@@ -3038,7 +3068,8 @@
    "cxhjlqjNJQ4",
    "16lvCVHyE8k",
    "kM0aJ2xXPqY",
-   "7k3Cr2X867o"
+   "7k3Cr2X867o",
+   "odTJMmxw9XA"
   ]
  },
  {
@@ -3260,7 +3291,10 @@
    "BDoremZFaYI",
    "9VOl3uVMXMQ",
    "9GN5MFCHREM",
-   "5VaGecrMwxg"
+   "5VaGecrMwxg",
+   "3jSR5FJn4fA",
+   "1naxAN-Pr_Q",
+   "16lvCVHyE8k"
   ]
  },
  {
@@ -3363,7 +3397,8 @@
    "g4W6SrOx2fA",
    "ZtQhqkBL444",
    "-mkj8Omtl_k",
-   "7k3Cr2X867o"
+   "7k3Cr2X867o",
+   "odTJMmxw9XA"
   ]
  },
  {
@@ -3419,7 +3454,10 @@
    "Js_41AH8wl0",
    "IekLK-nkvjE",
    "8Z4Z_kDNeHc",
-   "0go6N_jpPys"
+   "0go6N_jpPys",
+   "jf7q_dsergw",
+   "nw3EK70LKKY",
+   "Pg92Th_A0Kc"
   ]
  },
  {
@@ -3472,7 +3510,10 @@
    "hRXh4OGCGP8",
    "diyvGYpqcfM",
    "Iq7jHx06sl4",
-   "CNZrTwY43Ms"
+   "CNZrTwY43Ms",
+   "nw3EK70LKKY",
+   "9GN5MFCHREM",
+   "3C6f67Bj2Go"
   ]
  },
  {
@@ -3523,7 +3564,12 @@
    "CJDBGug7S6k",
    "9VOl3uVMXMQ",
    "7SBnuNuOQzM",
-   "5VaGecrMwxg"
+   "5VaGecrMwxg",
+   "3jSR5FJn4fA",
+   "xzO-fAqV8k0",
+   "hQ8c2TK2Iiw",
+   "ekKPuYR5S8I",
+   "cxhjlqjNJQ4"
   ]
  },
  {
@@ -3568,7 +3614,8 @@
   "video_elenen": [
    "n0xSd3tVQPM",
    "ljaRwy9UVko",
-   "7SBnuNuOQzM"
+   "7SBnuNuOQzM",
+   "NjIR6J3qPUA"
   ]
  },
  {
@@ -3620,7 +3667,10 @@
    "_YrRrD2mFm4",
    "kb3sqyJhZwg",
    "RQVd2-3e1xA",
-   "9GN5MFCHREM"
+   "9GN5MFCHREM",
+   "nw3EK70LKKY",
+   "odTJMmxw9XA",
+   "jf7q_dsergw"
   ]
  },
  {
@@ -3673,7 +3723,12 @@
    "g4W6SrOx2fA",
    "dw6cQ4ZXde0",
    "3jSR5FJn4fA",
-   "16lvCVHyE8k"
+   "16lvCVHyE8k",
+   "kM0aJ2xXPqY",
+   "7k3Cr2X867o",
+   "0go6N_jpPys",
+   "xzO-fAqV8k0",
+   "ekKPuYR5S8I"
   ]
  },
  {
