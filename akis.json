@@ -369,7 +369,13 @@
   "kaynaklar": [
    "https://www.karar.com/guncel-haberler/icradan-ev-arsa-ve-arac-alacaklar-dikkat-ihale-kurallari-degisti-2093262",
    "https://www.memurlar.net/haber/1188732/icra-ihalesinde-bedeli-yatirmayana-yuzde-5-ceza-donemi.html"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261228-fon-yatirimcilari-spk-eylemi",
@@ -393,7 +399,13 @@
   "kaynaklar": [
    "https://medyascope.tv/2026/12/28/fon-magdurlari-spk-onunde-eylem-yapti-bizler-hirsiz-degiliz-ana-paramizi-ve-enflasyon-farkini-istiyoruz/",
    "https://velev.press/gundem/fon-magdurlari-spk-onunde-odemeler-icin-sorusturmalarin-tamamlanmasi-beklenemez/"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261228-semdinli-yildirim-uc-ev",
@@ -418,7 +430,13 @@
   "kaynaklar": [
    "https://www.sondakika.com/3-sayfa/haber-semdinli-de-yildirimin-yol-actigi-yanginda-3-ev-20570130/",
    "https://www.haberport.com/haber/semdinlide-yildirim-uc-evi-vurdu-15-kisi-yara-almadan-kurtuldu/96675"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261228-hakkari-yuksekova-kar-tatili",
@@ -443,7 +461,19 @@
   "kaynaklar": [
    "https://www.sondakika.com/guncel/haber-hakkari-ve-yuksekova-da-kar-nedeniyle-egitime-1-20570264/",
    "https://www.haberler.com/egitim/hakkari-valiligi-kar-nedeniyle-hakkari-merkez-ve-20570262-haberi/"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Y%C3%BCksekova_16.JPG/1280px-Y%C3%BCksekova_16.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Y%C3%BCksekova_16.JPG",
+    "kim": "Perencal",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Yüksekova'da kış mevsiminde karla kaplı Zap Nehri"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261228-leverkusen-iki-olu",
@@ -469,7 +499,13 @@
    "https://www.finansingundemi.net/haber/almanyada-4-katli-bina-coktu-2-kisi-oldu/1919209",
    "https://www.yahoo.com/news/world/articles/two-found-dead-residential-building-150407108.html",
    "https://azat.tv/en/apartment-collapse-leverkusen-germany/"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261228-kamerun-konser-izdihami",
