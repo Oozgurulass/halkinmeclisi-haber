@@ -24,10 +24,17 @@
    "https://www.haberkenti.com/isparta-sorusturmasinda-11i-beyin-cerrahi-21-supheli-adliyede"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Turkish_police_Ford_Tourneo_Courier_1.jpg/1280px-Turkish_police_Ford_Tourneo_Courier_1.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Turkish_police_Ford_Tourneo_Courier_1.jpg",
+    "kim": "ToprakM",
+    "lisans": "CC BY 4.0",
+    "ne": "Türkiye'de polis aracı"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
