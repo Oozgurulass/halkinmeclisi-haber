@@ -1,5 +1,30 @@
 [
  {
+  "no": "20261229-icra-ihalesi-yeni-kurallar",
+  "baslik": "İcra ihalesini kazanıp parayı ödemeyene yüzde 5 ceza geliyor",
+  "ozet": "İcradan ev, arsa ve araç satışının kuralları 29 Aralık'ta değişti. En yüksek teklifi verip parayı süresinde yatırmayan kişi hem teminatını kaybedecek hem de para cezası ödeyecek.",
+  "metin": "İcra dairelerinin internet üzerinden yaptığı satışların kuralları değişti. Adalet Bakanlığının yönetmeliği 29 Aralık 2026 tarihli Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi. Kurallar ev ve arsa gibi taşınmazları da, araç gibi taşınır malları da kapsıyor.\n\n## Parayı ödemeyene ceza\nİhalede en yüksek teklifi veren kişinin parayı yatırmak için 7 günü var. Süre, ihale tutanağının Elektronik Satış Portalı'nda ilan edilmesiyle başlıyor. Bu sürede ödeme yapmayan kişiye, teklif ettiği bedelin yüzde 5'i kadar idari para cezası kesilecek. Yatırdığı teminat da geri verilmeyecek.\n\nBir örnekle anlatalım. Değeri 4 milyon lira olarak belirlenen bir ev için 400 bin lira teminat yatırılıyor. Kişi 3 milyon lira teklif verip ihaleyi kazanır ve ödemezse 400 bin liralık teminatı kaybediyor. Üstüne 150 bin lira da ceza ödüyor. Toplam kayıp 550 bin lirayı buluyor.\n\nCezaya itiraz edilebiliyor. Bunun için kararın tebliğ edilmesinden sonra 15 gün içinde sulh ceza hâkimliğine başvurmak gerekiyor.\n\n## Teminat ne kadar?\nİhaleye girmek isteyen kişi, malın belirlenen değerinin yüzde 10'u kadar teminat gösteriyor. Nakit teminatın, artırmanın biteceği günden bir gün önce en geç saat 23.30'a kadar yatırılması gerekiyor. Banka teminat mektubu verecekler için son zaman, artırmanın bitiminden önceki iş gününün mesai bitimi.\n\nSatışı isteyen alacaklı, alacağı kadar olan bölüm için teminat vermiyor. Hisseli mallarda ortaklara tanınan teminat kolaylığı ise yeni metinde yer almıyor.\n\n## Alıcının adı kısaltılacak\nİhale sonucunda alıcının açık adı herkese gösterilmeyecek, yalnız baş harfleri yer alacak. Borçlu ve satışı isteyen alacaklı gibi ilgili kişiler tam adı görebilecek.\n\n## Miras kalan taşınmazlar\nBütün ortakları mirasçı olan ve üzerinde başka kimsenin hakkı bulunmayan taşınmazlarda ilk artırmaya yalnız mirasçılar katılabilecek. Bu artırma bir kez yapılacak. Satış olmazsa ikinci artırmaya geçilecek.\n\n## İhaleye girecekler ne yapmalı?\nTeklif vermeden önce paranızın 7 gün içinde hazır olacağından emin olun. Kredi kullanacaksanız bankanızla ihaleden önce görüşün. İlanı, malın değerini ve teminat için son saati dikkatle okuyun.\n\nİncelediğimiz haberlerde, daha önce ilan edilmiş satışlarda hangi kuralın geçerli olacağı açıkça yazmıyor. Böyle bir satışa katılacaksanız ilgili icra dairesine sorun.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-29",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "judge gavel",
+   "wooden gavel"
+  ],
+  "gorsel": {
+   "buyuk": "Yüzde 5",
+   "kucuk": "ihale bedelini ödemeyene ceza",
+   "simge": "terazi"
+  },
+  "kaynaklar": [
+   "https://www.karar.com/guncel-haberler/icradan-ev-arsa-ve-arac-alacaklar-dikkat-ihale-kurallari-degisti-2093262",
+   "https://www.memurlar.net/haber/1188732/icra-ihalesinde-bedeli-yatirmayana-yuzde-5-ceza-donemi.html"
+  ]
+ },
+ {
   "no": "20261228-fon-yatirimcilari-spk-eylemi",
   "baslik": "Fon yatırımcıları SPK önünde toplandı: Ana para ve enflasyon farkı istediler",
   "ozet": "Kapatılan yatırım fonlarında parası kalanlar, Sermaye Piyasası Kurulu önünde eylem yaptı. Yatırımcılar ana paralarının enflasyon farkıyla birlikte ödenmesini istiyor.",
