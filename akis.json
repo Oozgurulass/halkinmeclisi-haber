@@ -24,10 +24,17 @@
    "https://www.iscihaber.net/gundem/bakan-ciftciden-van-depremlerine-iliskin-aciklama-190-milyon-liralik-kaynak-aktarildi/294983"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/AFAD_tents.jpg/1280px-AFAD_tents.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:AFAD_tents.jpg",
+    "kim": "Voice of America",
+    "lisans": "Public domain",
+    "ne": "AFAD çadırları"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "gercek_video": {
    "no": "ljaRwy9UVko",
