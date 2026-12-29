@@ -29,6 +29,12 @@
    "kapanis": "Turizm sektörüne ilişkin açıklanan 2025 yılı istatistikleri böyle.",
    "gecis": "Ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -63,6 +69,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimize diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Pinarbasi.JPG/1280px-Pinarbasi.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Pinarbasi.JPG",
+    "kim": "Vikiçizer",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Pınarbaşı, Kayseri genel görünümü ve yolu"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
