@@ -1,5 +1,55 @@
 [
  {
+  "no": "20261229-konya-bina-cokmesi-uc-gozalti",
+  "baslik": "Konya'daki bina çökmesi soruşturmasında şantiye şefi dahil 3 kişi daha gözaltında",
+  "ozet": "Karatay ilçesinde üç kişinin öldüğü kısmi çökmeyle ilgili soruşturma genişledi. Son gözaltılarla birlikte dosyada gözaltına alınanların sayısı dokuza çıktı.",
+  "metin": "Konya'nın Karatay ilçesinde altı katlı bir binanın kısmen çökmesiyle ilgili soruşturmada 3 kişi daha gözaltına alındı. Haber 29 Aralık Salı günü akşama doğru duyuruldu. Gözaltına alınanlar arasında şantiye şefi ve fenni mesul de var. Fenni mesul, inşaat işinin kurallara uygun yapılıp yapılmadığını teknik açıdan denetleyen sorumludur.\n\n## Ne olmuştu?\n\nKalenderhane Mahallesi'ndeki Talha Apartmanı 21 Aralık gecesi kısmen çöktü. Olayda 3 kişi hayatını kaybetti, 10 kişi yaralandı. Binada yaklaşık üç ay önce güçlendirme çalışması başlamıştı.\n\nİlk bilirkişi raporunda malzemenin dayanımının yetersiz olduğu ve uygulama hataları yapıldığı belirtilmişti.\n\n## Soruşturma hangi aşamada?\n\nDaha önce 6 kişi gözaltına alınmıştı. Bunlardan biri tutuklandı, beşi adli kontrol şartıyla serbest bırakıldı. Son 3 kişiyle birlikte gözaltına alınanların sayısı 9 oldu. Yeni gözaltına alınanların emniyetteki işlemleri 29 Aralık akşamı sürüyordu.\n\nGözaltı ya da tutuklama, kişinin suçlu olduğu anlamına gelmez. Buna mahkeme karar verir.\n\n## Vatandaş ne yapmalı?\n\nBinanızda güçlendirme yapılacaksa işin ruhsatını ve projesini görmek isteyin. Çalışma sırasında binada oturmanın güvenli olup olmadığını projeyi yapan mühendise yazılı olarak sorun. Kolon ve kirişlerde yeni çatlak ya da ezilme görürseniz binadan çıkın ve 112'yi arayın.",
+  "kategori": "Türkiye",
+  "il": "Konya",
+  "olay_tarihi": "2026-12-29",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Karatay Konya",
+   "Konya city"
+  ],
+  "gorsel": {
+   "buyuk": "9 gözaltı",
+   "kucuk": "bina çökmesi soruşturmasında toplam sayı",
+   "simge": "terazi"
+  },
+  "kaynaklar": [
+   "https://www.yenisafak.com/gundem/konyadaki-bina-faciasinda-yeni-gelisme-3-supheli-daha-gozaltinda-4887018",
+   "https://www.nefes.com.tr/konyada-3-kisinin-can-verdigi-bina-faciasinda-yeni-gelisme-santiye-sefi-de-gozaltina-alindi-174378"
+  ]
+ },
+ {
+  "no": "20261229-istanbul-ekmek-zam-talebi",
+  "baslik": "Fırıncılar ekmeğe yüzde 35 zam istiyor, İstanbul'da fiyat 27 liraya çıkabilir",
+  "ozet": "Talep kabul edilirse İstanbul'da 20 liraya satılan 230 gramlık ekmek 27 lira olacak. Haberlerde zam henüz kesinleşmiş değil, talep olarak geçiyor.",
+  "metin": "Fırıncılar ekmek fiyatına yüzde 35 zam yapılmasını istiyor. Talep, 29 Aralık Salı gününün ekonomi haberleri arasında yer aldı.\n\n## Fiyat ne olur?\n\nİstanbul'da 230 gramlık ekmek 20 liraya satılıyor. İstenen zam olduğu gibi kabul edilirse fiyat 27 liraya çıkacak. Yani bir ekmekte artış 7 lira olacak.\n\nBu rakam şimdilik bir hesap. Haberlerde zam, kesinleşmiş bir karar olarak değil, fırıncıların talebi olarak geçiyor. Kabul edilecek oran istenenden farklı da olabilir.\n\n## Aile bütçesine etkisi ne olur?\n\nGünde üç ekmek alan bir aile şimdi 30 günde 1.800 lira ödüyor. Fiyat 27 lira olursa bu para 2.430 liraya çıkar. Aradaki fark 630 liradır.\n\n## Vatandaş ne yapmalı?\n\n27 liralık fiyat bir talep olduğu için, yeni tarife açıklanmadan bu fiyatın istenmesi doğru olmaz. Fırındaki fiyat listesine ve ekmeğin gramına bakın. Listeden yüksek fiyat istenirse fişinizi saklayıp Ticaret Bakanlığının 175 numaralı tüketici hattına bildirebilirsiniz.\n\nBu hesap İstanbul'daki ekmek içindir. Başka illerde ekmeğin gramı ve fiyatı farklı olabilir.",
+  "kategori": "Ekonomi",
+  "il": "İstanbul",
+  "olay_tarihi": "2026-12-29",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Turkish bread bakery",
+   "Bakery Istanbul bread"
+  ],
+  "gorsel": {
+   "buyuk": "%35",
+   "kucuk": "fırıncıların istediği ekmek zammı",
+   "simge": "basak"
+  },
+  "kaynaklar": [
+   "https://www.millinizam.com/ekonomi/ekmege-yuzde-35-zam-talebi-istanbul-20-liralik-ekmek-27-lira/53333/",
+   "https://www.aksiyon.com.tr/istanbul-da-230-gram-ekmek-27-liraya-cikabilir-422652"
+  ]
+ },
+ {
   "no": "20261229-hurmuz-tanker-iran-deniz-araci",
   "baslik": "Hürmüz Boğazı'nda tanker vuruldu, ABD İran'a ait insansız deniz aracını imha etti",
   "ozet": "İngiltere'nin deniz ticareti izleme merkezi, 28 Aralık akşamı vurulan tankerin mürettebatının güvende olduğunu bildirdi. Olayların ardından petrolün varili kısa süre 91 doların üstüne çıktı.",
