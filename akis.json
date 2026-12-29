@@ -27,8 +27,16 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
-  }
+   "hazir": null,
+   "deneme": 1
+  },
+  "video_elenen": [
+   "2nFHb3NRjwE",
+   "WvIzN4vAQ3A",
+   "BDoremZFaYI",
+   "xzO-fAqV8k0",
+   "g4W6SrOx2fA"
+  ]
  },
  {
   "no": "20261229-dhmi-82-personel-basvuru",
@@ -66,7 +74,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "haCH_zeShmA",
+   "ljaRwy9UVko",
+   "ZtQhqkBL444",
+   "RQVd2-3e1xA",
+   "CNZrTwY43Ms"
+  ]
  },
  {
   "no": "20261228-ercan-bm-helikopteri",
@@ -91,7 +106,25 @@
   "kaynaklar": [
    "https://www.sabirgazetesi.com/kktcde-bm-helikopteri-ercan-hava-sahasi-turk-f-16lari-havalandi-28-aralik-2026",
    "https://www.nukteler.com/29-aralik-2026-gundem/"
-  ]
+  ],
+  "video_elenen": [
+   "WvIzN4vAQ3A",
+   "CJDBGug7S6k",
+   "9VOl3uVMXMQ",
+   "3jSR5FJn4fA"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ercan_Uluslararas%C4%B1_Havaliman%C4%B1_803DSC_0225_%2846013996115%29.jpg/1280px-Ercan_Uluslararas%C4%B1_Havaliman%C4%B1_803DSC_0225_%2846013996115%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ercan_Uluslararas%C4%B1_Havaliman%C4%B1_803DSC_0225_(46013996115).jpg",
+    "kim": "János Korom Dr. >17 Million views from Wien, Austria",
+    "lisans": "CC BY-SA 2.0",
+    "ne": "Ercan Havalimanı dış görünümü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-isparta-beyin-cerrahi-sorusturma",
@@ -1226,7 +1259,8 @@
    "Pzydys7u0Ow",
    "ljaRwy9UVko",
    "_YrRrD2mFm4",
-   "0go6N_jpPys"
+   "0go6N_jpPys",
+   "USBIOrFZPCg"
   ]
  },
  {
@@ -1536,7 +1570,8 @@
    "Js_41AH8wl0",
    "IekLK-nkvjE",
    "9GN5MFCHREM",
-   "3_Y5wilDX_g"
+   "3_Y5wilDX_g",
+   "0go6N_jpPys"
   ]
  },
  {
@@ -1682,7 +1717,8 @@
    "_YrRrD2mFm4",
    "S7cHgZljWrc",
    "RQVd2-3e1xA",
-   "I0_QbK-gGIw"
+   "I0_QbK-gGIw",
+   "2nFHb3NRjwE"
   ]
  },
  {
@@ -1733,7 +1769,12 @@
    "ayRHE4Y015E",
    "aDghYo6R3do",
    "dn3pJtvJyZ0",
-   "3_Y5wilDX_g"
+   "3_Y5wilDX_g",
+   "hQ8c2TK2Iiw",
+   "c9jih_GAHK0",
+   "Ni71fVuOxIg",
+   "JwpAnb14y1A",
+   "CJDBGug7S6k"
   ]
  },
  {
@@ -1980,7 +2021,11 @@
    "Js_41AH8wl0",
    "IekLK-nkvjE",
    "hQ8c2TK2Iiw",
-   "dn3pJtvJyZ0"
+   "dn3pJtvJyZ0",
+   "X5IfXngIVFE",
+   "9GN5MFCHREM",
+   "1PcXopw22bw",
+   "0NwRp5GNx3M"
   ]
  },
  {
@@ -2125,7 +2170,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "aDghYo6R3do",
+   "hQ8c2TK2Iiw",
+   "X5IfXngIVFE",
+   "0NwRp5GNx3M",
+   "-mkj8Omtl_k"
+  ]
  },
  {
   "no": "20261228-2027-yilbasi-tatili-ve-31-aralik-mesai-durumu",
@@ -2165,7 +2217,12 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "WvIzN4vAQ3A",
+   "9VOl3uVMXMQ",
+   "1naxAN-Pr_Q"
+  ]
  },
  {
   "no": "20261228-okul-mudurunun-supheli-olumune-iliskin-sorusturmada-2-k",
@@ -2211,7 +2268,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "Js_41AH8wl0",
+   "IekLK-nkvjE",
+   "hQ8c2TK2Iiw",
+   "X5IfXngIVFE",
+   "RQVd2-3e1xA"
+  ]
  },
  {
   "no": "20261228-mersin-de-duzenlenen-operasyonda-903-ton-arek-cevizi-el",
@@ -2257,7 +2321,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "2nFHb3NRjwE",
+   "CNZrTwY43Ms",
+   "g4W6SrOx2fA",
+   "Js_41AH8wl0",
+   "IekLK-nkvjE"
+  ]
  },
  {
   "no": "20261228-izmir-de-buca-metrosu-icin-2028-yili-hedefleniyor",
@@ -2303,7 +2374,11 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "AVQ0mIG3qLQ",
+   "3jSR5FJn4fA"
+  ]
  },
  {
   "no": "20261228-van-da-sinir-hattinda-eksi-20-derecede-teknolojik-onlem",
@@ -2349,7 +2424,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "ljaRwy9UVko",
+   "hH9EzRvsVMM",
+   "ZtQhqkBL444",
+   "2nFHb3NRjwE",
+   "z2-AWjubLVg"
+  ]
  },
  {
   "no": "20261228-yatirim-fonu-tasfiyelerinde-199-5-milyar-lira-odendi",
@@ -2395,7 +2477,12 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "0NwRp5GNx3M",
+   "ZtQhqkBL444",
+   "X5IfXngIVFE"
+  ]
  },
  {
   "no": "20261228-hatay-daki-corbaci-saldirisinda-2-kisi-hayatini-kaybett",
