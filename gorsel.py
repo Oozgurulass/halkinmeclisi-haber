@@ -16,7 +16,7 @@ EN_COK = int(os.environ.get("GORSEL_COK") or 5)
 SURUM = 4
 AJAN = {"User-Agent": "HalkinMeclisiHaber/1.0 (https://www.halkinmeclisi.com.tr)"}
 LISANS = re.compile(r"^(CC0|CC BY(-SA)? [1-4]\.0|Public domain)$", re.I)
-KOTU = re.compile(r"\b(map|location|locator|konum|harita|specimen|logo|flag|bayrak|coat of arms|diagram|chart|graph|screenshot|poster|stamp|animation|ai[- ]generated|midjourney|stable diffusion|dall-?e|render|illustration|painting|1[89]\d\d)\b", re.I)
+KOTU = re.compile(r"\b(wines?|whisk(e)?y|vodka|rak[ıi]|beers?|liquors?|alcohol\w*|spirits?|bottles?|cigarettes?|tobacco|map|location|locator|konum|harita|specimen|logo|flag|bayrak|coat of arms|diagram|chart|graph|screenshot|poster|stamp|animation|ai[- ]generated|midjourney|stable diffusion|dall-?e|render|illustration|painting|1[89]\d\d)\b", re.I)
 # Bu haberlerde başka bir olayın hareketli görüntüsü yanıltır, yalnız yer fotoğrafı kullanılır.
 AGIR = re.compile(r"savaş|saldırı|protesto|gösteri|operasyon|cinayet|asker|çatışma|öldü|ölü|hayatını|gözaltı|tutuk|tahliye")
 # Günlük konuların denenmiş arama sözleri. İlk aramada uygun resim çıkmazsa bunlar aranır (29.12.2026'da Commons'ta denendi).
@@ -139,7 +139,7 @@ YAZILARI OKU: Resimdeki tabela, bina, araç ve pankart yazılarını tek tek oku
 Anma ve tarih haberinde o kişinin müze evi, heykeli, anıtı, odası veya eseri (10) yer görüntüsünden önce gelir.
 Hava haberinde haberdeki hava resimde açıkça GÖRÜNMELİ: kar haberinde kar, yağmur haberinde yağmur. Karsız manzara, kuş, çiçek, yaz görüntüsü seçme.
 Uygunluk sırası: olayın geçtiği yapı veya kurum (10), olayın geçtiği ilçe (9), aynı konunun Türkiye'deki görüntüsü (8), olayın geçtiği il (7). Spor, ekonomi, sağlık, eğitim ve hayvan haberinde konunun kendisini gösteren görüntü (9) yer görüntüsünden önce gelir; basketbol haberine kongre merkezi seçilmez. Kaza haberinde o bölgenin yolu, ambulans veya jandarma aracı (9) seçilir; ev, çarşı ve sokak görüntüsü seçilmez. Yangın ve patlamada itfaiye veya ambulans (9) seçilir. Yer görüntüsü haberin havasına aykırı olmamalı (ölümlü haberde plaj, tatil, eğlence olmaz).
-Seçme: kanal logosu, büyük yazı, reklam, yaşayan bir kişinin yakından yüzü, bayrak, harita, çizim, eski siyah beyaz fotoğraf, yanlış mevsim, olaydan daha ağır veya başka tür bir felaket. 
+Seçme: alkollü içki, içki şişesi, bar, sigara (haber doğrudan bununla ilgili değilse), kanal logosu, büyük yazı, reklam, yaşayan bir kişinin yakından yüzü, bayrak, harita, çizim, eski siyah beyaz fotoğraf, yanlış mevsim, olaydan daha ağır veya başka tür bir felaket. 
 ÖNEMLİ: Olay anının görüntüsü aranmıyor, arşivde zaten yoktur; "olayın kendisi değil" diye eleme. Olayın geçtiği ilçenin veya ilin sade sokak, cadde, bina, yol ya da genel görünümü UYGUNDUR ve seçilmelidir. Hayvan, bitki ve nesne haberinde aynı türün fotoğrafı, nerede çekildiği görüntüden anlaşılmıyorsa uygundur. Ancak hiçbir aday bu ölçülere uymuyorsa null ver. Haberle ilgisi olmayan videoyu "eldeki bu" diye seçme, null bırak.
 Ölümlü ve acılı haberde ağırbaşlı görüntü seç. Saldırı, savaş, askerî hareket, protesto ve cinayet haberinde başka bir olayın, operasyonun veya ülkenin görüntüsünü ASLA seçme; yalnız haberde adı geçen yerin veya aracın sıradan görüntüsü olur.
 Gündelik konu haberinde (zam, maaş, yoksulluk, akaryakıt, market, turizm, trafik, memur alımı, mahkeme) Türkiye'de çekilmiş sade konu görüntüsü UYGUNDUR (8): akaryakıta benzinlik veya yol, gıdaya market rafı, maaş ve yoksulluğa Türk lirası veya kalabalık cadde, turizme otel veya sahil, bakanlık haberine Ankara. Eski tedavülden kalkmış para seçme.

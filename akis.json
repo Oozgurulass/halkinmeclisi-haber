@@ -102,15 +102,10 @@
   ],
   "gorsel_ai": {
    "surum": 4,
-   "resim": {
-    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Ankara_viskisi_mt.jpg/1280px-Ankara_viskisi_mt.jpg",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_viskisi_mt.jpg",
-    "kim": "awu kado",
-    "lisans": "CC BY-SA 4.0",
-    "ne": "Ankara etiketli paketli gıda ve içecek şişeleri"
-   },
+   "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 0
   }
  },
  {
