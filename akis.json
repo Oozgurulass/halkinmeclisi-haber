@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://www.dunya.com/ekonomi/memur-ve-emeklinin-gozu-4-ocakta-aralik-ayi-enflasyon-beklentisi-belli-oldu-haberi-852552",
    "https://www.turkiyegazetesi.com.tr/ekonomi/ekonomistlerin-aralik-ayi-enflasyon-tahmini-belli-oldu-iste-memur-ve-emekliyi-bekleye-1839176"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/K%C4%B1z%C4%B1lay_Square_in_Ankara%2C_Turkey.JPG/1280px-K%C4%B1z%C4%B1lay_Square_in_Ankara%2C_Turkey.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:K%C4%B1z%C4%B1lay_Square_in_Ankara,_Turkey.JPG",
+    "kim": "Nedim Ardoğa",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Ankara Kızılay Meydanı ve caddeden genel görünüm"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-bmgk-kuba-acil-toplanti",
