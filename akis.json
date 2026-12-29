@@ -22,7 +22,18 @@
   "kaynaklar": [
    "https://www.cumhuriyet.com.tr/turkiye/kacak-emtia-sorusturmasinda-yeni-gelisme-8-i-doktor-9-kisi-tutuklandi-2569127",
    "https://www.aksiyon.com.tr/kacak-emtia-sorusturmasinda-8-beyin-cerrahi-tutuklandi-422975"
-  ]
+  ],
+  "video_elenen": [
+   "hQ8c2TK2Iiw",
+   "CNZrTwY43Ms",
+   "AMvvrcVUq9I"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-ankara-yilbasi-metro",
@@ -47,7 +58,26 @@
   "kaynaklar": [
    "https://www.haberturk.com/gundem/ankara-ya-yilbasinda-ek-sefer-3938584",
    "https://rayhaber.com/2026/12/ankara-2027-yilbasi-ego-metro-ankaray-otobus-ek-sefer-saatleri/"
-  ]
+  ],
+  "video_elenen": [
+   "Ni71fVuOxIg",
+   "AMvvrcVUq9I",
+   "z2-AWjubLVg",
+   "uLk20O_jk5s",
+   "ryhCn7zoqc0"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ankara_metrosu_K%C4%B1z%C4%B1lay_istasyonu_2023.jpg/1280px-Ankara_metrosu_K%C4%B1z%C4%B1lay_istasyonu_2023.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_metrosu_K%C4%B1z%C4%B1lay_istasyonu_2023.jpg",
+    "kim": "Kaylorensen",
+    "lisans": "CC BY 4.0",
+    "ne": "Ankara metrosu Kızılay istasyonu peronu"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-muradiye-kalici-konut-eylul-2027",
@@ -203,7 +233,12 @@
    "IekLK-nkvjE",
    "WvIzN4vAQ3A",
    "3jSR5FJn4fA",
-   "xzO-fAqV8k0"
+   "xzO-fAqV8k0",
+   "jf7q_dsergw",
+   "dw6cQ4ZXde0",
+   "Yl3E13sEYnE",
+   "Vj8q4Qzb0pk",
+   "JwpAnb14y1A"
   ]
  },
  {
@@ -244,7 +279,9 @@
   },
   "video_elenen": [
    "sLAGLFw2SIs",
-   "diyvGYpqcfM"
+   "diyvGYpqcfM",
+   "HLca4tUsDCM",
+   "4gC95y9KICY"
   ]
  },
  {
@@ -276,7 +313,8 @@
    "Iq7jHx06sl4",
    "BDoremZFaYI",
    "7SBnuNuOQzM",
-   "7FXZKhI-saM"
+   "7FXZKhI-saM",
+   "-ZNQ390Wnuo"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -326,7 +364,12 @@
    "ljaRwy9UVko",
    "RQVd2-3e1xA",
    "0go6N_jpPys",
-   "z2-AWjubLVg"
+   "z2-AWjubLVg",
+   "xzO-fAqV8k0",
+   "uLk20O_jk5s",
+   "b-5FGfEl9V4",
+   "ayRHE4Y015E",
+   "aDghYo6R3do"
   ]
  },
  {
@@ -638,7 +681,9 @@
    "nw3EK70LKKY",
    "ekKPuYR5S8I",
    "Ni71fVuOxIg",
-   "sLAGLFw2SIs"
+   "sLAGLFw2SIs",
+   "HLca4tUsDCM",
+   "4gC95y9KICY"
   ]
  },
  {
@@ -753,7 +798,9 @@
    "0go6N_jpPys",
    "-mkj8Omtl_k",
    "ryhCn7zoqc0",
-   "AMvvrcVUq9I"
+   "AMvvrcVUq9I",
+   "HLca4tUsDCM",
+   "4gC95y9KICY"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -948,7 +995,9 @@
    "qm7xoeYahfA",
    "9VOl3uVMXMQ",
    "0go6N_jpPys",
-   "ryhCn7zoqc0"
+   "ryhCn7zoqc0",
+   "HLca4tUsDCM",
+   "4gC95y9KICY"
   ]
  },
  {
@@ -1037,7 +1086,9 @@
    "n0xSd3tVQPM",
    "c9jih_GAHK0",
    "X5IfXngIVFE",
-   "1MlvSA9LoTA"
+   "1MlvSA9LoTA",
+   "HLca4tUsDCM",
+   "4gC95y9KICY"
   ]
  },
  {
@@ -1184,7 +1235,9 @@
    "AVQ0mIG3qLQ",
    "0NwRp5GNx3M",
    "ryhCn7zoqc0",
-   "AMvvrcVUq9I"
+   "AMvvrcVUq9I",
+   "HLca4tUsDCM",
+   "4gC95y9KICY"
   ]
  },
  {
@@ -1269,7 +1322,9 @@
   },
   "video_elenen": [
    "ekKPuYR5S8I",
-   "WvIzN4vAQ3A"
+   "WvIzN4vAQ3A",
+   "HLca4tUsDCM",
+   "4gC95y9KICY"
   ]
  },
  {
@@ -1464,7 +1519,9 @@
   "video_elenen": [
    "_YrRrD2mFm4",
    "Pg92Th_A0Kc",
-   "KW0zeD9VJ1U"
+   "KW0zeD9VJ1U",
+   "4gC95y9KICY",
+   "HLca4tUsDCM"
   ]
  },
  {
@@ -3000,7 +3057,9 @@
    "8Z4Z_kDNeHc",
    "Pg92Th_A0Kc",
    "jf7q_dsergw",
-   "sLAGLFw2SIs"
+   "sLAGLFw2SIs",
+   "HLca4tUsDCM",
+   "4gC95y9KICY"
   ]
  },
  {
@@ -3204,7 +3263,9 @@
    "WvIzN4vAQ3A",
    "9VOl3uVMXMQ",
    "1naxAN-Pr_Q",
-   "cxhjlqjNJQ4"
+   "cxhjlqjNJQ4",
+   "HLca4tUsDCM",
+   "4gC95y9KICY"
   ]
  },
  {
