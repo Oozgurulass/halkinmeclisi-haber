@@ -175,7 +175,7 @@ def main():
     for h in yeni + bos:
         if h["olay_tarihi"] < son or n >= EN_COK:
             continue
-        if hak.kalan() < 0:
+        if hak.kalan() < 4:
             print("Bu saatin payı bitti, görseller sonraki turda sürer."); break
         o = eski(h)
         print("-", h["baslik"][:90], flush=True)

@@ -44,7 +44,8 @@ def say():
 
 def kalan():
     """Bu saate kadar düşen paydan geriye kalan istek sayısı. Aşıldıysa eksi olur."""
-    return round(min(GUNLUK, 25 + GUNLUK * pay_orani()) - oku()["n"])
+    # Yenilenince 100 istek hemen açılır: gece ve sabah biriken haberler beklemeden yazılır, kalanı güne yayılır.
+    return round(100 + (GUNLUK - 100) * pay_orani() - oku()["n"])
 
 
 def bitti(model):

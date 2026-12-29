@@ -376,7 +376,7 @@ def main():
         sys.exit("GEMINI_API_KEY eklenmemiş.")
     v = videolar()
     print("Bu saate düşen paydan kalan istek:", hak.kalan(), flush=True)
-    if hak.kalan() < 6:
+    if hak.kalan() < 8:
         print("Hak güne yayılıyor, bu turda haber yazılmadı."); return
     # Bir videosu haber olmuş olay ikinci kez yazılmaz.
     akis = open("akis.json", encoding="utf-8").read()
@@ -395,7 +395,7 @@ def main():
         for konu, nolar in o:
             if n >= EN_COK:
                 break
-            if hak.kalan() < 5:
+            if hak.kalan() < 8:
                 print("Bu saatin payı bitti, kalan olaylar sonraki turda."); break
             print("-", konu[:90], f"({len(nolar)} kayıt)", flush=True)
             if eski & set(nolar) or yazilmis(konu, b) or sum(yazilmis(v[k]["baslik"], b) for k in nolar) * 2 >= len(nolar):
