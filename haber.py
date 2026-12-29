@@ -402,7 +402,7 @@ def main():
         for konu, nolar in o:
             if n >= EN_COK:
                 break
-            if hak.kalan() < 8:
+            if hak.kalan() < 12:  # video ve resim aramasına da pay kalır
                 print("Bu saatin payı bitti, kalan olaylar sonraki turda."); break
             print("-", konu[:90], f"({len(nolar)} kayıt)", flush=True)
             if eski & set(nolar) or yazilmis(konu, b) or sum(yazilmis(v[k]["baslik"], b) for k in nolar) * 2 >= len(nolar):
