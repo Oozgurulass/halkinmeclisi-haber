@@ -28,6 +28,11 @@
    "resim": null,
    "video": null,
    "hazir": null
+  },
+  "gercek_video": {
+   "no": "ljaRwy9UVko",
+   "kanal": "İhlas Haber Ajansı",
+   "baslik": "Van’da Kar Altında Deprem Mesaisi : Hem İnsanlar Hem Hayvanlar İçin Seferberlik"
   }
  },
  {
@@ -65,7 +70,11 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "NjIR6J3qPUA",
+   "7FXZKhI-saM"
+  ]
  },
  {
   "no": "20261229-iran-ordusu-tanker-mayin",
@@ -90,7 +99,17 @@
   "kaynaklar": [
    "https://www.haberturk.com/dunya/iran-ordusu-hurmuz-bogazi-nda-bir-petrol-tankeri-deniz-mayinina-carparak-alev-aldi-3938777",
    "https://www.haberler.com/guncel/iran-ordusu-hurmuz-un-dogusunda-petrol-tankerinin-20573510-haberi/"
-  ]
+  ],
+  "video_elenen": [
+   "Pg92Th_A0Kc",
+   "S7cHgZljWrc"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-hatay-bebek-emzik-hemsire",
@@ -121,7 +140,14 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "Js_41AH8wl0",
+   "IekLK-nkvjE",
+   "WvIzN4vAQ3A",
+   "3jSR5FJn4fA",
+   "xzO-fAqV8k0"
+  ]
  },
  {
   "no": "20261229-lojman-kiralari-2027",
@@ -158,7 +184,11 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "sLAGLFw2SIs",
+   "diyvGYpqcfM"
+  ]
  },
  {
   "no": "20261229-finlandiya-rus-fuzesi-radar",
@@ -183,6 +213,13 @@
   "kaynaklar": [
    "https://www.hurriyet.com.tr/dunya/rusya-hatasini-kabul-etti-fuze-krizi-nato-gundemine-tasiniyor-43430894",
    "https://www.nefes.com.tr/rus-fuzesi-hava-sahasina-girdi-finlandiya-harekete-gecti-80-milyon-euroluk-hamle-174328"
+  ],
+  "video_elenen": [
+   "ljaRwy9UVko",
+   "Iq7jHx06sl4",
+   "BDoremZFaYI",
+   "7SBnuNuOQzM",
+   "7FXZKhI-saM"
   ]
  },
  {
@@ -221,7 +258,12 @@
    "haCH_zeShmA",
    "dn3pJtvJyZ0",
    "JwpAnb14y1A",
-   "3_Y5wilDX_g"
+   "3_Y5wilDX_g",
+   "ryhCn7zoqc0",
+   "ljaRwy9UVko",
+   "RQVd2-3e1xA",
+   "0go6N_jpPys",
+   "z2-AWjubLVg"
   ]
  },
  {
@@ -1991,7 +2033,8 @@
    "odTJMmxw9XA",
    "7FXZKhI-saM",
    "KW0zeD9VJ1U",
-   "-ZNQ390Wnuo"
+   "-ZNQ390Wnuo",
+   "eQu9udIR4_c"
   ]
  },
  {
@@ -2681,7 +2724,8 @@
    "jf7q_dsergw",
    "Pg92Th_A0Kc",
    "AfKkRD9H1fM",
-   "AMvvrcVUq9I"
+   "AMvvrcVUq9I",
+   "eQu9udIR4_c"
   ]
  },
  {
@@ -2944,7 +2988,8 @@
    "AVQ0mIG3qLQ",
    "7SBnuNuOQzM",
    "3C6f67Bj2Go",
-   "ryhCn7zoqc0"
+   "ryhCn7zoqc0",
+   "eQu9udIR4_c"
   ]
  },
  {
@@ -3332,7 +3377,8 @@
    "ryhCn7zoqc0",
    "sLAGLFw2SIs",
    "AMvvrcVUq9I",
-   "-ZNQ390Wnuo"
+   "-ZNQ390Wnuo",
+   "eQu9udIR4_c"
   ]
  },
  {
@@ -3383,7 +3429,8 @@
   "video_elenen": [
    "0NwRp5GNx3M",
    "ZtQhqkBL444",
-   "X5IfXngIVFE"
+   "X5IfXngIVFE",
+   "-ZNQ390Wnuo"
   ]
  },
  {
@@ -3511,7 +3558,10 @@
    "16lvCVHyE8k",
    "kM0aJ2xXPqY",
    "7k3Cr2X867o",
-   "odTJMmxw9XA"
+   "odTJMmxw9XA",
+   "KW0zeD9VJ1U",
+   "eQu9udIR4_c",
+   "-ZNQ390Wnuo"
   ]
  },
  {
@@ -3554,7 +3604,8 @@
   "video_elenen": [
    "xx32QchbEsY",
    "z2-AWjubLVg",
-   "n0xSd3tVQPM"
+   "n0xSd3tVQPM",
+   "-ZNQ390Wnuo"
   ]
  },
  {
@@ -3841,7 +3892,9 @@
    "-mkj8Omtl_k",
    "7k3Cr2X867o",
    "odTJMmxw9XA",
-   "7FXZKhI-saM"
+   "7FXZKhI-saM",
+   "KW0zeD9VJ1U",
+   "-ZNQ390Wnuo"
   ]
  },
  {
