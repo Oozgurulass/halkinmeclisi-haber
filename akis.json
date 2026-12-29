@@ -1,5 +1,30 @@
 [
  {
+  "no": "20261229-hurmuz-tanker-iran-deniz-araci",
+  "baslik": "Hürmüz Boğazı'nda tanker vuruldu, ABD İran'a ait insansız deniz aracını imha etti",
+  "ozet": "İngiltere'nin deniz ticareti izleme merkezi, 28 Aralık akşamı vurulan tankerin mürettebatının güvende olduğunu bildirdi. Olayların ardından petrolün varili kısa süre 91 doların üstüne çıktı.",
+  "metin": "Dünya petrol ticaretinin önemli geçitlerinden Hürmüz Boğazı'nda 28 Aralık Pazartesi günü gerilim yükseldi. Bir tanker vuruldu. ABD ordusu da İran'a ait bir insansız deniz aracını imha ettiğini açıkladı.\n\n## Tankere ne oldu?\n\nİngiltere merkezli deniz ticareti izleme merkezi UKMTO'ya göre tanker, Umman'ın Hasab kentinin 7 deniz mili kuzeyinde vuruldu. Olay Türkiye saatiyle 21.18'de yaşandı. Tankere isabet eden mühimmatın kime ait olduğu belirlenemedi.\n\nMerkez, mürettebatın güvende olduğunu ve çevreye zarar bildirilmediğini duyurdu. Olayla ilgili soruşturma başlatıldı. Bölgedeki gemilerden dikkatli olmaları istendi.\n\n## Taraflar ne diyor?\n\nABD Merkez Kuvvetleri Komutanlığı, vurulan insansız deniz aracının mayın döşemeye çalıştığından şüphelendiklerini söyledi. Komutanlığa göre aracı İran Devrim Muhafızları göndermişti.\n\nDevrim Muhafızları ise tankerlerin deniz mayınına çarptığını öne sürdü. Zarar gören tanker sayısı da kaynaklara göre değişiyor. Haberlerde bir, iki ve üç tankerden söz ediliyor. Bu bilgilerin hangisinin doğru olduğu henüz netleşmedi.\n\n## Petrol fiyatı nasıl etkilendi?\n\nBrent petrolün varili pazartesi günü 90,15 dolardan kapanmıştı. 29 Aralık Salı sabahı 91,21 dolara kadar çıktı, saat 09.40'ta ise 90,89 dolardı.\n\n## Vatandaş için ne demek?\n\nTürkiye'de akaryakıt fiyatları petrol ürünlerinin dünya fiyatına ve dolar kuruna bağlı olarak değişiyor. Petroldeki artış kalıcı olursa pompa fiyatlarına da yansıyabilir. Bu olay nedeniyle açıklanmış bir zam bilgisine ise ulaşmadık.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2026-12-28",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Strait of Hormuz tanker",
+   "Strait of Hormuz"
+  ],
+  "gorsel": {
+   "buyuk": "Hürmüz",
+   "kucuk": "boğazda tanker vuruldu",
+   "simge": "dunya"
+  },
+  "kaynaklar": [
+   "https://www.ntv.com.tr/dunya/abd-ordusu-irana-ait-insansiz-deniz-aracini-vurdu-1757696",
+   "https://www.forbes.com.tr/para-yatirim/hurmuz-bogazi-ndaki-tanker-saldirilari-petrol-fiyatlarini-91-dolarin-uzerine-tasidi"
+  ]
+ },
+ {
   "no": "20261229-sivas-dokuz-ilce-kar-uyarisi",
   "baslik": "Sivas'ın dokuz ilçesinde çarşamba sabahına kadar kuvvetli kar bekleniyor",
   "ozet": "Sivas Valiliği, salı akşamı başlayacak kar yağışı için buzlanma, don ve tipi uyarısı yaptı. Sürücülerden zorunlu olmadıkça yola çıkmamaları istendi.",
