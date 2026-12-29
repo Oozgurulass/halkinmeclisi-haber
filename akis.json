@@ -60,7 +60,19 @@
   "kaynaklar": [
    "https://www.memurlar.net/haber/1188750/akaryakita-once-indirim-sonra-zam-beklentisi.html",
    "https://www.ekovitrin.com/akaryakitta-otv-zammi-yapilmayacak-yeni-yil-oncesi-dikkat-ceken-karar"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Antalya%2C_Turkey_9_March_2022_-_Shel_Petrol_Station_Deli2Go.jpg/1280px-Antalya%2C_Turkey_9_March_2022_-_Shel_Petrol_Station_Deli2Go.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Antalya,_Turkey_9_March_2022_-_Shel_Petrol_Station_Deli2Go.jpg",
+    "kim": "Sharon Hahn Darlin",
+    "lisans": "CC BY 2.0",
+    "ne": "Shell benzin istasyonu ve akaryakıt pompası"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-on-dort-ile-sari-kod",
