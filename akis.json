@@ -53,7 +53,19 @@
   "kaynaklar": [
    "https://www.saglikaktuel.com/haber/saglik-hizmetlerinin-denetimine-iliskin-usul-ve-esaslar-hakkinda-yonetmelik-200021.htm",
    "https://www.mynet.com/haber/hastanelerde-yeni-donem-basliyor-saglik-kuruluslari-6-kritere-gore-denetlenecek-110107327042"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ey%C3%BCpsultan_Devlet_Hastanesi_station.jpg/1280px-Ey%C3%BCpsultan_Devlet_Hastanesi_station.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ey%C3%BCpsultan_Devlet_Hastanesi_station.jpg",
+    "kim": "Kvazimodo",
+    "lisans": "CC BY 4.0",
+    "ne": "Eyüpsultan Devlet Hastanesi binası"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-arabuluculuk-ucretleri-2027",
