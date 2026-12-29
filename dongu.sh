@@ -18,6 +18,7 @@ for t in 1 2 3 4 5; do
   echo "===== $t. tur, $(TZ=Europe/Istanbul date '+%H:%M') ====="
   git fetch -q origin main && git reset -q --hard origin/main
   python3 haber.py && gonder   # haber önce yayına çıkar, görseli arkadan gelir
+  python3 gercek.py && gonder   # olayın kendi videosu: ajans ve kurum kanalları
   python3 gorsel.py && gonder
   [ "$t" -eq 1 ] && python3 rakam_oto.py && gonder   # kira oranı ayda bir
   [ "$t" -lt 5 ] && sleep 720
