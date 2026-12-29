@@ -22,7 +22,13 @@
   "kaynaklar": [
    "https://www.ntv.com.tr/turkiye/kacak-emtia-operasyonunda-11-beyin-cerrahina-gozalti-1757797",
    "https://www.haberkenti.com/isparta-sorusturmasinda-11i-beyin-cerrahi-21-supheli-adliyede"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-saglik-denetim-yonetmeligi",
