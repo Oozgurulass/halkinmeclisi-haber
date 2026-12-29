@@ -53,7 +53,19 @@
   "kaynaklar": [
    "https://www.milligazete.com.tr/rusya-ile-ukrayna-arasinda-bin-400-esir-icin-takas-karari",
    "https://haberler.com/politika/rusya-ukrayna-da-kalan-1400-esirin-30-31-aralik-ta-20573167-haberi"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Belarus_Nesvizh_Town_Hall_7870_2060.jpg/1280px-Belarus_Nesvizh_Town_Hall_7870_2060.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Belarus_Nesvizh_Town_Hall_7870_2060.jpg",
+    "kim": "Alexxx1979",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Belarus'ta tarihi bir belediye binası ve meydan"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261229-iran-ordusu-tanker-mayin",
