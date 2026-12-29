@@ -24,11 +24,17 @@
    "https://www.nefes.com.tr/konyada-3-kisinin-can-verdigi-bina-faciasinda-yeni-gelisme-santiye-sefi-de-gozaltina-alindi-174378"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Konya_Karatay_Ceramics_Museum_2829.jpg/1280px-Konya_Karatay_Ceramics_Museum_2829.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Konya_Karatay_Ceramics_Museum_2829.jpg",
+    "kim": "Dosseman",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Konya Karatay Medresesi ve dış görünümü"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
