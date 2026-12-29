@@ -637,7 +637,19 @@
   "kaynaklar": [
    "https://www.cumhuriyet.com.tr/turkiye/kirsehir-de-feci-kaza-tir-otomobile-carpti-ayni-aileden-4-kisi-oldu-2568767",
    "https://www.turkgun.com/gundem/kayseri-kirsehir-yolunda-tir-ile-otomobil-carpisti-bir-aileden-4-kisi-hayatini-kaybetti/430344"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mucur-Place_%281%29.jpg/1280px-Mucur-Place_%281%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mucur-Place_(1).jpg",
+    "kim": "Ji-Elle",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Mucur ilçesinden bir meydan ve binalar"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261228-meclis-in-ilk-gundemi-ekonomi-ve-emekli-zammi-olacak",
