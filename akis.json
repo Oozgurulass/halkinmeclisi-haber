@@ -35,7 +35,14 @@
    "video": null,
    "hazir": null,
    "deneme": 1
-  }
+  },
+  "video_elenen": [
+   "2nFHb3NRjwE",
+   "n0xSd3tVQPM",
+   "c9jih_GAHK0",
+   "X5IfXngIVFE",
+   "1MlvSA9LoTA"
+  ]
  },
  {
   "no": "20261229-saglik-denetim-yonetmeligi",
@@ -72,7 +79,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "_YrRrD2mFm4",
+   "S7cHgZljWrc",
+   "RQVd2-3e1xA",
+   "JwpAnb14y1A",
+   "CNZrTwY43Ms"
+  ]
  },
  {
   "no": "20261229-arabuluculuk-ucretleri-2027",
@@ -166,7 +180,11 @@
    "-mkj8Omtl_k",
    "ljaRwy9UVko",
    "g4W6SrOx2fA",
-   "diyvGYpqcfM"
+   "diyvGYpqcfM",
+   "ZtQhqkBL444",
+   "WvIzN4vAQ3A",
+   "AVQ0mIG3qLQ",
+   "0NwRp5GNx3M"
   ]
  },
  {
@@ -285,10 +303,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Istanbul_IMG_7257_1725.jpg/1280px-Istanbul_IMG_7257_1725.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Istanbul_IMG_7257_1725.jpg",
+    "kim": "Alexxx1979",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "İstanbul Levent iş merkezi ve finans kulelerinin genel görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "S7cHgZljWrc",
@@ -346,7 +371,12 @@
    "ljaRwy9UVko",
    "dn3pJtvJyZ0",
    "ayRHE4Y015E",
-   "JwpAnb14y1A"
+   "JwpAnb14y1A",
+   "3_Y5wilDX_g",
+   "0go6N_jpPys",
+   "0NwRp5GNx3M",
+   "uLk20O_jk5s",
+   "g4W6SrOx2fA"
   ]
  },
  {
@@ -516,7 +546,8 @@
   "video_elenen": [
    "ljaRwy9UVko",
    "diyvGYpqcfM",
-   "Pzydys7u0Ow"
+   "Pzydys7u0Ow",
+   "Ni71fVuOxIg"
   ]
  },
  {
@@ -706,7 +737,12 @@
    "9GN5MFCHREM",
    "z2-AWjubLVg",
    "uLk20O_jk5s",
-   "n0xSd3tVQPM"
+   "n0xSd3tVQPM",
+   "ljaRwy9UVko",
+   "hQ8c2TK2Iiw",
+   "X5IfXngIVFE",
+   "3_Y5wilDX_g",
+   "0NwRp5GNx3M"
   ]
  },
  {
@@ -817,7 +853,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "aDghYo6R3do",
+   "uLk20O_jk5s",
+   "JwpAnb14y1A",
+   "z2-AWjubLVg",
+   "xzO-fAqV8k0"
+  ]
  },
  {
   "no": "20261228-meclis-in-ilk-gundemi-ekonomi-ve-emekli-zammi-olacak",
@@ -863,7 +906,13 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "2nFHb3NRjwE",
+   "Js_41AH8wl0",
+   "IekLK-nkvjE",
+   "0go6N_jpPys"
+  ]
  },
  {
   "no": "20261228-agri-daki-bir-koyde-baslik-parasi-kaldirildi-ve-zorla-k",
@@ -903,7 +952,14 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "9GN5MFCHREM",
+   "z2-AWjubLVg",
+   "uLk20O_jk5s",
+   "diyvGYpqcfM",
+   "ayRHE4Y015E"
+  ]
  },
  {
   "no": "20261228-amerika-birlesik-devletleri-nden-kuba-ya-hava-saldirisi",
@@ -949,7 +1005,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "WvIzN4vAQ3A",
+   "AVQ0mIG3qLQ",
+   "xzO-fAqV8k0",
+   "kb3sqyJhZwg",
+   "hQ8c2TK2Iiw"
+  ]
  },
  {
   "no": "20261228-erzincan-da-eksi-20-derecede-turk-somonu-adayi-alabalik",
@@ -987,7 +1050,11 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "z2-AWjubLVg",
+   "0NwRp5GNx3M"
+  ]
  },
  {
   "no": "20261228-sapanca-golu-nun-suyu-33-ay-sonra-yeniden-32-metreye-ci",
@@ -1033,7 +1100,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "ayRHE4Y015E",
+   "Pzydys7u0Ow",
+   "ljaRwy9UVko",
+   "_YrRrD2mFm4",
+   "0go6N_jpPys"
+  ]
  },
  {
   "no": "20261228-akkuyu-nukleer-guc-santrali-nde-ilk-elektrik-sebekeye-v",
@@ -1078,7 +1152,11 @@
    "video": null,
    "hazir": null,
    "deneme": 1
-  }
+  },
+  "video_elenen": [
+   "Js_41AH8wl0",
+   "IekLK-nkvjE"
+  ]
  },
  {
   "no": "20261228-turksat-6a-yorungesinde-iki-yili-geride-birakti",
@@ -1171,7 +1249,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "ljaRwy9UVko",
+   "0NwRp5GNx3M",
+   "S7cHgZljWrc",
+   "Ni71fVuOxIg",
+   "9GN5MFCHREM"
+  ]
  },
  {
   "no": "20261228-ankara-da-torenle-600-yeni-ambulans-ve-umke-araci-hizme",
@@ -1316,7 +1401,14 @@
    "video": null,
    "hazir": null,
    "deneme": 1
-  }
+  },
+  "video_elenen": [
+   "ljaRwy9UVko",
+   "z2-AWjubLVg",
+   "ayRHE4Y015E",
+   "aDghYo6R3do",
+   "Yz_ZRP-Rnkc"
+  ]
  },
  {
   "no": "20261228-on-alti-ilde-gerceklestirilen-siber-operasyonlarda-cok",
