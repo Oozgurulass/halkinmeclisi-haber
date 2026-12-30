@@ -1,5 +1,55 @@
 [
  {
+  "no": "20261230-yurt-disi-telefon-bandrol-2027",
+  "baslik": "Yurt dışından getirilen telefonun bandrol ücreti 2027'de de 20 avro olacak",
+  "ozet": "Yolcuların yurt dışından getirdiği telefon, bilgisayar ve tabletten alınan bandrol ücretine zam yapılmadı. Ücret avroyla belirlendiği için lira karşılığı kura göre değişecek.",
+  "metin": "Yurt dışından telefon, bilgisayar veya televizyon getirenlerin 2027'de ödeyeceği bandrol ücretleri belli oldu. Karar, 30 Aralık 2026 tarihli Resmi Gazete'de yayımlandı. Buna göre 2019'da belirlenen tarife 2027'de de sürecek. Yani avro olarak bir artış yok.\n\n## Hangi cihazdan ne kadar alınacak?\n\nCep telefonu için 20 avro, bilgisayar ve tablet için 10 avro ödenecek. Video cihazlarında ücret 18 avro, uydu alıcılarında 7 avro. Ekonomist'in haberine göre televizyonlarda ücret cihaza göre 10 ile 80 avro arasında değişiyor. Radyolarda ise 1 ile 2 avro arasında.\n\nÜcret her cihaz için bir kez alınıyor. Tarife, ticari ithalat dışında getirilen cihazları kapsıyor. Yani kendi kullanımı için cihaz getiren kişileri ilgilendiriyor.\n\n## Vatandaş için ne demek?\n\nÜcret avroyla belirlendiği için ödenecek lira tutarı kura göre değişir. Avro yükselirse aynı telefon için daha çok lira ödenir.\n\nBandrol ücreti, telefonun kayıt harcıyla aynı şey değil. Yurt dışından getirilen telefonu Türkiye'de kullanmak için ödenen IMEI kayıt harcı ayrıca alınıyor. Telefon almayı düşünenlerin fiyatı karşılaştırırken iki ödemeyi de hesaba katması gerekir. Ödeme yapmadan önce güncel harç tutarını ve o günkü kuru kontrol etmek yararlı olur.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-30",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "smartphone tablet laptop",
+   "smartphone on table"
+  ],
+  "gorsel": {
+   "buyuk": "20 avro",
+   "kucuk": "yurt dışı telefonun bandrol ücreti",
+   "simge": "telefon"
+  },
+  "kaynaklar": [
+   "https://www.ekonomist.com.tr/ekonomi-haberleri/yurt-disindan-elektronik-cihaz-getirecekler-dikkat-2027-bandrol-ucretleri-belli-oldu-82454",
+   "https://www.gazetehalk.com.tr/yurt-disindan-telefon-getirenlere-2027-tarifesi-bandrol-ucreti-degismedi/"
+  ]
+ },
+ {
+  "no": "20261230-konya-polis-merkezi-davasi-karar",
+  "baslik": "Konya'da polis merkezindeki cinayet davasında baba ve oğluna 24'er yıl hapis",
+  "ozet": "Konya'da bir genç, Ekim 2025'te götürüldüğü polis merkezinde bıçaklanarak öldürülmüştü. Mahkeme iki sanığa hapis cezası verdi, üçüncü sanık beraat etti.",
+  "metin": "Konya'da 18 yaşındaki bir gencin polis merkezinde öldürülmesiyle ilgili davada karar çıktı. Mahkeme, tutuklu yargılanan baba ve oğluna 24'er yıl hapis cezası verdi. Tutuksuz yargılanan üçüncü sanık beraat etti. Karar 30 Aralık 2026 Çarşamba günü haber sitelerine yansıdı.\n\n## Ne olmuştu?\n\nOlay 23 Ekim 2025'te Meram ilçesindeki Lalebahçe Polis Merkezi'nde yaşandı. Genç, hakkındaki bir taciz iddiası üzerine polis merkezine götürülmüştü. Şikâyetle ilgili ailenin yakınları da oraya geldi. Genç burada bıçaklandı ve hayatını kaybetti.\n\n## Mahkeme nasıl karar verdi?\n\nMahkeme, iki sanığı kendisini savunamayacak durumdaki bir kişiyi kasten öldürmekten suçlu buldu. Önce ağırlaştırılmış müebbet hapis cezası verdi. Ardından tahrik indirimi uygulayarak cezayı 24 yıla düşürdü.\n\nSavcılık bu iki sanık için ağırlaştırılmış müebbet istemişti. Savunma ise olayın planlı olmadığını söyledi. Sanıklar duruşmada pişman olduklarını dile getirdi.\n\n## Bu karar ne anlama geliyor?\n\nTahrik indirimi, suçun haksız bir davranışın yol açtığı öfke altında işlendiği kabul edildiğinde cezayı azaltan bir kuraldır. Kişinin suçsuz sayıldığı anlamına gelmez.\n\nÖlen genç hakkındaki taciz iddiası da kesinleşmiş bir suç olarak görülmemelidir. Okunan haberlerde cezaların kesinleştiğine dair bir bilgi yer almadı.",
+  "kategori": "Türkiye",
+  "il": "Konya",
+  "olay_tarihi": "2026-12-30",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Konya courthouse",
+   "Meram Konya"
+  ],
+  "gorsel": {
+   "buyuk": "24'er yıl",
+   "kucuk": "iki sanığa verilen hapis cezası",
+   "simge": "terazi"
+  },
+  "kaynaklar": [
+   "https://www.cnnturk.com/yerel-haberler/konya/polis-merkezindeki-cinayete-iliskin-davada-baba-ve-ogula-24er-yil-hapis-cezasi-3517405",
+   "https://www.memurlar.net/haber/1188915/konya-da-polis-merkezinde-bir-kisinin-oldurulmesine-iliskin-2-saniga-24-er-yil-hapis-cezasi.html"
+  ]
+ },
+ {
   "no": "20261230-s400-turkiyeden-ayrildi",
   "baslik": "Bakanlık açıkladı: S-400 hava savunma sistemleri Türkiye'den ayrıldı",
   "ozet": "Milli Savunma Bakanlığı, Rusya'dan alınan sistemlerin ülkeden çıktığını duyurdu. Konuyla ilgili Amerika Birleşik Devletleri'ne mektup gönderildi. Sistemlerin nereye gittiği açıklanmadı.",
