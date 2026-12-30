@@ -22,7 +22,20 @@
   "kaynaklar": [
    "https://www.sozcu.com.tr/cumhurbaskani-erdogan-talimati-verdi-bu-meseleyi-bir-an-once-cozun-p394781",
    "https://www.turkgun.com/ekonomi/yeni-hal-yasasi-2027-tarla-market-fiyat-farki/430750"
-  ]
+  ],
+  "video_elenen": [
+   "WvIzN4vAQ3A",
+   "AfKkRD9H1fM",
+   "X5IfXngIVFE",
+   "-ZNQ390Wnuo",
+   "jK5cU3vHXwA"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-arizona-f16-pist-carpisma",
@@ -47,6 +60,13 @@
   "kaynaklar": [
    "https://www.aa.com.tr/tr/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-/4175132",
    "https://www.nefes.com.tr/iki-f-16-yerde-carpisti-pilotlar-firlatma-koltugu-ile-kurtuldu-174456"
+  ],
+  "video_elenen": [
+   "GbIs5kYJxTA",
+   "CNZrTwY43Ms",
+   "8Z4Z_kDNeHc",
+   "0go6N_jpPys",
+   "z2-AWjubLVg"
   ]
  },
  {
@@ -79,7 +99,11 @@
    "video": null,
    "hazir": null,
    "deneme": 3
-  }
+  },
+  "video_elenen": [
+   "7SBnuNuOQzM",
+   "3C6f67Bj2Go"
+  ]
  },
  {
   "no": "20261230-new-york-ucak-bomba-ihbari",
@@ -116,7 +140,13 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "RQVd2-3e1xA",
+   "X5IfXngIVFE",
+   "2nFHb3NRjwE",
+   "0NwRp5GNx3M"
+  ]
  },
  {
   "no": "20261230-zara-baskale-kar-tatili",
@@ -154,7 +184,8 @@
    "hQ8c2TK2Iiw",
    "Pg92Th_A0Kc",
    "AMvvrcVUq9I",
-   "0NwRp5GNx3M"
+   "0NwRp5GNx3M",
+   "xMaUuITKXJ8"
   ]
  },
  {
@@ -186,7 +217,8 @@
    "3jSR5FJn4fA",
    "Js_41AH8wl0",
    "IekLK-nkvjE",
-   "CJDBGug7S6k"
+   "CJDBGug7S6k",
+   "c2tr3kHRKJs"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -239,7 +271,8 @@
    "HLca4tUsDCM",
    "9GN5MFCHREM",
    "4gC95y9KICY",
-   "-ZNQ390Wnuo"
+   "-ZNQ390Wnuo",
+   "jNUqxsrhNU4"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -282,7 +315,8 @@
   "video_elenen": [
    "hQ8c2TK2Iiw",
    "CNZrTwY43Ms",
-   "AMvvrcVUq9I"
+   "AMvvrcVUq9I",
+   "xMaUuITKXJ8"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -334,7 +368,8 @@
    "diyvGYpqcfM",
    "ZtQhqkBL444",
    "Pg92Th_A0Kc",
-   "-ZNQ390Wnuo"
+   "-ZNQ390Wnuo",
+   "OHNzjxEoJSg"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -430,7 +465,8 @@
   },
   "video_elenen": [
    "NjIR6J3qPUA",
-   "7FXZKhI-saM"
+   "7FXZKhI-saM",
+   "xMaUuITKXJ8"
   ]
  },
  {
@@ -520,7 +556,8 @@
    "BDoremZFaYI",
    "9VOl3uVMXMQ",
    "7P13wOAxrvs",
-   "1naxAN-Pr_Q"
+   "1naxAN-Pr_Q",
+   "xMaUuITKXJ8"
   ]
  },
  {
@@ -762,7 +799,8 @@
    "aDghYo6R3do",
    "Yz_ZRP-Rnkc",
    "Pg92Th_A0Kc",
-   "0go6N_jpPys"
+   "0go6N_jpPys",
+   "8BdwubBpj1M"
   ]
  },
  {
@@ -890,7 +928,9 @@
    "ZtQhqkBL444",
    "8Z4Z_kDNeHc",
    "-mkj8Omtl_k",
-   "AMvvrcVUq9I"
+   "AMvvrcVUq9I",
+   "OHNzjxEoJSg",
+   "xMaUuITKXJ8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -953,7 +993,8 @@
    "CNZrTwY43Ms",
    "7SBnuNuOQzM",
    "AMvvrcVUq9I",
-   "-ZNQ390Wnuo"
+   "-ZNQ390Wnuo",
+   "xMaUuITKXJ8"
   ]
  },
  {
@@ -1197,7 +1238,8 @@
    "_YrRrD2mFm4",
    "ryhCn7zoqc0",
    "AfKkRD9H1fM",
-   "AMvvrcVUq9I"
+   "AMvvrcVUq9I",
+   "xMaUuITKXJ8"
   ],
   "gorsel_ai": {
    "surum": 5,
