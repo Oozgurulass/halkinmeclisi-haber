@@ -35,7 +35,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -68,7 +69,19 @@
    "ljaRwy9UVko",
    "hQ8c2TK2Iiw",
    "geOE4DaG00s"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/The_skyline_of_Tripoli%2C_Lebanon.jpg/1280px-The_skyline_of_Tripoli%2C_Lebanon.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:The_skyline_of_Tripoli,_Lebanon.jpg",
+    "kim": "Vyacheslav Argenberg",
+    "lisans": "CC BY 4.0",
+    "ne": "Lübnan Trablus kenti genel görünümü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-zonguldak-ocak-sahibi-gozalti",
