@@ -1,5 +1,26 @@
 [
  {
+  "no": "20261230-zara-baskale-kar-tatili",
+  "baslik": "Sivas Zara'da okullar 30 Aralık'ta tatil, Van Başkale'de taşımalı eğitim yapılmıyor",
+  "ozet": "İki ilçede kaymakamlıklar kar ve buzlanma nedeniyle bir günlük karar aldı. Zara'da karar bütün okulları, Başkale'de ise yalnız taşımalı eğitimi kapsıyor.",
+  "metin": "Sivas'ın Zara ve Van'ın Başkale ilçelerinde kar ve buzlanma nedeniyle eğitime 30 Aralık Çarşamba günü için ara verildi. Kararları ilçe kaymakamlıkları duyurdu. İki ilçede kararın kapsamı aynı değil.\n\n## Zara'da bütün okullar kapalı\n\nZara'da karar, resmi ve özel bütün eğitim kurumlarını kapsıyor. Okulların yanında yaygın eğitim kurumlarında da ders yapılmıyor. Gerekçe, kar yağışı ile birlikte yollarda buzlanma ve don tehlikesi olması. Amaç, öğrencilerin yolda güvende olması.\n\nİlçede bazı kamu çalışanları da aynı gün idari izinli sayılıyor. Bu izin engelli, ağır süreğen hastalığı olan ve hamile çalışanlar için geçerli.\n\n## Başkale'de karar taşımalı eğitim için\n\nBaşkale'de yalnız taşımalı eğitime bir gün ara verildi. Taşımalı eğitim, öğrencilerin servisle başka bir yerleşimdeki okula götürülmesi demek. Okunan haberlerde, ilçedeki diğer okulların kapandığına dair bir bilgi yok.\n\n## Veliler ne yapmalı?\n\nKarar bir günlük. İncelenen haberlerde 31 Aralık Perşembe için bir uzatma bilgisi yer almıyor. Yeni bir karar çıkarsa bunu kaymakamlık veya valilik duyurur. Veliler okul yönetimine de sorabilir.\n\nYola çıkacak sürücüler de buzlanmaya karşı dikkatli olmalı.",
+  "kategori": "Eğitim",
+  "il": null,
+  "olay_tarihi": "2026-12-30",
+  "son_gun": "2026-12-30",
+  "son_dakika": false,
+  "video": null,
+  "gorsel": {
+   "buyuk": "2 ilçe",
+   "kucuk": "kar nedeniyle eğitime bir gün ara",
+   "simge": "kar"
+  },
+  "kaynaklar": [
+   "https://www.nefes.com.tr/iki-ilcede-okullar-tatil-edildi-174451",
+   "https://www.politikam.com/30-aralik-2026-okullar-tatil-mi-sivas-zara-van-baskale-kar-tatili"
+  ]
+ },
+ {
   "no": "20261230-marmaray-izban-1-ocak-ucretsiz",
   "baslik": "Marmaray, Başkentray ve İZBAN 1 Ocak'ta ücretsiz olacak",
   "ozet": "Cumhurbaşkanı kararı Resmî Gazete'de yayımlandı. İstanbul, Ankara ve İzmir'deki bazı raylı sistem hatlarında yılın ilk günü yolcudan ücret alınmayacak.",
