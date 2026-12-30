@@ -605,10 +605,17 @@
    "_SkOQzvrDcI"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2_F-16C_Fighting_Falcons_-Arizona_Air_National_Guard-_above_Namest_Air_Base%2C_during_Ample_Strike_2018.jpg/1280px-2_F-16C_Fighting_Falcons_-Arizona_Air_National_Guard-_above_Namest_Air_Base%2C_during_Ample_Strike_2018.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:2_F-16C_Fighting_Falcons_-Arizona_Air_National_Guard-_above_Namest_Air_Base,_during_Ample_Strike_2018.jpg",
+    "kim": "U.S. Navy photo by Petty Officer 2nd Class Robert Baldock",
+    "lisans": "Public domain",
+    "ne": "Arizona Ulusal Hava Muhafızları'na ait F-16 savaş uçakları"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -2634,7 +2641,8 @@
    "JwpAnb14y1A",
    "7E5m2lAD9w8",
    "sLAGLFw2SIs",
-   "PzHD3uiVhSk"
+   "PzHD3uiVhSk",
+   "beT84ckW_mI"
   ]
  },
  {
@@ -4932,11 +4940,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Empty_toilet_paper_shelves_at_the_supermarket_in_Istanbul%2C_Turkey.jpg/1280px-Empty_toilet_paper_shelves_at_the_supermarket_in_Istanbul%2C_Turkey.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Empty_toilet_paper_shelves_at_the_supermarket_in_Istanbul,_Turkey.jpg",
+    "kim": "Maurice Flesier",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Süpermarkette boşalan raflar, İstanbul"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   },
   "video_elenen": [
    "S7cHgZljWrc",
