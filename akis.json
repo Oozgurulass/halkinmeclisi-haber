@@ -5678,11 +5678,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/E%C5%9Fen-Talsperre_bei_Yaylapatlang%C4%B1%C3%A7%3B_Seydikemer_Provinz_Mu%C4%9Fla.jpg/1280px-E%C5%9Fen-Talsperre_bei_Yaylapatlang%C4%B1%C3%A7%3B_Seydikemer_Provinz_Mu%C4%9Fla.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:E%C5%9Fen-Talsperre_bei_Yaylapatlang%C4%B1%C3%A7;_Seydikemer_Provinz_Mu%C4%9Fla.jpg",
+    "kim": "Christian1311",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Seydikemer, Muğla'da yayla ve dağ manzarası"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   },
   "video_elenen": [
    "dn3pJtvJyZ0",
