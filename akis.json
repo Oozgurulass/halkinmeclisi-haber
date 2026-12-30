@@ -182,10 +182,17 @@
    "BIdg-Np9M4g"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bart%C4%B1n_61.JPG/1280px-Bart%C4%B1n_61.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Bart%C4%B1n_61.JPG",
+    "kim": "Vikiçizer",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Bartın'da binalar ve sokak görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
