@@ -25,11 +25,17 @@
    "https://www.sabah.com.tr/gundem/2026/12/30/icisleri-bakanligindan-81-ile-ramazan-genelgesi-vali-ve-kaymakamlara-gosterisli-organizasyon-uyarisi"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Dried_vegetables_istanbul.JPG/1280px-Dried_vegetables_istanbul.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Dried_vegetables_istanbul.JPG",
+    "kim": "Ukiyoe",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Mısır Çarşısı'nda asılı kuru sebzeler, İstanbul"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
