@@ -1,5 +1,81 @@
 [
  {
+  "no": "20261230-kars-kar-tatili-31-aralik",
+  "baslik": "Kars'ta kar nedeniyle okullar 31 Aralık Perşembe günü kapalı",
+  "ozet": "Valilik, il genelinde eğitime bir gün ara verdi. Karar özel okulları ve rehabilitasyon merkezlerini de kapsıyor. Bazı kamu çalışanları da idari izinli sayılacak.",
+  "metin": "Kars'ta olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi. Okullar 31 Aralık 2026 Perşembe günü kapalı olacak. Kararı 30 Aralık akşamı Kars Valisi Abdullah Köklü duyurdu.\n\nKarar şehir merkezini ve bütün ilçeleri kapsıyor.\n\n## Hangi kurumlar kapalı?\n\nResmî ve özel bütün örgün ve yaygın eğitim kurumlarında ders yapılmayacak. Rehabilitasyon merkezleri ve Kur'an kursları da karara dahil.\n\n## Kimler idari izinli?\n\nKamuda çalışan hamileler, engelliler ve kronik hastalığı olanlar 31 Aralık'ta idari izinli sayılacak. Çocuğu kreşe veya anaokuluna giden kadın kamu çalışanları da bu haktan yararlanacak.\n\nBunun bir istisnası var. Kurumda bulunması zorunlu olan görevliler izin kapsamının dışında.\n\n## Veliler ne yapmalı?\n\nKarar yalnız 31 Aralık günü için geçerli. 1 Ocak Cuma zaten resmî tatil. Başka bir ilde oturuyorsanız kendi valiliğinizin duyurusuna bakın, çünkü kar tatiline her ilde valilik karar verir.\n\nYola çıkmanız gerekiyorsa önce yol durumunu öğrenin. Kış lastiği olmayan araçla yola çıkmayın.",
+  "kategori": "Eğitim",
+  "il": "Kars",
+  "olay_tarihi": "2026-12-30",
+  "son_gun": "2026-12-31",
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Kars winter snow",
+   "Kars city"
+  ],
+  "gorsel": {
+   "buyuk": "31 Aralık",
+   "kucuk": "Kars'ta okullar bir gün kapalı",
+   "simge": "kar"
+  },
+  "kaynaklar": [
+   "https://www.karshakimiyet.com/karsta-egitime-kar-tatili-31-aralikta-okullar-tatil-edildi-129066h.htm",
+   "https://www.ajans04.net/kars-ta-okullara-kar-tatili-31-aralik-ta-egitim-ara-verildi"
+  ]
+ },
+ {
+  "no": "20261230-fon-sorusturmasi-4-tahliye",
+  "baslik": "Fon soruşturmasında 4 kişi daha tahliye edildi, tahliye sayısı 15 oldu",
+  "ozet": "Tahliye edilenler arasında bankacılık denetim kurumunun eski bir daire başkanı da var. Soruşturma sürüyor, tahliye beraat anlamına gelmiyor.",
+  "metin": "Yatırım fonlarıyla ilgili soruşturmada tutuklu bulunan 4 kişi daha tahliye edildi. Karar 30 Aralık Çarşamba günü haberlere yansıdı. Böylece dosyada tahliye edilenlerin sayısı 15'e çıktı.\n\nTahliye edilenlerden biri, Bankacılık Düzenleme ve Denetleme Kurumu'nun (BDDK) eski 4. Daire Başkanı Mustafa Alper Taş. Taş, 7 Kasım'da rüşvet iddiasıyla tutuklanmıştı. Hazine ve Maliye Bakanlığı'nın eski gelir koordinatörü Eren Yeşilyurt da tahliye edildi.\n\nOkuduğumuz haberde, bu dört kişi için yurt dışına çıkış yasağı gibi bir şart konup konmadığı belirtilmedi.\n\n## Dosyada son durum ne?\n\nSoruşturmayı İstanbul Cumhuriyet Başsavcılığı yürütüyor. Medyascope'un haberine göre dosyada 652 şüpheli var ve 91 şirkete kayyum atandı. Aynı habere göre, yatırımcılara geri ödeme yapmak için yaklaşık 56 milyar lira toplandı.\n\n## Yatırımcı için ne demek?\n\nTahliye kararı fonlardaki paranın ödenmesini doğrudan etkileyen bir karar değil. Ödemeler, fonların kapatılıp paranın dağıtıldığı ayrı bir süreçte yapılıyor. Kapatılmasına karar verilen 131 fondan 97'sinde bu işlem tamamlandı.\n\nFonlarda parası olanlar, Sermaye Piyasası Kurulu'nun duyurularını ve kendi banka ya da aracı kurumlarını takip etmeli. Alacağınızı hızlandırma sözüyle para veya şifre isteyen kişilere inanmayın.\n\nTutuklama suçluluk, tahliye de beraat anlamına gelmez. Kimin suçlu olup olmadığına yargılamanın sonunda mahkeme karar verir.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-30",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Istanbul courthouse",
+   "Istanbul Justice Palace"
+  ],
+  "gorsel": {
+   "buyuk": "15 tahliye",
+   "kucuk": "fon soruşturmasında toplam sayı",
+   "simge": "terazi"
+  },
+  "kaynaklar": [
+   "https://medyascope.tv/2026/12/30/fon-sorusturmasinda-4-tahliye-daha/",
+   "https://cumhuriyet.com.tr/siyaset/son-dakika-fon-vurgununda-yeni-gelisme-eski-bddk-4-daire-baskani-mustafa-alper-tas-dahil-4-kisi-tahliye-edildi-2569214"
+  ]
+ },
+ {
+  "no": "20261230-hindistan-kar-28-olu",
+  "baslik": "Hindistan'ın kuzeyinde yoğun kar yağışı 28 kişinin ölümüne yol açtı",
+  "ozet": "Ölümler çığ, toprak kayması ve buzlanma nedeniyle yaşanan trafik kazalarında oldu. Pek çok ana yol kapandı, çok sayıda turist mahsur kaldı.",
+  "metin": "Hindistan'ın kuzeyinde 26 Aralık'tan beri süren yoğun kar yağışı 28 kişinin ölümüne yol açtı. Bilgi, 30 Aralık Çarşamba günü Hindustan Times gazetesine dayandırılarak duyuruldu.\n\nÖlümlerin nedeni çığ, toprak kayması ve buzlanan yollardaki trafik kazaları. Hangi olayda kaç kişinin öldüğü ayrıca açıklanmadı.\n\n## Hangi bölgeler etkilendi?\n\nKar en çok Cammu Keşmir, Ladakh ve Himachal Pradesh bölgelerinde etkili oldu. Buralar ülkenin yüksek dağlarla kaplı kuzey kesiminde.\n\nBirçok ana yol ulaşıma kapandı. Özellikle turistik yerlerde çok sayıda ziyaretçi ve bölge sakini mahsur kaldı. Mahsur kalanların sayısı bildirilmedi.\n\nLadakh yolunda aracında mahsur kalan bir kişi ise dört gün sonra sağ olarak kurtarıldı.\n\n## Bölgeye gidecekler ne yapmalı?\n\nHindistan'ın kuzeyine yolculuk planlayanlar, yola çıkmadan önce havayolu veya tur şirketinden son durumu öğrenmeli. Karla kaplı dağ yollarında çığ tehlikesi yağış dursa bile sürebilir. Bu yüzden kapatılan yollara girmemek gerekir.\n\nCan kaybı ilk bilgilere dayanıyor. Sayı sonradan değişebilir.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2026-12-30",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Ladakh winter road snow",
+   "Himachal Pradesh snow",
+   "Ladakh"
+  ],
+  "gorsel": {
+   "buyuk": "28 ölü",
+   "kucuk": "Hindistan'da kar ve çığ felaketi",
+   "simge": "kar"
+  },
+  "kaynaklar": [
+   "https://www.gercekgundem.com/dunya/hindistani-yogun-kar-vurdu-cig-ve-toprak-kaymalarinda-28-kisi-hayatini-kaybetti-585872",
+   "https://www.sozcu.com.tr/kar-yagisi-ulkede-felakete-yol-acti-28-kisi-hayatini-kaybetti-p394873"
+  ]
+ },
+ {
   "no": "20261230-alacabel-tuneli-acilis-gunu",
   "baslik": "Antalya ile Konya arasındaki Alacabel Tüneli için açılış günü 30 Aralık olarak duyuruldu",
   "ozet": "Tünelin yolu yaklaşık 7 kilometre, yolculuğu da 20 dakika kısaltması bekleniyor. Geçişin ücretli olup olmayacağı henüz açıklanmadı.",
