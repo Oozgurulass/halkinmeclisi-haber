@@ -1,5 +1,56 @@
 [
  {
+  "no": "20261230-alacabel-tuneli-acilis-gunu",
+  "baslik": "Antalya ile Konya arasındaki Alacabel Tüneli için açılış günü 30 Aralık olarak duyuruldu",
+  "ozet": "Tünelin yolu yaklaşık 7 kilometre, yolculuğu da 20 dakika kısaltması bekleniyor. Geçişin ücretli olup olmayacağı henüz açıklanmadı.",
+  "metin": "Antalya ile Konya arasındaki yolculuğu kısaltacak Alacabel Tüneli'nin trafiğe açılış günü 30 Aralık Çarşamba olarak duyuruldu. Bilgiyi, 29 Aralık'ta tünelde inceleme yapan AK Parti Antalya İl Başkanı Ali Çetin verdi. Resmî açılış töreninin ise daha sonra yapılacağı belirtildi.\n\nHaber hazırlanırken ulaştığımız kaynaklar açılışı hâlâ beklenen bir gelişme olarak anlatıyordu. İlk araçların tünelden geçtiğini doğrulayan bir bilgi görmedik.\n\n## Yol ne kadar kısalacak?\n\nTünel, Konya'nın Seydişehir ilçesi ile Antalya'nın Akseki ilçesi arasında. Sürücüler, 1825 metre yükseklikteki Alacabel Geçidi'ni tırmanmak yerine yaklaşık 427 metre daha aşağıdan geçecek.\n\nGüzergâhın yaklaşık 7 kilometre kısalması bekleniyor. Alacabel geçişinin 32 dakikadan 12 dakikaya inmesi hedefleniyor. Bu, tek yönde yaklaşık 20 dakika kazanç demek.\n\nTünel iki tüpten oluşuyor. Her tüpün uzunluğu 7 bin 420 metre. Bağlantı yollarıyla birlikte proje 19,2 kilometreyi buluyor. Projenin temeli 10 Ekim 2016'da atılmıştı. Yatırım bedeli 9 milyar 300 milyon lira olarak açıklandı.\n\n## Sürücüler ne yapmalı?\n\nYola çıkmadan önce tünelin açık olup olmadığını Karayolları'ndan öğrenin. Tünelin ücretli olup olmayacağına dair resmî bir açıklama henüz yok. Kış aylarında bağlantı yollarında kar ve buz olabilir. Kış lastiğinizi ve zincirinizi yanınızdan eksik etmeyin.",
+  "kategori": "Türkiye",
+  "il": null,
+  "olay_tarihi": "2026-12-30",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Alacabel",
+   "Seydişehir",
+   "Akseki Antalya"
+  ],
+  "gorsel": {
+   "buyuk": "20 dakika",
+   "kucuk": "Alacabel geçişinde beklenen kazanç",
+   "simge": "kopru"
+  },
+  "kaynaklar": [
+   "https://www.millinizam.com/gundem/alacabel-tuneli-antalya-konya-acilis/53543/",
+   "https://www.haberonses.com/haber-alacabel-tunelinde-ilk-araclar-yarin-geciyor-1000291.html"
+  ]
+ },
+ {
+  "no": "20261230-israil-lubnan-trablus-otobus",
+  "baslik": "İsrail, Lübnan'ın kuzeyinde hareket halindeki bir otobüsü insansız hava aracıyla vurdu",
+  "ozet": "Trablus kentindeki saldırıda yaralanan olmadığı bildirildi. İsrail ordusu, Hizbullah'a giden silahları engellediğini öne sürdü.",
+  "metin": "İsrail ordusu, Lübnan'ın kuzeyindeki Trablus kentinde hareket halindeki bir otobüsü insansız hava aracıyla vurdu. Saldırı haberi 30 Aralık Çarşamba akşamı duyuruldu. Olayda yaralanan olmadığı bildirildi.\n\nOtobüs Suriye plakalıydı. Saldırı, kentin Beddavi bölgesindeki otoyolda yapıldı. Aktarılan bilgilere göre araca üç füze atıldı. İlk füze otobüse doğrudan isabet etmedi. Şoför ve yardımcısı araçtan inmeyi başardı. Otobüste çıkan yangın söndürüldü.\n\n## İsrail ne diyor?\n\nİsrail ordusu saldırıyı üstlendi. Ordu, Hizbullah'a giden bir silah sevkiyatını engellediğini öne sürdü. Okuduğumuz haberlerde bu iddiayı doğrulayan bağımsız bir bilgi yer almadı.\n\nŞoför ve yardımcısı güvenlik güçlerince gözaltına alındı. Gözaltı, kişinin suçlu olduğu anlamına gelmez. Haberler yayımlandığı sırada Lübnan makamları resmî bir açıklama yapmamıştı.\n\n## Vatandaş için ne demek?\n\nBurada sözü edilen Trablus, Libya'nın başkenti değil, Lübnan'ın kuzeyinde aynı adı taşıyan şehirdir. Lübnan'a gitmeyi düşünenler yola çıkmadan önce Dışişleri Bakanlığı'nın güncel seyahat uyarılarına bakmalı.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2026-12-30",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Tripoli Lebanon street",
+   "Tripoli Lebanon"
+  ],
+  "gorsel": {
+   "buyuk": "Lübnan",
+   "kucuk": "Trablus'ta bir otobüs vuruldu",
+   "simge": "dunya"
+  },
+  "kaynaklar": [
+   "https://www.millinizam.com/dunya/israil-lubnan-trablus-otobuse-iha-saldirisi/53601/",
+   "https://mansethaber.com/haber/dunya/israil-lubnanda-seyir-halindeki-suriye-plakali-otobusu-vurdu/"
+  ]
+ },
+ {
   "no": "20261230-zonguldak-ocak-sahibi-gozalti",
   "baslik": "Zonguldak'ta bir işçinin öldüğü ruhsatsız ocağın sahibi gözaltına alındı",
   "ozet": "Kilimli ilçesindeki göçükte mahsur kalan ikinci işçiden ses alındığı bildirildi. Akşam saatlerindeki haberlere göre kurtarma çalışması sürüyordu.",
