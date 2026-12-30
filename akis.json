@@ -28,7 +28,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -111,10 +112,17 @@
    "AVQ0mIG3qLQ"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/G%C3%BCmr%C3%BCkveticaret.jpg/1280px-G%C3%BCmr%C3%BCkveticaret.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:G%C3%BCmr%C3%BCkveticaret.jpg",
+    "kim": "Vikiçizer",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Türkiye Gümrük ve Ticaret Bakanlığı binası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
