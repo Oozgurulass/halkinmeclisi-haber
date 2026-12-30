@@ -28,13 +28,25 @@
    "AfKkRD9H1fM",
    "X5IfXngIVFE",
    "-ZNQ390Wnuo",
-   "jK5cU3vHXwA"
+   "jK5cU3vHXwA",
+   "g4W6SrOx2fA",
+   "eQu9udIR4_c",
+   "ZtQhqkBL444",
+   "Vj8q4Qzb0pk",
+   "NjIR6J3qPUA"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Fruit_Stall_in_Barcelona_Market.jpg/1280px-Fruit_Stall_in_Barcelona_Market.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Fruit_Stall_in_Barcelona_Market.jpg",
+    "kim": "By en:User:Daderot .",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "meyve tezgahı ve alışveriş yapan müşteri"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -66,8 +78,17 @@
    "CNZrTwY43Ms",
    "8Z4Z_kDNeHc",
    "0go6N_jpPys",
-   "z2-AWjubLVg"
-  ]
+   "z2-AWjubLVg",
+   "X5IfXngIVFE",
+   "NjIR6J3qPUA",
+   "-mkj8Omtl_k"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-johnson-talk-davalari-uzlasma",
@@ -557,7 +578,8 @@
    "9VOl3uVMXMQ",
    "7P13wOAxrvs",
    "1naxAN-Pr_Q",
-   "xMaUuITKXJ8"
+   "xMaUuITKXJ8",
+   "JVtKj0S3d8c"
   ]
  },
  {
@@ -1157,7 +1179,9 @@
    "ryhCn7zoqc0",
    "AMvvrcVUq9I",
    "HLca4tUsDCM",
-   "4gC95y9KICY"
+   "4gC95y9KICY",
+   "JVtKj0S3d8c",
+   "9Cl2gmGo4cQ"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1355,7 +1379,8 @@
    "0go6N_jpPys",
    "ryhCn7zoqc0",
    "HLca4tUsDCM",
-   "4gC95y9KICY"
+   "4gC95y9KICY",
+   "JVtKj0S3d8c"
   ]
  },
  {
@@ -1446,7 +1471,8 @@
    "X5IfXngIVFE",
    "1MlvSA9LoTA",
    "HLca4tUsDCM",
-   "4gC95y9KICY"
+   "4gC95y9KICY",
+   "xMaUuITKXJ8"
   ]
  },
  {
@@ -1492,7 +1518,8 @@
    "JwpAnb14y1A",
    "CNZrTwY43Ms",
    "odTJMmxw9XA",
-   "-ZNQ390Wnuo"
+   "-ZNQ390Wnuo",
+   "JVtKj0S3d8c"
   ]
  },
  {
@@ -1595,7 +1622,8 @@
    "ryhCn7zoqc0",
    "AMvvrcVUq9I",
    "HLca4tUsDCM",
-   "4gC95y9KICY"
+   "4gC95y9KICY",
+   "OHNzjxEoJSg"
   ]
  },
  {
@@ -1797,7 +1825,8 @@
    "Ni71fVuOxIg",
    "1MlvSA9LoTA",
    "Pg92Th_A0Kc",
-   "MpuQQifAuXY"
+   "MpuQQifAuXY",
+   "lcIuAfFKp-s"
   ]
  },
  {
@@ -1879,7 +1908,8 @@
    "Pg92Th_A0Kc",
    "KW0zeD9VJ1U",
    "4gC95y9KICY",
-   "HLca4tUsDCM"
+   "HLca4tUsDCM",
+   "JVtKj0S3d8c"
   ]
  },
  {
@@ -2009,7 +2039,8 @@
    "ryhCn7zoqc0",
    "Pg92Th_A0Kc",
    "7FXZKhI-saM",
-   "AMvvrcVUq9I"
+   "AMvvrcVUq9I",
+   "OHNzjxEoJSg"
   ]
  },
  {
@@ -3652,7 +3683,7 @@
    "resim": null,
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   },
   "video_elenen": [
    "WvIzN4vAQ3A",
@@ -4115,10 +4146,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Foreign_Secretary_James_Cleverly_visits_Turkey_-_53187333313.jpg/1280px-Foreign_Secretary_James_Cleverly_visits_Turkey_-_53187333313.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Foreign_Secretary_James_Cleverly_visits_Turkey_-_53187333313.jpg",
+    "kim": "UK Government",
+    "lisans": "CC BY 2.0",
+    "ne": "TUSAŞ tesislerinde uçak maketi önünde yetkililer"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "xx32QchbEsY",
@@ -4350,7 +4388,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "S7cHgZljWrc",
