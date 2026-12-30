@@ -1915,7 +1915,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "RQVd2-3e1xA",
@@ -1997,10 +1998,17 @@
    "https://www.gazetekritik.com/dunya/kuba-devlet-baskani-daz-canelden-saldiri-sonrasi-ilk-aciklama-abd-saldirilarina-karsi-haziriz-bir-kisi-yaralandi/418015"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Havana_-_Harbor_and_Muelle_Luz.jpg/1280px-Havana_-_Harbor_and_Muelle_Luz.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Havana_-_Harbor_and_Muelle_Luz.jpg",
+    "kim": "Detroit Publishing Company",
+    "lisans": "Public domain",
+    "ne": "Havana Limanı ve iskele görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "WvIzN4vAQ3A",
