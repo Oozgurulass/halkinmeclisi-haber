@@ -76,7 +76,9 @@
    "jf7q_dsergw",
    "dn3pJtvJyZ0",
    "diyvGYpqcfM",
-   "ZtQhqkBL444"
+   "ZtQhqkBL444",
+   "Pg92Th_A0Kc",
+   "-ZNQ390Wnuo"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -412,7 +414,9 @@
    "Pg92Th_A0Kc",
    "Iq7jHx06sl4",
    "CNZrTwY43Ms",
-   "9GN5MFCHREM"
+   "9GN5MFCHREM",
+   "2nFHb3NRjwE",
+   "0NwRp5GNx3M"
   ]
  },
  {
@@ -445,11 +449,17 @@
    "-ZNQ390Wnuo"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Turkey_250000_lira_banknote_%2852342435215%29.jpg/1280px-Turkey_250000_lira_banknote_%2852342435215%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Turkey_250000_lira_banknote_(52342435215).jpg",
+    "kim": "Chi Ho Chan from Hong Kong",
+    "lisans": "CC BY 2.0",
+    "ne": "250 bin liralık Türk banknotu"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
@@ -524,11 +534,17 @@
    "https://www.aksiyon.com.tr/istanbul-da-230-gram-ekmek-27-liraya-cikabilir-422652"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Empty_pasta_shelves_at_the_supermarket_in_Istanbul%2C_Turkey.jpg/1280px-Empty_pasta_shelves_at_the_supermarket_in_Istanbul%2C_Turkey.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Empty_pasta_shelves_at_the_supermarket_in_Istanbul,_Turkey.jpg",
+    "kim": "Maurice Flesier",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul'da bir süpermarkette boş makarna rafı"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   },
   "video_elenen": [
    "dn3pJtvJyZ0",
