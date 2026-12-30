@@ -1823,10 +1823,17 @@
    "https://www.haberport.com/haber/semdinlide-yildirim-uc-evi-vurdu-15-kisi-yara-almadan-kurtuldu/96675"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Semdinli_Hakkari.jpg/1280px-Semdinli_Hakkari.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Semdinli_Hakkari.jpg",
+    "kim": "Sabri76",
+    "lisans": "Public domain",
+    "ne": "Hakkari Şemdinli'nin genel görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "gercek_video": {
    "no": "uLk20O_jk5s",
