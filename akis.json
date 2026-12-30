@@ -1,5 +1,56 @@
 [
  {
+  "no": "20261230-kasim-issizlik",
+  "baslik": "İşsizlik kasımda yüzde 9,3'e çıktı, işsiz sayısı bir ayda 361 bin arttı",
+  "ozet": "TÜİK kasım ayının iş gücü verilerini açıkladı. İşsizlik bir önceki aya göre 0,9 puan yükseldi. En hızlı artış gençlerde ve kadınlarda görüldü.",
+  "metin": "Türkiye İstatistik Kurumu (TÜİK), Kasım 2026 iş gücü verilerini 30 Aralık Çarşamba günü açıkladı. Mevsim etkisinden arındırılmış işsizlik oranı ekimde yüzde 8,4'tü, kasımda yüzde 9,3 oldu.\n\n15 yaş ve üzerindeki işsiz sayısı bir ayda 361 bin kişi arttı. Toplam işsiz sayısı 3 milyon 352 bine ulaştı.\n\n## Gençlerde ve kadınlarda artış daha hızlı\n\n15-24 yaş grubunda işsizlik 3 puan artarak yüzde 18,1'e çıktı. Bu oran genç erkeklerde yüzde 13,7, genç kadınlarda yüzde 26,4.\n\nTüm yaşlara bakıldığında erkeklerde işsizlik yüzde 7,3, kadınlarda yüzde 13,2 oldu. Kadınlarda oran bir ayda 1,9 puan yükseldi. Erkeklerde artış 0,4 puanda kaldı.\n\n## Çalışan sayısı da arttı\n\nÇalışanların sayısı 84 bin kişi artarak 32 milyon 689 bin oldu. İşsiz sayısının buna rağmen yükselmesinin nedeni, iş gücüne katılanların daha hızlı çoğalması. Çalışanların ve iş arayanların toplamı bir ayda 444 bin kişi arttı.\n\nHaftalık ortalama çalışma süresi 41,8 saatle değişmedi.\n\n## Atıl iş gücü ne anlatıyor?\n\nAtıl iş gücü oranı yüzde 31,4 oldu ve bir ayda 0,2 puan geriledi. Bu geniş ölçü yalnız işsizleri saymaz. Daha uzun süre çalışmak isteyenleri ve çalışabilecek durumda olup iş gücünün dışında kalanları da kapsar. Bu yüzden işsizlik oranından çok daha yüksektir.\n\n## Vatandaş için ne demek?\n\nKasımda iş arayanların sayısı, yeni çalışanların sayısından daha fazla arttı. Bu da iş arayanlar için rekabetin arttığını gösteriyor. Tek bir ayın verisi kalıcı bir eğilim anlamına gelmez. Gidişatı görmek için sonraki ayların verilerine de bakmak gerekir.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-30",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Istanbul commuters",
+   "Istanbul office buildings Levent"
+  ],
+  "gorsel": {
+   "buyuk": "%9,3",
+   "kucuk": "kasım ayı işsizlik oranı",
+   "simge": "kisi"
+  },
+  "kaynaklar": [
+   "https://www.iscihaber.net/ekonomi/tuik-kasim-ayi-issizlik-verilerini-acikladi-issiz-sayisi-361-bin-kisi-artti/295158",
+   "https://www.forbes.com.tr/ekonomi/turkiye-de-issizlik-orani-kasimda-yuzde-9-3-e-yukseldi"
+  ]
+ },
+ {
+  "no": "20261230-abd-kar-firtinasi",
+  "baslik": "ABD'nin doğusundaki kar fırtınasında ölenlerin sayısı altıya yükseldi",
+  "ozet": "Fırtına ağaçları ve elektrik hatlarını devirdi, 350 binden fazla abone elektriksiz kaldı. Virginia eyaletinde olağanüstü hal ilan edildi.",
+  "metin": "ABD'nin kuzeydoğusunu etkileyen kar fırtınasında ölenlerin sayısı 6'ya yükseldi. İlk haberlerde 3 kişinin öldüğü bildirilmişti. Yeni sayı 30 Aralık Çarşamba günü duyuruldu.\n\nEn çok etkilenen yerler arasında New York, Virginia ve Batı Virginia eyaletleri var. Batı Virginia'da bir yol işçisi, üzerine ağaç devrilmesi sonucu hayatını kaybetti.\n\nCan kaybının eyaletlere dağılımı ise net değil. Haberlerde eyaletler için verilen sayıların toplamı 6'dan fazla çıkıyor. Bu nedenle sayı değişebilir.\n\n## 350 binden fazla abone elektriksiz\n\nRüzgârın hızı saatte 120 kilometreye ulaştı. Çok sayıda ağaç ve elektrik hattı devrildi. 350 binden fazla abonenin elektriği kesildi.\n\n## Virginia'da olağanüstü hal\n\nVirginia Valisi Abigail Spanberger, fırtına hasarının onarılması için olağanüstü hal ilan etti. Kararda, önümüzdeki günlerde eyaletin bazı bölgelerinde yine kötü hava beklenmesi de etkili oldu.\n\nEyalet Başsavcısı Jay Jones, bu kararla birlikte fahiş fiyatı önleyen yasaların da devreye girdiğini açıkladı.\n\n## Yolcular ne yapmalı?\n\nFırtınanın ilk günlerinde binlerce uçuşun aksadığı da bildirilmişti. ABD'nin doğusuna gidecek ya da oradan dönecek olanların, havalimanına gitmeden önce uçuş durumunu havayolu şirketinden kontrol etmesi yerinde olur.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2026-12-30",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Virginia snow storm road",
+   "New York snowstorm street"
+  ],
+  "gorsel": {
+   "buyuk": "350 bin+",
+   "kucuk": "elektriksiz kalan abone",
+   "simge": "kar"
+  },
+  "kaynaklar": [
+   "https://www.sondakika.com/3-sayfa/haber-abd-de-kar-ve-firtina-6-kisinin-olumune-yol-acti-20575151/",
+   "https://www.abdpost.com/abdde-kis-firtinasi-can-aldi-6-olu-350-binden-fazla-kisi-elektriksiz-kaldi/443963",
+   "https://politikahaber.com/abdde-siddetli-firtina-3-kisi-yasamini-yitirdi-binlerce-ucus-aksadi/"
+  ]
+ },
+ {
   "no": "20261230-hatay-da-56-kisinin-oldugu-apartman-davasinda-firari-sa",
   "baslik": "Hatay'da 56 kişinin öldüğü apartman davasında firari sanık tutuklandı",
   "ozet": "Hatay'da yıkılan ve 56 kişiye mezar olan Nilüfer Apartmanı davasının kırmızı bültenle aranan firari sanığı Irak'tan Türkiye'ye getirilerek tutuklandı. Mahkeme heyeti, sanığın tutuklanmasına karar vererek duruşmayı erteledi.",
