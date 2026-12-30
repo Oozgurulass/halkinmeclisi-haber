@@ -27,7 +27,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -53,7 +54,19 @@
   "kaynaklar": [
    "https://www.ntv.com.tr/dunya/abdde-yolcu-ucagina-bomba-ihbari-new-yorka-indi-arama-yapildi-1757869",
    "https://www.sozcu.com.tr/abd-de-bomba-ihbari-yapilan-yolcu-ucagi-new-york-taki-havalimanina-indi-p394771"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/LaGuardia_Airport.JPG/1280px-LaGuardia_Airport.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:LaGuardia_Airport.JPG",
+    "kim": "Patrick Handrigan",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "New York LaGuardia Havalimanı'nın havadan genel görünümü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-zara-baskale-kar-tatili",
