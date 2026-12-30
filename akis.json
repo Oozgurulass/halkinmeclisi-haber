@@ -380,10 +380,17 @@
    "https://www.yenialanya.com/antalyada-nato-boru-hatti-delindi-sizan-jet-yakiti-hastanelik-etti"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Duraliler%2C_Kepez-Antalya%2C_Turkey_-_panoramio_%283%29.jpg/1280px-Duraliler%2C_Kepez-Antalya%2C_Turkey_-_panoramio_%283%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Duraliler,_Kepez-Antalya,_Turkey_-_panoramio_(3).jpg",
+    "kim": "alonefanky",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Antalya Kepez Duraliler mahallesi futbol sahası ve kır manzarası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "Ni71fVuOxIg",
