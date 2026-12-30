@@ -341,10 +341,17 @@
    "-ZNQ390Wnuo"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Cymbeline_FA_15_mortar_locating_radar_H%C3%A4meenlinna_1.JPG/1280px-Cymbeline_FA_15_mortar_locating_radar_H%C3%A4meenlinna_1.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cymbeline_FA_15_mortar_locating_radar_H%C3%A4meenlinna_1.JPG",
+    "kim": "MKFI",
+    "lisans": "Public domain",
+    "ne": "Finlandiya'da havan bulucu radar"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
