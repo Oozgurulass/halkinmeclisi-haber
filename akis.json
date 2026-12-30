@@ -112,10 +112,17 @@
    "7SBnuNuOQzM"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Panoramic_view_from_Juche_Tower.jpg/1280px-Panoramic_view_from_Juche_Tower.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Panoramic_view_from_Juche_Tower.jpg",
+    "kim": "Christophe95",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Pyongyang genel görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
