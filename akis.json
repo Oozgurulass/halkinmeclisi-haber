@@ -3170,10 +3170,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Istanbul_PB096417raw_%284118111693%29.jpg/1280px-Istanbul_PB096417raw_%284118111693%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Istanbul_PB096417raw_(4118111693).jpg",
+    "kim": "Javier Losa",
+    "lisans": "CC BY 2.0",
+    "ne": "İstanbul'un boğaz manzarası ve yerleşimler"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "hQ8c2TK2Iiw",
