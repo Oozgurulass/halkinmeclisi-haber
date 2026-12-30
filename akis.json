@@ -75,10 +75,17 @@
    "sLAGLFw2SIs"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Liv_Hospital_Poliklinik.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Liv_Hospital_Poliklinik.jpg",
+    "kim": "CD kimyevi",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Bir hastanenin danışma ve poliklinik bankosu alanı"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -2234,10 +2241,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/e/e2/A%C4%9Fr%C4%B1-%C5%9Eehir-Merkezinden-Caddeden-Binalar%C4%B1n-G%C3%B6r%C3%BCn%C3%BCm%C3%BC.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:A%C4%9Fr%C4%B1-%C5%9Eehir-Merkezinden-Caddeden-Binalar%C4%B1n-G%C3%B6r%C3%BCn%C3%BCm%C3%BC.jpg",
+    "kim": "enmyx",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Ağrı şehir merkezinden cadde ve binalar"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "9GN5MFCHREM",
