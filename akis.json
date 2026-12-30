@@ -31,6 +31,23 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimiz ekonomi haberleriyle sürecek.",
    "basla": "0"
+  },
+  "gercek_video": {
+   "no": "c9jih_GAHK0",
+   "kanal": "İçişleri Bakanlığı",
+   "baslik": "Kırmızı Bültenle Aranan Nilüfer Apartmanı Firarisi Türkiye'ye Getirildi"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Antakya_on_a_rainy_day_in_2022.jpg/1280px-Antakya_on_a_rainy_day_in_2022.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Antakya_on_a_rainy_day_in_2022.jpg",
+    "kim": "TutiTheAntiochian",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Antakya'da Asi Nehri manzarası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -65,6 +82,19 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi bülteniyle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "AfKkRD9H1fM",
+   "z2-AWjubLVg",
+   "hRXh4OGCGP8",
+   "aDghYo6R3do",
+   "JwpAnb14y1A"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -97,6 +127,25 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Haberimize devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "JwpAnb14y1A",
+   "z2-AWjubLVg",
+   "aDghYo6R3do",
+   "ljaRwy9UVko",
+   "hRXh4OGCGP8"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/UMKE-MitsubishiL200.jpg/1280px-UMKE-MitsubishiL200.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:UMKE-MitsubishiL200.jpg",
+    "kim": "CeeGee",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Türkiye'de UMKE acil yardım aracı"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -131,6 +180,30 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi bülteniyle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "ljaRwy9UVko",
+   "_YrRrD2mFm4",
+   "Pg92Th_A0Kc",
+   "7E5m2lAD9w8",
+   "0NwRp5GNx3M"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Konya_9.jpg/1280px-Konya_9.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Konya_9.jpg",
+    "kim": "Imperissionist",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Konya şehir görünümü"
+   },
+   "video": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/KONYA_B%C3%9CY%C3%9CK%C5%9EEH%C4%B0R_BELED%C4%B0YE_STADYUMU_KONYASPOR.webm/KONYA_B%C3%9CY%C3%9CK%C5%9EEH%C4%B0R_BELED%C4%B0YE_STADYUMU_KONYASPOR.webm.480p.vp9.webm",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:KONYA_B%C3%9CY%C3%9CK%C5%9EEH%C4%B0R_BELED%C4%B0YE_STADYUMU_KONYASPOR.webm",
+    "kim": "Sefa Gökç",
+    "lisans": "CC BY 3.0"
+   },
+   "hazir": null
   }
  },
  {
@@ -163,6 +236,25 @@
    "kapanis": "Ulaşım yatırımlarındaki gelişmeleri ve kent gündemini aktarmaya devam edeceğiz.",
    "gecis": "Şimdi haberimize ekonomi bülteniyle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "0go6N_jpPys",
+   "sLAGLFw2SIs",
+   "jf7q_dsergw",
+   "z2-AWjubLVg",
+   "n0xSd3tVQPM"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Halkal%C4%B1_Caddesi_Metro_Construction.jpg/1280px-Halkal%C4%B1_Caddesi_Metro_Construction.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Halkal%C4%B1_Caddesi_Metro_Construction.jpg",
+    "kim": "Alikam1896",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Halkalı Caddesi metro inşaatı çalışması"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -197,7 +289,14 @@
    "kapanis": "Ekonomi gündemindeki diğer gelişmelerle bültenimiz devam edecek.",
    "gecis": "Ekonomi servisimizin hazırladığı bu verilerin ardından şimdi siyaset kulislerine dönüyoruz.",
    "basla": "0"
-  }
+  },
+  "video_elenen": [
+   "JwpAnb14y1A",
+   "JVtKj0S3d8c",
+   "sLAGLFw2SIs",
+   "WvIzN4vAQ3A",
+   "S7cHgZljWrc"
+  ]
  },
  {
   "no": "20261230-amasra-maden-on-rapor",
@@ -249,6 +348,10 @@
   "kaynaklar": [
    "https://www.haber3.com/guncel/akaryakitta-buyuk-indirim-bu-gece-yarisi-sonrasi-326-tl-indirim-var-haberi-6272059",
    "https://www.takvim.com.tr/ekonomi/2026/12/30/motorinde-326-tl-indirim-beklentisi-ve-yeni-fiyatlar"
+  ],
+  "video_elenen": [
+   "jf7q_dsergw",
+   "hRXh4OGCGP8"
   ]
  },
  {
@@ -285,7 +388,10 @@
    "eQu9udIR4_c",
    "ZtQhqkBL444",
    "Vj8q4Qzb0pk",
-   "NjIR6J3qPUA"
+   "NjIR6J3qPUA",
+   "CJDBGug7S6k",
+   "7SBnuNuOQzM",
+   "3jSR5FJn4fA"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -418,7 +524,8 @@
    "RQVd2-3e1xA",
    "X5IfXngIVFE",
    "2nFHb3NRjwE",
-   "0NwRp5GNx3M"
+   "0NwRp5GNx3M",
+   "JGrulbBWgb0"
   ]
  },
  {
@@ -589,7 +696,8 @@
    "hQ8c2TK2Iiw",
    "CNZrTwY43Ms",
    "AMvvrcVUq9I",
-   "xMaUuITKXJ8"
+   "xMaUuITKXJ8",
+   "M1Goya9nnG0"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -642,7 +750,8 @@
    "ZtQhqkBL444",
    "Pg92Th_A0Kc",
    "-ZNQ390Wnuo",
-   "OHNzjxEoJSg"
+   "OHNzjxEoJSg",
+   "3gqei-_8LDE"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -907,7 +1016,8 @@
    "BDoremZFaYI",
    "7SBnuNuOQzM",
    "7FXZKhI-saM",
-   "-ZNQ390Wnuo"
+   "-ZNQ390Wnuo",
+   "M1Goya9nnG0"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1074,7 +1184,9 @@
    "Yz_ZRP-Rnkc",
    "Pg92Th_A0Kc",
    "0go6N_jpPys",
-   "8BdwubBpj1M"
+   "8BdwubBpj1M",
+   "M1Goya9nnG0",
+   "3gqei-_8LDE"
   ]
  },
  {
@@ -1204,7 +1316,8 @@
    "-mkj8Omtl_k",
    "AMvvrcVUq9I",
    "OHNzjxEoJSg",
-   "xMaUuITKXJ8"
+   "xMaUuITKXJ8",
+   "3gqei-_8LDE"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1433,7 +1546,9 @@
    "HLca4tUsDCM",
    "4gC95y9KICY",
    "JVtKj0S3d8c",
-   "9Cl2gmGo4cQ"
+   "9Cl2gmGo4cQ",
+   "nm7VSbE1ioE",
+   "3gqei-_8LDE"
   ],
   "gorsel_ai": {
    "surum": 5,
