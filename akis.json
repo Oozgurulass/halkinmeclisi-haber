@@ -139,7 +139,10 @@
    "z2-AWjubLVg",
    "hRXh4OGCGP8",
    "aDghYo6R3do",
-   "JwpAnb14y1A"
+   "JwpAnb14y1A",
+   "Js_41AH8wl0",
+   "IekLK-nkvjE",
+   "BIdg-Np9M4g"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -184,7 +187,12 @@
    "z2-AWjubLVg",
    "aDghYo6R3do",
    "ljaRwy9UVko",
-   "hRXh4OGCGP8"
+   "hRXh4OGCGP8",
+   "g4W6SrOx2fA",
+   "diyvGYpqcfM",
+   "S7cHgZljWrc",
+   "Pg92Th_A0Kc",
+   "BIdg-Np9M4g"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -237,7 +245,12 @@
    "_YrRrD2mFm4",
    "Pg92Th_A0Kc",
    "7E5m2lAD9w8",
-   "0NwRp5GNx3M"
+   "0NwRp5GNx3M",
+   "jf7q_dsergw",
+   "ZtQhqkBL444",
+   "S7cHgZljWrc",
+   "RQVd2-3e1xA",
+   "M1Goya9nnG0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -293,7 +306,12 @@
    "sLAGLFw2SIs",
    "jf7q_dsergw",
    "z2-AWjubLVg",
-   "n0xSd3tVQPM"
+   "n0xSd3tVQPM",
+   "ljaRwy9UVko",
+   "RQVd2-3e1xA",
+   "Pg92Th_A0Kc",
+   "Js_41AH8wl0",
+   "IekLK-nkvjE"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -346,8 +364,21 @@
    "JVtKj0S3d8c",
    "sLAGLFw2SIs",
    "WvIzN4vAQ3A",
-   "S7cHgZljWrc"
-  ]
+   "S7cHgZljWrc",
+   "CJDBGug7S6k",
+   "0NwRp5GNx3M"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/59/Ankara_Metrosunun_hareket_edi%C5%9Fi.webm/Ankara_Metrosunun_hareket_edi%C5%9Fi.webm.480p.vp9.webm",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_Metrosunun_hareket_edi%C5%9Fi.webm",
+    "kim": "Kayra",
+    "lisans": "CC BY 4.0"
+   },
+   "hazir": null
+  }
  },
  {
   "no": "20261230-amasra-maden-on-rapor",
@@ -374,7 +405,19 @@
    "https://yerel-haberler.haberturk.com/bartin-haberleri/5-madencinin-oldugu-parlamaya-iliskin-on-rapor-savciliga-sunuldu-119566250",
    "https://www.evrensel.net/haber/6016167/5-iscinin-oldugu-hema-maden-ocagindaki-patlamaya-iliskin-on-rapor-savciliga-sunuldu-karbonmonoksit-yukseldi-metan-siniri-asti",
    "https://www.birgun.net/haber/5-madencinin-oldugu-faciada-ihmaller-on-raporda-metan-degerleri-yasal-sinirin-uzerinde-754849"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Bart%C4%B1n_45.JPG/1280px-Bart%C4%B1n_45.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Bart%C4%B1n_45.JPG",
+    "kim": "Vikiçizer",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Bartın'dan yerleşim ve binalar"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-motorin-326-indirim",
@@ -403,7 +446,19 @@
   "video_elenen": [
    "jf7q_dsergw",
    "hRXh4OGCGP8"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Antalya%2C_Turkey_9_March_2022_-_Gas_Station_Prices.jpg/1280px-Antalya%2C_Turkey_9_March_2022_-_Gas_Station_Prices.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Antalya,_Turkey_9_March_2022_-_Gas_Station_Prices.jpg",
+    "kim": "Sharon Hahn Darlin",
+    "lisans": "CC BY 2.0",
+    "ne": "Antalya'da bir akaryakıt istasyonu ve tabela fiyatları"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-hal-yasasi-meclis-hazirlik",
@@ -442,7 +497,8 @@
    "NjIR6J3qPUA",
    "CJDBGug7S6k",
    "7SBnuNuOQzM",
-   "3jSR5FJn4fA"
+   "3jSR5FJn4fA",
+   "9_PNbzH4Flc"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -490,7 +546,8 @@
    "z2-AWjubLVg",
    "X5IfXngIVFE",
    "NjIR6J3qPUA",
-   "-mkj8Omtl_k"
+   "-mkj8Omtl_k",
+   "_SkOQzvrDcI"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -576,7 +633,8 @@
    "X5IfXngIVFE",
    "2nFHb3NRjwE",
    "0NwRp5GNx3M",
-   "JGrulbBWgb0"
+   "JGrulbBWgb0",
+   "9_PNbzH4Flc"
   ]
  },
  {
@@ -616,7 +674,9 @@
    "Pg92Th_A0Kc",
    "AMvvrcVUq9I",
    "0NwRp5GNx3M",
-   "xMaUuITKXJ8"
+   "xMaUuITKXJ8",
+   "_SkOQzvrDcI",
+   "9_PNbzH4Flc"
   ]
  },
  {
@@ -703,7 +763,8 @@
    "9GN5MFCHREM",
    "4gC95y9KICY",
    "-ZNQ390Wnuo",
-   "jNUqxsrhNU4"
+   "jNUqxsrhNU4",
+   "9_PNbzH4Flc"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -748,7 +809,8 @@
    "CNZrTwY43Ms",
    "AMvvrcVUq9I",
    "xMaUuITKXJ8",
-   "M1Goya9nnG0"
+   "M1Goya9nnG0",
+   "9_PNbzH4Flc"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1432,7 +1494,8 @@
    "7SBnuNuOQzM",
    "AMvvrcVUq9I",
    "-ZNQ390Wnuo",
-   "xMaUuITKXJ8"
+   "xMaUuITKXJ8",
+   "9_PNbzH4Flc"
   ]
  },
  {
@@ -1746,7 +1809,9 @@
    "JwpAnb14y1A",
    "3jSR5FJn4fA",
    "AMvvrcVUq9I",
-   "7P13wOAxrvs"
+   "7P13wOAxrvs",
+   "9_PNbzH4Flc",
+   "3gqei-_8LDE"
   ]
  },
  {
@@ -1890,7 +1955,8 @@
    "1MlvSA9LoTA",
    "HLca4tUsDCM",
    "4gC95y9KICY",
-   "xMaUuITKXJ8"
+   "xMaUuITKXJ8",
+   "9_PNbzH4Flc"
   ]
  },
  {
@@ -1979,7 +2045,8 @@
   "video_elenen": [
    "9GN5MFCHREM",
    "hQ8c2TK2Iiw",
-   "S7cHgZljWrc"
+   "S7cHgZljWrc",
+   "9_PNbzH4Flc"
   ]
  },
  {
