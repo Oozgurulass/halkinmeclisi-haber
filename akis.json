@@ -116,7 +116,19 @@
    "beT84ckW_mI",
    "PzHD3uiVhSk",
    "16lvCVHyE8k"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Malta%2C_2010_-_panoramio_-_Bengt_Nyman_%2823%29.jpg/1280px-Malta%2C_2010_-_panoramio_-_Bengt_Nyman_%2823%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Malta,_2010_-_panoramio_-_Bengt_Nyman_(23).jpg",
+    "kim": "Bengt Nyman",
+    "lisans": "CC BY 3.0",
+    "ne": "Malta genel görünümü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-kasim-issizlik",
