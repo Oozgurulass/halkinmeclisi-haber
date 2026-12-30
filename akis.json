@@ -27,7 +27,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -53,7 +54,19 @@
   "kaynaklar": [
    "https://www.cnnturk.com/yerel-haberler/konya/polis-merkezindeki-cinayete-iliskin-davada-baba-ve-ogula-24er-yil-hapis-cezasi-3517405",
    "https://www.memurlar.net/haber/1188915/konya-da-polis-merkezinde-bir-kisinin-oldurulmesine-iliskin-2-saniga-24-er-yil-hapis-cezasi.html"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Meram_1_-_panoramio.jpg/1280px-Meram_1_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Meram_1_-_panoramio.jpg",
+    "kim": "Hüseyin Öcal",
+    "lisans": "CC BY 3.0",
+    "ne": "Konya Meram'dan genel manzara"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-s400-turkiyeden-ayrildi",
