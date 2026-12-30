@@ -40,7 +40,12 @@
    "9VOl3uVMXMQ",
    "4gC95y9KICY",
    "nm7VSbE1ioE",
-   "kM0aJ2xXPqY"
+   "kM0aJ2xXPqY",
+   "ekKPuYR5S8I",
+   "cxhjlqjNJQ4",
+   "ZtQhqkBL444",
+   "Yl3E13sEYnE",
+   "WvIzN4vAQ3A"
   ]
  },
  {
@@ -72,7 +77,8 @@
    "diyvGYpqcfM",
    "X5IfXngIVFE",
    "OHNzjxEoJSg",
-   "3C6f67Bj2Go"
+   "3C6f67Bj2Go",
+   "-mkj8Omtl_k"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -204,7 +210,8 @@
    "Pzydys7u0Ow",
    "ljaRwy9UVko",
    "OHNzjxEoJSg",
-   "bx4NTjuW6fU"
+   "bx4NTjuW6fU",
+   "xZzuDazYx4A"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1406,7 +1413,9 @@
    "2nFHb3NRjwE",
    "0NwRp5GNx3M",
    "d1veORh-fpg",
-   "bx4NTjuW6fU"
+   "bx4NTjuW6fU",
+   "xZzuDazYx4A",
+   "RlCMCIUMK6E"
   ]
  },
  {
@@ -2517,7 +2526,8 @@
    "1MlvSA9LoTA",
    "Pg92Th_A0Kc",
    "MpuQQifAuXY",
-   "lcIuAfFKp-s"
+   "lcIuAfFKp-s",
+   "xZzuDazYx4A"
   ]
  },
  {
@@ -5379,10 +5389,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Turhal_centrum.JPG/1280px-Turhal_centrum.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Turhal_centrum.JPG",
+    "kim": "Lubunya",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Turhal ilçe merkezi panoramik görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "n0xSd3tVQPM",
