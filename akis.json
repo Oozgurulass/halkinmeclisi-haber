@@ -422,15 +422,17 @@
    "0NwRp5GNx3M"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
-   "video": {
-    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/59/Ankara_Metrosunun_hareket_edi%C5%9Fi.webm/Ankara_Metrosunun_hareket_edi%C5%9Fi.webm.480p.vp9.webm",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_Metrosunun_hareket_edi%C5%9Fi.webm",
-    "kim": "Kayra",
-    "lisans": "CC BY 4.0"
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Migros_t%C3%BCrk.jpg/1280px-Migros_t%C3%BCrk.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Migros_t%C3%BCrk.jpg",
+    "kim": "de:Benutzer:Abracadabra",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "MM Migros mağazası dış görünümü"
    },
-   "hazir": null
+   "video": null,
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
