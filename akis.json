@@ -72,7 +72,12 @@
    "jf7q_dsergw",
    "AMvvrcVUq9I",
    "0go6N_jpPys",
-   "sLAGLFw2SIs"
+   "sLAGLFw2SIs",
+   "ryhCn7zoqc0",
+   "hQ8c2TK2Iiw",
+   "ekKPuYR5S8I",
+   "_YrRrD2mFm4",
+   "Po2OkL2cnig"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -2360,10 +2365,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Erzincanmerkezi.jpg/1280px-Erzincanmerkezi.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Erzincanmerkezi.jpg",
+    "kim": "Erzincann",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Erzincan genel görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   },
   "video_elenen": [
    "z2-AWjubLVg",
@@ -3057,7 +3069,7 @@
    "resim": null,
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   },
   "video_elenen": [
    "CJDBGug7S6k",
