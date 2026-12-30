@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://tr.euronews.com/2026/12/30/msb-dogruladi-s-400ler-turkiyeden-ayrildi-abdye-mektup-gonderildi",
    "https://medyascope.tv/2026/12/30/milli-savunma-bakanligi-s-400lerin-turkiyeden-ayrildigini-acikladi/"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mill%C3%AE_Savunma_Bakanl%C4%B1%C4%9F%C4%B1%2C_T%C3%BCrk_Bayra%C4%9F%C4%B1_inik.jpg/1280px-Mill%C3%AE_Savunma_Bakanl%C4%B1%C4%9F%C4%B1%2C_T%C3%BCrk_Bayra%C4%9F%C4%B1_inik.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mill%C3%AE_Savunma_Bakanl%C4%B1%C4%9F%C4%B1,_T%C3%BCrk_Bayra%C4%9F%C4%B1_inik.jpg",
+    "kim": "Modern primat",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Milli Savunma Bakanligi binasi"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-ehliyet-kimlik-yenileme",
