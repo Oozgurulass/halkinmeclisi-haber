@@ -236,11 +236,17 @@
    "https://www.haberturk.com/gundem/hatay-da-bebegin-agzina-emzik-bantlayan-hemsire-gorevden-uzaklastirildi-3938761"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Hatay_%2876866%29.jpg/1280px-Hatay_%2876866%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Hatay_(76866).jpg",
+    "kim": "Satirdan kahraman",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Hatay metro istasyonu"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   },
   "video_elenen": [
    "Js_41AH8wl0",
