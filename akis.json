@@ -68,13 +68,22 @@
    "zwxJ4ifzPp8",
    "xMaUuITKXJ8",
    "S7cHgZljWrc",
-   "RMx1jTu86z8"
+   "RMx1jTu86z8",
+   "Ni71fVuOxIg",
+   "7E5m2lAD9w8"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+    "kim": "Martin Falbisoner",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "ABD Kongre binası Capitol"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
