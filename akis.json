@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://www.ekonomim.com/ekonomi/epdk-yeni-yil-tarifelerini-duyurdu-elektrik-ve-dogal-gazda-ucretler-degisiyor-haberi-940820",
    "https://www.sabah.com.tr/ekonomi/elektrik-ve-dogalgazda-yeni-yil-tarifesi-belli-oldu-iste-odenecek-ucretler-7733347"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Ember_Turkey_electricity.jpg/1280px-Ember_Turkey_electricity.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ember_Turkey_electricity.jpg",
+    "kim": "Ember",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Türkiye elektrik üretimi kaynak grafiği"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-memur-fazla-mesai-gundelik-2027",
@@ -47,7 +59,13 @@
   "kaynaklar": [
    "https://memurlar.net/haber/1189001/zabita-ve-itfaiyenin-fazla-calisma-ucreti-yuzde-20-artti.html",
    "https://www.sporx.com/2027-harcirah-ne-kadar-memur-yurt-ici-gundeligi-fazla-mesai-ucreti-zabita-ve-itfaiye-mesaisi-kesinlesti-SXHBQ1189539SXQ"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-bayraktar-tb3-ten-ilk-tolun-f-atisi-basariyla-gercekles",
