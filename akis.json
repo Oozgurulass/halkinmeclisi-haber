@@ -1,5 +1,107 @@
 [
  {
+  "il": null,
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "no": "20261231-muayene-katilim-payi-2027",
+  "kategori": "Sağlık",
+  "baslik": "Hastanede muayene payı 1 Ocak'ta değişiyor, aile hekiminden sevkle gelen yarısını ödeyecek",
+  "ozet": "Devlet hastanesinde muayene payı 50 lira, özel hastanede 100 lira olacak. Aile hekimi sevkiyle gidenlerden bu payın yarısı alınacak.",
+  "metin": "Hastanede alınan muayene katılım payı 1 Ocak 2027'de yenileniyor. Karar, Sosyal Güvenlik Kurumunun 31 Aralık 2026 tarihli Resmî Gazete'de çıkan tebliğinde yer aldı. Katılım payı, muayene ücretinin sigortalının cebinden çıkan kısmıdır.\n\n## Hangi hastanede ne kadar?\n\nİkinci basamak devlet hastanesinde pay 50 lira olacak. Özel sağlık kuruluşlarında 100 lira alınacak. Türkgün'ün haberine göre eğitim ve araştırma hastaneleri ile devlet üniversitesi hastanelerinde tutar 90 lira, vakıf üniversitesi hastanelerinde 100 lira.\n\nAile sağlığı merkezi gibi birinci basamak kuruluşlarda hekim ve diş hekimi muayenesi için pay alınmayacak.\n\n## Sevkle gidene yarı fiyat\n\nAile hekiminin sevk ettiği hasta, muayene payının yarısını ödeyecek. Buna göre 50 liralık pay 25 liraya, 100 liralık pay 50 liraya iniyor. İndirim yalnız muayene payı için geçerli. Özel hastanenin ayrıca istediği ilave ücreti kapsamıyor.\n\n## Reçetede ne ödenecek?\n\nÜç kutuya kadar ilaç için reçete başına 4 lira 81 kuruş alınacak. Üçten sonraki her kutu için 1 lira 60 kuruş eklenecek. İlaç fiyat farkı gibi diğer kesintiler bu tutarın dışında.\n\n## Vatandaş ne yapmalı?\n\nAcil olmayan bir şikâyette önce aile hekimine gitmek masrafı azaltabilir. Hekim gerekli görüp sevk ederse hastanedeki pay yarıya iner. Türkgün'ün aktardığına göre emeklilerin kamu ve üniversite hastanelerindeki payı aylıklarından kesilecek. Borcunu görmek isteyen e-Devlet'ten sorgulama yapabilir.",
+  "foto_ara": [
+   "hospital Turkey building",
+   "stethoscope doctor desk"
+  ],
+  "gorsel": {
+   "buyuk": "%50",
+   "kucuk": "aile hekimi sevkiyle muayene indirimi",
+   "simge": "arti"
+  },
+  "kaynaklar": [
+   "https://www.ntv.com.tr/ntvpara/hastaneye-gidecekler-dikkat-yuzde-50-ucuzlayacak-1758067",
+   "https://www.turkgun.com/ekonomi/31-aralik-2026-sgk-sut-degisikligi-2027-muayene-katilim-paylari/431118"
+  ]
+ },
+ {
+  "il": null,
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "no": "20261231-riyad-mecdul-kulesi-husi",
+  "kategori": "Dünya",
+  "baslik": "Husiler Riyad'da 54 katlı bir kuleyi hedef ilan etti, Suudi tarafı füzeyi havada vurduğunu açıkladı",
+  "ozet": "Yemen'deki Husiler, Suudi Arabistan'ın başkentindeki kulenin hemen boşaltılmasını istedi. Olayla ilgili ölü ya da yaralı bilgisi verilmedi.",
+  "metin": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın başkenti Riyad'da bulunan El-Mecdul Kulesi'ni hedef ilan etti. Husilerin askeri sözcüsü 31 Aralık Perşembe sabahı yaptığı açıklamada kulede ve çevresinde bulunanlardan hemen ayrılmalarını istedi.\n\nKule 54 katlı bir iş merkezi. Kentin ana caddelerinden Kral Fahd Yolu üzerinde bulunuyor.\n\n## Taraflar ne diyor?\n\nHusiler, Suudi Arabistan'ın Yemen'de sivillere ve sivil tesislere saldırdığını öne sürüyor. Kuleyi bu yüzden hedef saydıklarını söylüyorlar.\n\nSuudi Arabistan'ın öncülük ettiği koalisyonun sözcüsü ise Riyad bölgesine doğru atılan bir balistik füzenin havada imha edildiğini açıkladı. Riyad'da sivil savunma kısa süreli bir uyarı yayımladı, ardından uyarıyı kaldırdı.\n\n## Henüz bilinmeyenler\n\nKentte patlama sesleri duyulduğu bildirildi. Seslerin füze savunmasından mı, yoksa bir isabetten mi geldiği netleşmedi. Füzenin kuleye atılıp atılmadığı da bilinmiyor. İncelediğimiz haberlerde ölü veya yaralı bilgisi yoktu.\n\n## Daha önce ne olmuştu?\n\nRiyad'daki yüksek binalar aralık ayında daha önce de hedef olmuştu. Başkentin simgelerinden Krallık Merkezi yakınındaki saldırıda 13 kişi yaralanmıştı.\n\n## Riyad'da olanlar ne yapmalı?\n\nKentte yaşayan veya oraya gidecek olanların yerel sivil savunma uyarılarını izlemesi, uçuşu olanların da havayolundan son durumu sorması yerinde olur.",
+  "foto_ara": [
+   "Riyadh skyline King Fahd Road",
+   "Riyadh skyline"
+  ],
+  "gorsel": {
+   "buyuk": "Riyad",
+   "kucuk": "54 katlı kule için boşaltma çağrısı",
+   "simge": "dunya"
+  },
+  "kaynaklar": [
+   "https://www.haberler.com/haberler/husiler-riyaddaki-kuleyi-mesru-hedef-ilan-etti-20577732-haberi/",
+   "https://www.millinizam.com/dunya/husiler-riyad-kulesini-hedef-ilan-etti/53795/",
+   "https://ilketv.com.tr/husiler-riyadda-krallik-merkezi-kulesini-vurdu-13-kisi-yaralandi/"
+  ]
+ },
+ {
+  "il": null,
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "no": "20261231-dis-ticaret-kasim-2026",
+  "kategori": "Ekonomi",
+  "baslik": "Türkiye'nin dış ticaret açığı kasımda yüzde 30 büyüdü",
+  "ozet": "İthalat ihracattan daha hızlı arttı. Kasım ayında açık yaklaşık 10,4 milyar dolara ulaştı.",
+  "metin": "Türkiye kasım ayında yurt dışına sattığından çok daha fazlasını satın aldı. Türkiye İstatistik Kurumu, kasım ayının geçici dış ticaret verilerini 31 Aralık 2026'da açıkladı.\n\nDış ticaret açığı, ithalat ile ihracat arasındaki farktır. Bu fark geçen yılın kasım ayına göre yüzde 30,1 artarak 10 milyar 421 milyon dolar oldu.\n\n## Satış da arttı, alım daha hızlı arttı\n\nİhracat yüzde 9,1 artışla 24 milyar 565 milyon dolara çıktı. İthalat ise yüzde 14,6 artarak 34 milyar 986 milyon dolara yükseldi.\n\nİhracat, ithalatın yüzde 70,2'sini karşıladı. Bu oran bir yıl önce yüzde 73,8'di.\n\n## Yılın 11 ayında durum\n\nOcak-kasım döneminde açık yüzde 6,5 artışla 88 milyar 136 milyon dolara ulaştı. Aynı dönemde ihracat 261 milyar 355 milyon dolar, ithalat 349 milyar 492 milyon dolar oldu.\n\n## En çok kime sattık, kimden aldık?\n\nKasımda en çok ihracat Almanya'ya yapıldı. Onu ABD ve Birleşik Krallık izledi. İthalatta ilk sırada Çin var. Rusya ikinci, Almanya üçüncü oldu.\n\n## Vatandaş için ne demek?\n\nAçık büyüdükçe ülkenin döviz ihtiyacı artar. Bu durum döviz kuru üzerinde baskı oluşturabilir. Ancak kuru ve fiyatları başka birçok etken de belirler. Tek bir ayın verisine bakıp fiyatların nasıl değişeceğini söylemek mümkün değil.",
+  "foto_ara": [
+   "Ambarli container port Istanbul",
+   "container terminal Turkey"
+  ],
+  "gorsel": {
+   "buyuk": "%30,1",
+   "kucuk": "dış ticaret açığında yıllık artış",
+   "simge": "yuzde"
+  },
+  "kaynaklar": [
+   "https://www.karar.com/guncel-haberler/dis-ticaret-acigi-kasimda-yuzde-301-artti-2093802",
+   "https://www.borsagundem.com.tr/dis-ticaret-acigi-yuzde-301-artarak-104-milyar-dolari-asti",
+   "https://hibya.com/tuikihracat-yuzde-91-artti-1140028"
+  ]
+ },
+ {
+  "il": null,
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "no": "20261231-sigara-otv-ocak-haziran",
+  "kategori": "Ekonomi",
+  "baslik": "Sigarada 2027'nin ilk yarısında otomatik vergi artışı olmayacak",
+  "ozet": "Tütün ürünlerinde sabit vergi tutarları ocak ile haziran arasında kendiliğinden artmayacak. Karar 4 Ocak'ta yürürlüğe giriyor.",
+  "metin": "Sigara ve diğer tütün ürünlerinden alınan özel tüketim vergisi için yeni karar çıktı. Cumhurbaşkanı kararı 31 Aralık 2026 tarihli Resmî Gazete'de yayımlandı ve 4 Ocak 2027'de yürürlüğe girecek.\n\nKarara göre sabit vergi tutarları, 2027'nin ocak-haziran döneminde otomatik olarak artırılmayacak.\n\n## Yeni oran ve tutar\n\nSigarada özel tüketim vergisi oranı yüzde 40, sabit vergi tutarı 28 lira 5 kuruş olarak belirlendi. Oran, ürünün fiyatı üzerinden hesaplanıyor. Sabit tutar ise fiyattan bağımsız alınıyor.\n\nAynı oran ve tutar bazı başka tütün ürünlerine de uygulanacak.\n\n## Sigara fiyatı değişecek mi?\n\nİncelediğimiz haberlerde kararın raf fiyatına etkisi hakkında bilgi yok. Otomatik vergi artışının yapılmaması, fiyatların hiç değişmeyeceği anlamına gelmiyor. Firmalar kendi fiyatlarını ayrıca değiştirebilir. Vergi de yeni bir kararla yeniden düzenlenebilir.\n\n## Vatandaş ne yapmalı?\n\nSosyal medyada dolaşan zam listelerine hemen inanmamak gerekir. Kesin fiyat, firmaların açıkladığı güncel listelerle belli olur.\n\nAynı gün akaryakıt için de benzer bir karar yayımlandı. Benzin, motorin ve LPG'de ocak ayındaki otomatik vergi artışı uygulanmayacak.",
+  "foto_ara": [
+   "tobacco leaves drying Turkey",
+   "tobacco field Turkey"
+  ],
+  "gorsel": {
+   "buyuk": "4 Ocak",
+   "kucuk": "tütün vergisi kararı yürürlüğe giriyor",
+   "simge": "belge"
+  },
+  "kaynaklar": [
+   "https://www.ntv.com.tr/ntvpara/sigara-ve-akaryakitta-otv-duzenlemesi-yeni-vergi-oranlari-belli-oldu-1758057",
+   "https://www.gazeteabc.com/yilin-son-gununde-vergilere-ayar-sigaradan-akaryakita-stopajdan-sirketlere-yeni-duzenleme/645604"
+  ]
+ },
+ {
   "no": "20261231-kirsal-kalkinma-hibe-2027",
   "baslik": "Köyde yatırım yapana yüzde 50 ile 70 arasında hibe verilecek",
   "ozet": "Yeni kırsal kalkınma programı 1 Ocak 2027'de başlıyor ve üç yıl sürecek. Bütçenin en az beşte biri kadın ve genç girişimcilere ayrılacak.",
