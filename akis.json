@@ -508,11 +508,17 @@
    "figI_ki8wvQ"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Vista_de_Ankara%2C_Turqu%C3%ADa%2C_2024-10-02%2C_DD_05-07_HDR.jpg/1280px-Vista_de_Ankara%2C_Turqu%C3%ADa%2C_2024-10-02%2C_DD_05-07_HDR.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Vista_de_Ankara,_Turqu%C3%ADa,_2024-10-02,_DD_05-07_HDR.jpg",
+    "kim": "Diego Delso",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Ankara şehir manzarası"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
