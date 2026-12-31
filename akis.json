@@ -24,10 +24,17 @@
    "https://www.cumhuriyet.com.tr/siyaset/resmi-gazete-de-yayimlandi-yurtdisina-cikis-harcina-zam-geldi-2569659"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Esenbo%C4%9Fa_Havaliman%C4%B1%2C_Ankara%2C_Turkey._Arrival_area_seen_from_the_departures_area_after_the_passport_control.jpg/1280px-Esenbo%C4%9Fa_Havaliman%C4%B1%2C_Ankara%2C_Turkey._Arrival_area_seen_from_the_departures_area_after_the_passport_control.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Esenbo%C4%9Fa_Havaliman%C4%B1,_Ankara,_Turkey._Arrival_area_seen_from_the_departures_area_after_the_passport_control.jpg",
+    "kim": "Babbsack",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Ankara Esenboğa Havalimanı iç hatlar gidiş ve pasaport kontrol alanı"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
