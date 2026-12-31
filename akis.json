@@ -168,10 +168,17 @@
    "SFxvR_MB8JU"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gaza_City.JPG/1280px-Gaza_City.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Gaza_City.JPG",
+    "kim": "OneArmedMan",
+    "lisans": "Public domain",
+    "ne": "Gazze Şehri genel görünümü ve binalar"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
