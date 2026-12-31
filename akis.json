@@ -2131,10 +2131,17 @@
    "MjJdevjw7_g"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Kumbara.JPG/1280px-Kumbara.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Kumbara.JPG",
+    "kim": "Vikiçizer",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Mavi renkli kumbara"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
