@@ -1,5 +1,48 @@
 [
  {
+  "no": "20261231-erzurum-otobus-kazasi",
+  "baslik": "Erzurum-Artvin kara yolunda tur otobüsü devrildi, 23 kişi hayatını kaybetti",
+  "ozet": "Diyarbakır'dan Gürcistan'a giden tur otobüsü, Erzurum-Artvin kara yolunda şarampole devrildi. Erzurum Valisi Aydın Baruş, kazada 23 kişinin öldüğünü, 25 kişinin yaralandığını açıkladı.",
+  "metin": "Erzurum-Artvin kara yolunda bir tur otobüsü 31 Aralık Perşembe günü sabaha karşı şarampole devrildi. Kazada 23 kişi hayatını kaybetti, 25 kişi yaralandı.\n\nKaza, Tortum ilçesinde, yolun 52. kilometresinde oldu. Sözcü'nün haberine göre saat 02.30 sıralarıydı.\n\n## Vali açıklama yaptı\n\nErzurum Valisi Aydın Baruş kaza yerine giderek inceleme yaptı. Verilen bilgiye göre 20 kişi olay yerinde, 3 kişi ise kaldırıldığı hastanede öldü.\n\nOtobüste 48 kişi vardı. Bunların 45'i yolcu, 3'ü görevliydi. Yaralılar Erzurum'daki hastanelerde tedavi ediliyor. Vali, yaralılardan birinin durumunun ağır olduğunu söyledi.\n\n## Gürcistan'a gidiyorlardı\n\nOtobüs, Diyarbakır'dan Gürcistan'a geziye giden 7 araçlık bir konvoyun parçasıydı.\n\nHaberlerde otobüsün yoğun buzlanma yüzünden kontrolden çıktığı ve yaklaşık 50 metre aşağıya yuvarlandığı yazıyor. Ancak okuduğumuz haberlerde kazanın nedeni için resmi bir açıklama yer almıyor. Yaralı ve ölü sayısı da sonradan değişebilir.\n\n## Yola çıkacaklar ne yapmalı?\n\nBuzlanma en çok gece ve sabahın erken saatlerinde görülür. Kışın bölgede yola çıkacakların önce yol ve hava durumuna bakması gerekir.\n\nOtobüs yolcuları emniyet kemerini yol boyunca takılı tutmalı.",
+  "kategori": "Türkiye",
+  "il": "Erzurum",
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": true,
+  "video": null,
+  "gorsel": {
+   "buyuk": "23 ölü",
+   "kucuk": "Erzurum-Artvin yolunda otobüs kazası",
+   "simge": "otobus"
+  },
+  "kaynaklar": [
+   "https://sozcu.com.tr/son-dakika-erzurum-artvin-kara-yolunda-otobus-sarampole-devrildi-23-olu-25-yarali-p395060",
+   "https://haberler.com/guncel/erzurum-artvin-kara-yolunda-otobus-sarampole-20577367-haberi",
+   "https://www.haberturk.com/gundem/son-dakika-erzurum-da-kaza-23-kisi-hayatini-kaybetti-3939091"
+  ]
+ },
+ {
+  "no": "20261231-akaryakit-otv-karari",
+  "baslik": "Akaryakıtta ocak ayındaki otomatik vergi artışı yapılmayacak",
+  "ozet": "Benzin, motorin ve LPG'den alınan özel tüketim vergisi, 2027'nin ilk altı ayında enflasyona göre kendiliğinden artmayacak. Karar 31 Aralık'ta Resmî Gazete'de yayımlandı.",
+  "metin": "Benzin, motorin ve LPG'de ocak ayında beklenen otomatik vergi artışı uygulanmayacak. Cumhurbaşkanı kararı, 31 Aralık 2026 tarihli Resmî Gazete'de yayımlandı.\n\nKarar, akaryakıttan alınan özel tüketim vergisini, yani ÖTV'yi ilgilendiriyor. Bu verginin litre başına alınan tutarı normalde her yıl ocak ve temmuzda yenileniyor. Artış, son altı aydaki üretici enflasyonuna göre hesaplanıyor.\n\nYeni karara göre bu artış 2027'nin ocak-haziran döneminde yapılmayacak. Karar 4 Ocak 2027'de yürürlüğe girecek.\n\n## Vatandaş için ne demek?\n\nPompada ocak ayında bu otomatik artıştan gelen bir zam olmayacak. Ama bu, akaryakıt fiyatının altı ay boyunca hiç değişmeyeceği anlamına gelmiyor. Petrol fiyatı ve döviz kuru değişirse benzin ve motorin yine zamlanabilir ya da ucuzlayabilir.\n\nVergi de kalkmıyor. Sürücüler şimdiye kadar olduğu gibi litre başına ÖTV ödemeye devam edecek.\n\n## Sigara için de karar var\n\nAynı gün sigara ve tütün ürünlerinin ÖTV'siyle ilgili bir karar da yayımlandı. Sigaradan alınan verginin oranı ve tutarı yeniden belirlendi. Bu karar da 4 Ocak'ta yürürlüğe girecek.\n\nOkuduğumuz haberlerde sigaranın satış fiyatının değişip değişmeyeceğine dair bir bilgi yer almıyor.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "gorsel": {
+   "buyuk": "6 ay",
+   "kucuk": "akaryakıtta otomatik ÖTV artışı yok",
+   "simge": "pompa"
+  },
+  "kaynaklar": [
+   "https://www.ntv.com.tr/ntvpara/sigara-ve-akaryakitta-otv-duzenlemesi-yeni-vergi-oranlari-belli-oldu-1758057",
+   "https://www.haberler.com/haberler/benzin-motorin-ve-lpgde-otv-artisina-6-aylik-fren-20577381-haberi/"
+  ]
+ },
+ {
   "no": "20261231-bin-hakim-ve-savci-yardimcisi-alinacak",
   "baslik": "Bin hâkim ve savcı yardımcısı alınacak",
   "ozet": "Adalet Bakanlığı bin hâkim ve savcı yardımcısı alımı için sınav ilanı yayımlandı. Sınavın yirmi ve yirmi bir Şubat iki bin yirmi yedi tarihlerinde yapılacağı bildirildi.",
