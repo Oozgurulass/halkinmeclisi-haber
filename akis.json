@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://www.yeniankara.com.tr/guncel/kocaelide-kaldirim-coktu-bir-kisi-hayatini-kaybetti-metro-calismalari-durduruldu-195743",
    "https://www.haberler.com/3-sayfa/kocaeli-derince-de-kaldirim-coktu-dusen-1-kisi-20576456-haberi/"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/KaymakamMahmutK%C4%B1l%C4%B1%C3%A7do%C4%9FanFootbridgeDerince.JPG/1280px-KaymakamMahmutK%C4%B1l%C4%B1%C3%A7do%C4%9FanFootbridgeDerince.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:KaymakamMahmutK%C4%B1l%C4%B1%C3%A7do%C4%9FanFootbridgeDerince.JPG",
+    "kim": "CeeGee",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Derince'de üst geçit ve yol"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-ciftci-kredisi-2027-2029",
