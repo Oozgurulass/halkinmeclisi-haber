@@ -22,7 +22,18 @@
   "kaynaklar": [
    "https://www.milliyet.com.tr/gundem/live-son-dakika-yolcu-otobusu-sarampole-devrildi-olu-ve-yaralilar-var-7835223",
    "https://www.haberler.com/haber/erzurum-kaza-son-dakika-erzurum-otobus-kazasi-20577540-haberi/"
-  ]
+  ],
+  "gercek_video": {
+   "no": "QlrXrGR2gb0",
+   "kanal": "İhlas Haber Ajansı",
+   "baslik": "Erzurum Valisi Aydın Baruş otobüs kazasına ilişkin açıklamalarda bulundu"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-ediz-gurel-dunya-ikincisi",
@@ -47,6 +58,13 @@
   "kaynaklar": [
    "https://www.diken.com.tr/tarihi-basari-ediz-gurel-dunya-ikincisi/",
    "https://www.haberturk.com/spor/son-dakika-milli-buyukusta-ediz-gurel-dunya-ikincisi-3939054"
+  ],
+  "video_elenen": [
+   "fpfKFXp2D-M",
+   "CfNjcXZcWDE",
+   "AVQ0mIG3qLQ",
+   "9Cl2gmGo4cQ",
+   "7P13wOAxrvs"
   ]
  },
  {
@@ -190,7 +208,8 @@
    "Sekg290_k5Q",
    "uLk20O_jk5s",
    "ayRHE4Y015E",
-   "S7cHgZljWrc"
+   "S7cHgZljWrc",
+   "kkgfBMbcFF8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -540,7 +559,8 @@
    "JGrulbBWgb0",
    "HLca4tUsDCM",
    "4gC95y9KICY",
-   "1MlvSA9LoTA"
+   "1MlvSA9LoTA",
+   "kkgfBMbcFF8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -621,7 +641,8 @@
    "MG8zXkL_9i0",
    "ImgcoJjreQ8",
    "GbIs5kYJxTA",
-   "7qwrXmIWRfY"
+   "7qwrXmIWRfY",
+   "kkgfBMbcFF8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -746,7 +767,8 @@
    "vhsWJ9VmF_4",
    "arIsjq1ut78",
    "MjJdevjw7_g",
-   "0cItCZdtZMY"
+   "0cItCZdtZMY",
+   "kkgfBMbcFF8"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -876,7 +898,8 @@
    "0cItCZdtZMY",
    "-ZNQ390Wnuo",
    "AuFFHfdbEVI",
-   "9squwZKsIWo"
+   "9squwZKsIWo",
+   "kkgfBMbcFF8"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -985,7 +1008,8 @@
    "00e3zN9AB1A",
    "AuFFHfdbEVI",
    "9squwZKsIWo",
-   "6pI7hg5J1kU"
+   "6pI7hg5J1kU",
+   "kkgfBMbcFF8"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -2012,7 +2036,8 @@
    "iu9ZC7XP244",
    "MjJdevjw7_g",
    "KHfQBN_7pKo",
-   "51eEzA7Ejcw"
+   "51eEzA7Ejcw",
+   "kkgfBMbcFF8"
   ]
  },
  {
@@ -2686,7 +2711,8 @@
    "_8zeF16mawo",
    "MjJdevjw7_g",
    "Lk2lENOqqzQ",
-   "GEUJM9lJcbM"
+   "GEUJM9lJcbM",
+   "kkgfBMbcFF8"
   ]
  },
  {
@@ -3094,7 +3120,8 @@
    "ImgcoJjreQ8",
    "AuFFHfdbEVI",
    "9aTI0lACeMs",
-   "2uJlb_0KuJ0"
+   "2uJlb_0KuJ0",
+   "kkgfBMbcFF8"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -3175,7 +3202,9 @@
    "9squwZKsIWo",
    "2uJlb_0KuJ0",
    "2h5RYIk_aA0",
-   "-nKKjoGYRdI"
+   "-nKKjoGYRdI",
+   "kkgfBMbcFF8",
+   "-aLDQtto0-E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -3588,7 +3617,8 @@
    "EQGjLyCWP24",
    "9squwZKsIWo",
    "9aTI0lACeMs",
-   "6pI7hg5J1kU"
+   "6pI7hg5J1kU",
+   "-aLDQtto0-E"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -3839,7 +3869,9 @@
    "arIsjq1ut78",
    "WqXk-86j_po",
    "QlrXrGR2gb0",
-   "IdBP9lpb6aQ"
+   "IdBP9lpb6aQ",
+   "9squwZKsIWo",
+   "9aTI0lACeMs"
   ],
   "gorsel_ai": {
    "surum": 5,
