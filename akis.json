@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://www.ntv.com.tr/turkiye/istanbulda-metroya-yilbasi-duzenlemesi-bazi-seferler-sabaha-kadar-surecek-1758042",
    "https://www.milligazete.com.tr/ibb-yilbasi-gecesi-kac-ek-sefer-yapacak-iett-otobusleri-hangi-guzergahlarda-metrobus-kac-seferle-calisacak"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Metro_entrance_in_Istanbul%2C_Ac%C4%B1badem.jpg/1280px-Metro_entrance_in_Istanbul%2C_Ac%C4%B1badem.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Metro_entrance_in_Istanbul,_Ac%C4%B1badem.jpg",
+    "kim": "Antoloji",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul'da metro istasyonu girişi"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-abd-cin-otomobil-yasagi",
