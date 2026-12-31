@@ -65,7 +65,19 @@
    "ljaRwy9UVko",
    "S7cHgZljWrc",
    "JGrulbBWgb0"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/New_Skyscraper_under_construction_In_Riyadh.jpeg/1280px-New_Skyscraper_under_construction_In_Riyadh.jpeg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:New_Skyscraper_under_construction_In_Riyadh.jpeg",
+    "kim": "B.alotaby",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Riyad'da inşa halindeki kule ve modern binalar"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "il": null,
@@ -95,7 +107,13 @@
   "video_elenen": [
    "sLAGLFw2SIs",
    "7T1jDQeJuKU"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "il": null,
