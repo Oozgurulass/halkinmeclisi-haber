@@ -44,14 +44,23 @@
    "Pg92Th_A0Kc",
    "KW0zeD9VJ1U",
    "JvmLROnSx5s",
-   "JVtKj0S3d8c"
+   "JVtKj0S3d8c",
+   "3gqei-_8LDE",
+   "0NwRp5GNx3M",
+   "-mkj8Omtl_k"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ankara%2C_Turkey_-_panoramio_%28176%29.jpg/1280px-Ankara%2C_Turkey_-_panoramio_%28176%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara,_Turkey_-_panoramio_(176).jpg",
+    "kim": "bynyalcin",
+    "lisans": "CC BY 3.0",
+    "ne": "Ankara'da genel cadde görünümü"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
