@@ -29,11 +29,17 @@
    "baslik": "Erzurum Valisi Aydın Baruş otobüs kazasına ilişkin açıklamalarda bulundu"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tortum_Lake.jpg/1280px-Tortum_Lake.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Tortum_Lake.jpg",
+    "kim": "Erkengezdeneme",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Erzurum Tortum Gölü manzarası"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
