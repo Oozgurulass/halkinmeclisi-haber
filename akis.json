@@ -34,7 +34,10 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "JvmLROnSx5s"
+  ]
  },
  {
   "no": "20261231-ciftci-kredisi-2027-2029",
@@ -72,7 +75,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "qm7xoeYahfA",
+   "1Aj4-CZDZyM",
+   "zDpSEJmzodA",
+   "WEFugFIS7Io",
+   "CPKSMsga5Nw"
+  ]
  },
  {
   "no": "20261231-epdk-2027-abonelik-guvence",
@@ -109,7 +119,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "aDghYo6R3do",
+   "8BdwubBpj1M",
+   "3gqei-_8LDE",
+   "xZzuDazYx4A",
+   "lcIuAfFKp-s"
+  ]
  },
  {
   "no": "20261231-memur-fazla-mesai-gundelik-2027",
@@ -147,7 +164,14 @@
    "video": null,
    "hazir": null,
    "deneme": 3
-  }
+  },
+  "video_elenen": [
+   "sLAGLFw2SIs",
+   "arIsjq1ut78",
+   "z2-AWjubLVg",
+   "uSpYwru0eLo",
+   "ljaRwy9UVko"
+  ]
  },
  {
   "no": "20261231-bayraktar-tb3-ten-ilk-tolun-f-atisi-basariyla-gercekles",
@@ -236,7 +260,9 @@
    "c9jih_GAHK0",
    "Yl3E13sEYnE",
    "JGrulbBWgb0",
-   "HLca4tUsDCM"
+   "HLca4tUsDCM",
+   "4gC95y9KICY",
+   "1MlvSA9LoTA"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -287,7 +313,12 @@
    "ljaRwy9UVko",
    "QlrXrGR2gb0",
    "JvmLROnSx5s",
-   "Jc8nHn9fmp8"
+   "Jc8nHn9fmp8",
+   "_8zeF16mawo",
+   "0cItCZdtZMY",
+   "_kz9IvRHSGM",
+   "X5IfXngIVFE",
+   "Pg92Th_A0Kc"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -345,7 +376,11 @@
    "RlCMCIUMK6E",
    "RQVd2-3e1xA",
    "JvmLROnSx5s",
-   "Iq7jHx06sl4"
+   "Iq7jHx06sl4",
+   "ImgcoJjreQ8",
+   "AMvvrcVUq9I",
+   "3lq0d7ASLyc",
+   "3gqei-_8LDE"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -403,7 +438,11 @@
    "kM0aJ2xXPqY",
    "d1veORh-fpg",
    "JVtKj0S3d8c",
-   "7k3Cr2X867o"
+   "7k3Cr2X867o",
+   "vhsWJ9VmF_4",
+   "arIsjq1ut78",
+   "MjJdevjw7_g",
+   "0cItCZdtZMY"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -460,7 +499,12 @@
    "iu9ZC7XP244",
    "XtUDUbJIx54",
    "Pzydys7u0Ow",
-   "PaN6f1DC4B4"
+   "PaN6f1DC4B4",
+   "xvHak6M_ZfI",
+   "gUM315xhpEk",
+   "MjJdevjw7_g",
+   "Lk2lENOqqzQ",
+   "Jc8nHn9fmp8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -505,7 +549,12 @@
    "jYLuYRhXXRM",
    "jK5cU3vHXwA",
    "fxyEHLE14Pc",
-   "figI_ki8wvQ"
+   "figI_ki8wvQ",
+   "xvHak6M_ZfI",
+   "vhsWJ9VmF_4",
+   "uSpYwru0eLo",
+   "gUM315xhpEk",
+   "dvfNyLol264"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -551,7 +600,11 @@
    "fpfKFXp2D-M",
    "JvmLROnSx5s",
    "JVtKj0S3d8c",
-   "DN4Htkc6U-c"
+   "DN4Htkc6U-c",
+   "3ndDU70z2QQ",
+   "3gqei-_8LDE",
+   "0cItCZdtZMY",
+   "-ZNQ390Wnuo"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -596,14 +649,25 @@
    "dIr6PxTfJA0",
    "VZtszuv68xU",
    "lTBOAIesrmQ",
-   "JvmLROnSx5s"
+   "JvmLROnSx5s",
+   "_8zeF16mawo",
+   "EQGjLyCWP24",
+   "Js_41AH8wl0",
+   "IekLK-nkvjE",
+   "BIdg-Np9M4g"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ka%C4%9F%C4%B1zman_tabelas%C4%B1.jpg/1280px-Ka%C4%9F%C4%B1zman_tabelas%C4%B1.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ka%C4%9F%C4%B1zman_tabelas%C4%B1.jpg",
+    "kim": "Sabri76",
+    "lisans": "Public domain",
+    "ne": "Kağızman ilçe tabelası"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
@@ -689,7 +753,9 @@
    "sLAGLFw2SIs",
    "odTJMmxw9XA",
    "oXSwPqCprBQ",
-   "S7cHgZljWrc"
+   "S7cHgZljWrc",
+   "MjJdevjw7_g",
+   "KHfQBN_7pKo"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -796,7 +862,9 @@
    "eQu9udIR4_c",
    "NjIR6J3qPUA",
    "CJDBGug7S6k",
-   "AMvvrcVUq9I"
+   "AMvvrcVUq9I",
+   "bMYuww8lqQI",
+   "MjJdevjw7_g"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -927,7 +995,8 @@
    "QrseX8cDigM",
    "HLca4tUsDCM",
    "4gC95y9KICY",
-   "QlrXrGR2gb0"
+   "QlrXrGR2gb0",
+   "_8zeF16mawo"
   ],
   "gorsel_ai": {
    "surum": 4,
