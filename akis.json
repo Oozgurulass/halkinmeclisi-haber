@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://www.millinizam.com/ekonomi/mtv-2027-tutarlari-resmi-gazetede-otomobil-motosiklet/54078/",
    "https://www.istiklal.com.tr/ekonomi/2027-yili-mtv-zammi-belli-oldu-1114549h"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Turkey_%28Istanbul%29-_Lovely_bridal_car_%2819113028098%29.jpg/1280px-Turkey_%28Istanbul%29-_Lovely_bridal_car_%2819113028098%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Turkey_(Istanbul)-_Lovely_bridal_car_(19113028098).jpg",
+    "kim": "Güldem Üstün from Istanbul, TURKEY",
+    "lisans": "CC BY 2.0",
+    "ne": "Otomobil önü çiçek süslemesi"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-imei-kayit-harci-2027",
