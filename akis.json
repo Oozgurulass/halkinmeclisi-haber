@@ -31,6 +31,25 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Şimdi haberlerimize devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "d1veORh-fpg",
+   "oAO3zno7Y20",
+   "dIr6PxTfJA0",
+   "uLk20O_jk5s",
+   "sLAGLFw2SIs"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Antalya%2C_Turkey_Feb_2022_-_Tram.jpg/1280px-Antalya%2C_Turkey_Feb_2022_-_Tram.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Antalya,_Turkey_Feb_2022_-_Tram.jpg",
+    "kim": "Sharon Hahn Darlin",
+    "lisans": "CC BY 2.0",
+    "ne": "Antalya'da tramvay ve cadde görünümü"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -65,6 +84,19 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Haberlerimize devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "3lq0d7ASLyc",
+   "9_PNbzH4Flc",
+   "odTJMmxw9XA",
+   "KW0zeD9VJ1U",
+   "xMaUuITKXJ8"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -97,6 +129,25 @@
    "kapanis": "Merkezi yönetim bütçesinin ayrıntılarını sizlere aktardık, gelişmeleri takip etmeyi sürdüreceğiz.",
    "gecis": "Ekonomi bülteni diğer başlıklarla devam ediyor.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "byEZ5tU0pgY",
+   "Yl3E13sEYnE",
+   "S7cHgZljWrc",
+   "HLca4tUsDCM",
+   "4gC95y9KICY"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ankara_Gar%C4%B1%2C_An%C4%B1t_ile_beraber_bir_bak%C4%B1%C5%9F.jpg/1280px-Ankara_Gar%C4%B1%2C_An%C4%B1t_ile_beraber_bir_bak%C4%B1%C5%9F.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_Gar%C4%B1,_An%C4%B1t_ile_beraber_bir_bak%C4%B1%C5%9F.jpg",
+    "kim": "Modern primat",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Ankara Garı ve önündeki anıt"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -118,7 +169,20 @@
   "kaynaklar": [
    "https://www.haberekspres.com.tr/cumhurbaskani-erdogandan-emekli-zammi-icin-kaynak-ve-yas-siniri-talimati",
    "https://www.haberler.com/haberler/cumhurbaskani-erdogandan-emeklileri-sevindirecek-20577406-haberi/"
-  ]
+  ],
+  "video_elenen": [
+   "TCOZTwv5ToY",
+   "Od_esrrqQLE",
+   "AfKkRD9H1fM",
+   "3gqei-_8LDE",
+   "uSUgkAKSLfI"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-abd-s400-f35-dogrulama",
@@ -139,7 +203,26 @@
   "kaynaklar": [
    "https://anlatilaninotesi.com.tr/20261231/abd-disislerinden-f-35-aciklamasi-sartlarin-yerine-getirilmesi-icin-turkiye-ile-calismayi-1111386575.html",
    "https://www.ekonomim.com/gundem/barracktan-s-400-ve-f-35-aciklamasi-trump-ve-erdoganin-basarisi-sirada-dogrulama-sureci-var-haberi-940882"
-  ]
+  ],
+  "video_elenen": [
+   "Od_esrrqQLE",
+   "ZtQhqkBL444",
+   "z2-AWjubLVg",
+   "qFYtEp_HBVU",
+   "ljaRwy9UVko"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Ankara_city.jpg/1280px-Ankara_city.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_city.jpg",
+    "kim": "YGulyayeva",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Ankara şehir manzarası"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-kars-kagizman-kaza",
@@ -160,6 +243,13 @@
   "kaynaklar": [
    "https://www.sozcu.com.tr/cenaze-donusu-kaza-3-olu-3-agir-yarali-p395048",
    "https://www.haber7.com/guncel/haber/3689328-karstan-kahreden-haber-cenaze-donusu-facia-3-vatandas-oldu-yaralilar-var"
+  ],
+  "video_elenen": [
+   "jYLuYRhXXRM",
+   "ImgcoJjreQ8",
+   "aDghYo6R3do",
+   "QlrXrGR2gb0",
+   "aM0syhfD-GE"
   ]
  },
  {
@@ -244,7 +334,8 @@
    "uLk20O_jk5s",
    "sLAGLFw2SIs",
    "odTJMmxw9XA",
-   "oXSwPqCprBQ"
+   "oXSwPqCprBQ",
+   "S7cHgZljWrc"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -291,7 +382,12 @@
    "zDpSEJmzodA",
    "sLAGLFw2SIs",
    "diyvGYpqcfM",
-   "byEZ5tU0pgY"
+   "byEZ5tU0pgY",
+   "ayRHE4Y015E",
+   "USBIOrFZPCg",
+   "PaN6f1DC4B4",
+   "HLca4tUsDCM",
+   "AMvvrcVUq9I"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -341,7 +437,10 @@
    "HLca4tUsDCM",
    "7qwrXmIWRfY",
    "4gC95y9KICY",
-   "eQu9udIR4_c"
+   "eQu9udIR4_c",
+   "NjIR6J3qPUA",
+   "CJDBGug7S6k",
+   "AMvvrcVUq9I"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -427,7 +526,8 @@
   "video_elenen": [
    "qFYtEp_HBVU",
    "odTJMmxw9XA",
-   "aM0syhfD-GE"
+   "aM0syhfD-GE",
+   "k-AgDTd_Eig"
   ]
  },
  {
@@ -982,7 +1082,8 @@
    "JVtKj0S3d8c",
    "3gqei-_8LDE",
    "0NwRp5GNx3M",
-   "-mkj8Omtl_k"
+   "-mkj8Omtl_k",
+   "iu9ZC7XP244"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1033,7 +1134,8 @@
    "00e3zN9AB1A",
    "y9OLYpqxXbg",
    "jYLuYRhXXRM",
-   "9aTI0lACeMs"
+   "9aTI0lACeMs",
+   "k-AgDTd_Eig"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1106,7 +1208,8 @@
    "AMvvrcVUq9I",
    "9_PNbzH4Flc",
    "7k3Cr2X867o",
-   "MG8zXkL_9i0"
+   "MG8zXkL_9i0",
+   "iu9ZC7XP244"
   ]
  },
  {
@@ -1197,7 +1300,9 @@
    "fxyEHLE14Pc",
    "fpfKFXp2D-M",
    "dvfNyLol264",
-   "Y_j0074pOXg"
+   "Y_j0074pOXg",
+   "TCOZTwv5ToY",
+   "MG8zXkL_9i0"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1246,7 +1351,8 @@
    "jK5cU3vHXwA",
    "Pg92Th_A0Kc",
    "AMvvrcVUq9I",
-   "Jc8nHn9fmp8"
+   "Jc8nHn9fmp8",
+   "-nKKjoGYRdI"
   ],
   "gorsel_ai": {
    "surum": 4,
