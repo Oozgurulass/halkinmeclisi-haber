@@ -61,11 +61,17 @@
    "https://www.sporx.com/2027-harcirah-ne-kadar-memur-yurt-ici-gundeligi-fazla-mesai-ucreti-zabita-ve-itfaiye-mesaisi-kesinlesti-SXHBQ1189539SXQ"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ankara_K%C4%B1z%C4%B1lay_-_panoramio.jpg/1280px-Ankara_K%C4%B1z%C4%B1lay_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_K%C4%B1z%C4%B1lay_-_panoramio.jpg",
+    "kim": "71ergun",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Ankara Kızılay meydanı ve caddesi"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   }
  },
  {
