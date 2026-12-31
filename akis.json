@@ -22,7 +22,22 @@
   "kaynaklar": [
    "https://www.sozcu.com.tr/valilik-duyurdu-baskentte-bu-yollar-yilbasinda-kapatilacak-p394805",
    "https://www.yeniakit.com.tr/haber/ankarada-yilbasi-gecesi-tedbir-plani-belli-oldu-2041650.html"
-  ]
+  ],
+  "video_elenen": [
+   "Sekg290_k5Q"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ankara-Kizilay_Meydani.jpg/1280px-Ankara-Kizilay_Meydani.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara-Kizilay_Meydani.jpg",
+    "kim": "MedyaAnkara",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Ankara Kızılay Meydanı genel görünümü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-bddk-degerleme-kredi-siniri",
@@ -47,6 +62,13 @@
   "kaynaklar": [
    "https://www.karar.com/guncel-haberler/bddkdan-bankalarin-kredi-ve-gayrimenkul-degerleme-islemlerine-iliskin-2093735",
    "https://www.haberturk.com/ekonomi/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3939098"
+  ],
+  "video_elenen": [
+   "7qwrXmIWRfY",
+   "sLAGLFw2SIs",
+   "byEZ5tU0pgY",
+   "PaN6f1DC4B4",
+   "MjJdevjw7_g"
   ]
  },
  {
@@ -87,7 +109,12 @@
   },
   "video_elenen": [
    "JvmLROnSx5s"
-  ]
+  ],
+  "gercek_video": {
+   "no": "oAO3zno7Y20",
+   "kanal": "İhlas Haber Ajansı",
+   "baslik": "Kocaeli'de Aynı Kaldırım 4'üncü Kez Çöktü! Çukura Düşen Kişi Kurtarıldı"
+  }
  },
  {
   "no": "20261231-ciftci-kredisi-2027-2029",
@@ -131,7 +158,11 @@
    "1Aj4-CZDZyM",
    "zDpSEJmzodA",
    "WEFugFIS7Io",
-   "CPKSMsga5Nw"
+   "CPKSMsga5Nw",
+   "AMvvrcVUq9I",
+   "8Z4Z_kDNeHc",
+   "7qwrXmIWRfY",
+   "7k3Cr2X867o"
   ]
  },
  {
@@ -175,7 +206,12 @@
    "8BdwubBpj1M",
    "3gqei-_8LDE",
    "xZzuDazYx4A",
-   "lcIuAfFKp-s"
+   "lcIuAfFKp-s",
+   "jf7q_dsergw",
+   "bMYuww8lqQI",
+   "aM0syhfD-GE",
+   "QKMUrwEGWAo",
+   "MjJdevjw7_g"
   ]
  },
  {
@@ -220,7 +256,12 @@
    "arIsjq1ut78",
    "z2-AWjubLVg",
    "uSpYwru0eLo",
-   "ljaRwy9UVko"
+   "ljaRwy9UVko",
+   "haCH_zeShmA",
+   "byEZ5tU0pgY",
+   "WqXk-86j_po",
+   "OHNzjxEoJSg",
+   "KHfQBN_7pKo"
   ]
  },
  {
@@ -368,7 +409,12 @@
    "0cItCZdtZMY",
    "_kz9IvRHSGM",
    "X5IfXngIVFE",
-   "Pg92Th_A0Kc"
+   "Pg92Th_A0Kc",
+   "EQGjLyCWP24",
+   "BIdg-Np9M4g",
+   "AfKkRD9H1fM",
+   "2uJlb_0KuJ0",
+   "0NwRp5GNx3M"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -554,7 +600,8 @@
    "gUM315xhpEk",
    "MjJdevjw7_g",
    "Lk2lENOqqzQ",
-   "Jc8nHn9fmp8"
+   "Jc8nHn9fmp8",
+   "DN4Htkc6U-c"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -604,7 +651,12 @@
    "vhsWJ9VmF_4",
    "uSpYwru0eLo",
    "gUM315xhpEk",
-   "dvfNyLol264"
+   "dvfNyLol264",
+   "aM0syhfD-GE",
+   "Y_j0074pOXg",
+   "WEFugFIS7Io",
+   "Vj8q4Qzb0pk",
+   "RQVd2-3e1xA"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -704,7 +756,12 @@
    "EQGjLyCWP24",
    "Js_41AH8wl0",
    "IekLK-nkvjE",
-   "BIdg-Np9M4g"
+   "BIdg-Np9M4g",
+   "-aLDQtto0-E",
+   "AfKkRD9H1fM",
+   "8BdwubBpj1M",
+   "2uJlb_0KuJ0",
+   "00e3zN9AB1A"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1085,7 +1142,9 @@
    "ljaRwy9UVko",
    "S7cHgZljWrc",
    "JGrulbBWgb0",
-   "MG8zXkL_9i0"
+   "MG8zXkL_9i0",
+   "_8zeF16mawo",
+   "Lk2lENOqqzQ"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1127,7 +1186,8 @@
   ],
   "video_elenen": [
    "sLAGLFw2SIs",
-   "7T1jDQeJuKU"
+   "7T1jDQeJuKU",
+   "uSpYwru0eLo"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1172,7 +1232,10 @@
    "4gC95y9KICY",
    "CJDBGug7S6k",
    "AMvvrcVUq9I",
-   "7qwrXmIWRfY"
+   "7qwrXmIWRfY",
+   "MjJdevjw7_g",
+   "Lk2lENOqqzQ",
+   "KHfQBN_7pKo"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1216,7 +1279,9 @@
    "4gC95y9KICY",
    "sLAGLFw2SIs",
    "7qwrXmIWRfY",
-   "KSi2NRfeBvo"
+   "KSi2NRfeBvo",
+   "MjJdevjw7_g",
+   "Lk2lENOqqzQ"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1278,7 +1343,10 @@
    "VZtszuv68xU",
    "jYLuYRhXXRM",
    "fpfKFXp2D-M",
-   "ImgcoJjreQ8"
+   "ImgcoJjreQ8",
+   "_8zeF16mawo",
+   "EQGjLyCWP24",
+   "-aLDQtto0-E"
   ],
   "gorsel_ai": {
    "surum": 5,
