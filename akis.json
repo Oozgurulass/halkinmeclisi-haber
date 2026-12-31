@@ -30,7 +30,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "u_YwCwCWZhU",
+   "WEFugFIS7Io",
+   "3ndDU70z2QQ",
+   "3gqei-_8LDE",
+   "xZzuDazYx4A"
+  ]
  },
  {
   "no": "20261231-bm-guterres-veda-pollard",
@@ -51,7 +58,26 @@
   "kaynaklar": [
    "https://www.karar.com/dunya-haberleri/guterresin-bm-genel-sekreterligi-gorevi-sona-erdi-2093839",
    "https://www.haber7.com/dunya/haber/3687485-bmde-guterres-donemi-sona-erdi-yeni-genel-sekreter-belli-oldu"
-  ]
+  ],
+  "video_elenen": [
+   "u_YwCwCWZhU",
+   "bMYuww8lqQI",
+   "WEFugFIS7Io",
+   "RMx1jTu86z8",
+   "MG8zXkL_9i0"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/United_Nations_General_Assembly_Hall_%283%29.jpg/1280px-United_Nations_General_Assembly_Hall_%283%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg",
+    "kim": "Basil D Soufi",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Birleşmiş Milletler Genel Kurulu salonu"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-istanbul-yilbasi-metro",
@@ -124,7 +150,8 @@
    "S7cHgZljWrc",
    "RMx1jTu86z8",
    "Ni71fVuOxIg",
-   "7E5m2lAD9w8"
+   "7E5m2lAD9w8",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -345,7 +372,7 @@
    "resim": null,
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   }
  },
  {
@@ -579,7 +606,8 @@
    "MjJdevjw7_g",
    "HLca4tUsDCM",
    "4gC95y9KICY",
-   "2h5RYIk_aA0"
+   "2h5RYIk_aA0",
+   "SFxvR_MB8JU"
   ]
  },
  {
@@ -638,7 +666,8 @@
    "AuFFHfdbEVI",
    "9squwZKsIWo",
    "6WtIYBDKxbQ",
-   "u_YwCwCWZhU"
+   "u_YwCwCWZhU",
+   "bwx_KO6v36E"
   ]
  },
  {
@@ -779,7 +808,6 @@
    "basla": "0"
   },
   "video_elenen": [
-   "00e3zN9AB1A",
    "ljaRwy9UVko",
    "QlrXrGR2gb0",
    "JvmLROnSx5s",
@@ -818,7 +846,8 @@
    "vpmkGLzyQNU",
    "6WtIYBDKxbQ",
    "fesvTWesB1Y",
-   "080xTUKuX-0"
+   "080xTUKuX-0",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -946,7 +975,8 @@
    "MjJdevjw7_g",
    "0cItCZdtZMY",
    "kkgfBMbcFF8",
-   "XRmEPXYxGbo"
+   "XRmEPXYxGbo",
+   "SFxvR_MB8JU"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1786,7 +1816,8 @@
    "9squwZKsIWo",
    "6pI7hg5J1kU",
    "vpmkGLzyQNU",
-   "fesvTWesB1Y"
+   "fesvTWesB1Y",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1894,7 +1925,8 @@
    "KSi2NRfeBvo",
    "GEUJM9lJcbM",
    "gUM315xhpEk",
-   "c7iNBUHDTbY"
+   "c7iNBUHDTbY",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2147,7 +2179,8 @@
    "jYLuYRhXXRM",
    "9aTI0lACeMs",
    "k-AgDTd_Eig",
-   "RMx1jTu86z8"
+   "RMx1jTu86z8",
+   "SFxvR_MB8JU"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2227,7 +2260,8 @@
    "51eEzA7Ejcw",
    "kkgfBMbcFF8",
    "u_YwCwCWZhU",
-   "XRmEPXYxGbo"
+   "XRmEPXYxGbo",
+   "SFxvR_MB8JU"
   ]
  },
  {
@@ -2264,7 +2298,8 @@
    "hQ8c2TK2Iiw",
    "NjIR6J3qPUA",
    "9Cl2gmGo4cQ",
-   "arIsjq1ut78"
+   "arIsjq1ut78",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2374,7 +2409,8 @@
    "AMvvrcVUq9I",
    "Jc8nHn9fmp8",
    "-nKKjoGYRdI",
-   "TCOZTwv5ToY"
+   "TCOZTwv5ToY",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2427,7 +2463,8 @@
    "MjJdevjw7_g",
    "EQGjLyCWP24",
    "-aLDQtto0-E",
-   "AuFFHfdbEVI"
+   "AuFFHfdbEVI",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2665,7 +2702,8 @@
    "Jc8nHn9fmp8",
    "0cItCZdtZMY",
    "AuFFHfdbEVI",
-   "vpmkGLzyQNU"
+   "vpmkGLzyQNU",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 4,
