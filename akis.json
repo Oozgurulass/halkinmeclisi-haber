@@ -94,6 +94,18 @@
    "kapanis": "Halkın Meclisi TV ana haber bültenini sonlandırıyoruz.",
    "gecis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Adana_Y%C3%BCre%C4%9Fir_K%C4%B1%C5%9Fla_TOK%C4%B0_Konutlar%C4%B1_01.jpg/1280px-Adana_Y%C3%BCre%C4%9Fir_K%C4%B1%C5%9Fla_TOK%C4%B0_Konutlar%C4%B1_01.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Adana_Y%C3%BCre%C4%9Fir_K%C4%B1%C5%9Fla_TOK%C4%B0_Konutlar%C4%B1_01.jpg",
+    "kim": "Zeynel Cebeci",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Adana Yüreğir'deki binalar ve konutlar"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -126,6 +138,19 @@
    "kapanis": "Ekonomi bülteninin sonuna geldik.",
    "gecis": "Ekonomideki gelişmeleri aktarmaya devam edeceğiz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "byEZ5tU0pgY",
+   "uLk20O_jk5s",
+   "sLAGLFw2SIs",
+   "odTJMmxw9XA",
+   "oXSwPqCprBQ"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -160,6 +185,24 @@
    "kapanis": "Piyasalardaki bu gelişmeleri yakından takip etmeyi sürdüreceğiz.",
    "gecis": "Ekonomi dünyasındaki bu gelişmenin ardından şimdi diğer haberlerle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "7qwrXmIWRfY",
+   "zDpSEJmzodA",
+   "sLAGLFw2SIs",
+   "diyvGYpqcfM",
+   "byEZ5tU0pgY"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/24/Time-Lapse_of_The_White_House_on_June_26th_2015.webm/Time-Lapse_of_The_White_House_on_June_26th_2015.webm.480p.vp9.webm",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Time-Lapse_of_The_White_House_on_June_26th_2015.webm",
+    "kim": "The White House",
+    "lisans": "Public domain"
+   },
+   "hazir": null
   }
  },
  {
@@ -192,6 +235,19 @@
    "kapanis": "Ekonomi gündemindeki tüm gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi bültenine sıradaki haberle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "QKMUrwEGWAo",
+   "HLca4tUsDCM",
+   "7qwrXmIWRfY",
+   "4gC95y9KICY",
+   "eQu9udIR4_c"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -224,6 +280,15 @@
    "kapanis": "Ekonomi dünyasındaki gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi bültenimiz bir diğer önemli gelişmeyle sürüyor.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "9Cl2gmGo4cQ"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -258,7 +323,12 @@
    "kapanis": "Akaryakıt piyasasındaki gelişmeleri ve fiyat değişimlerini aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi turumuzla devam ediyoruz.",
    "basla": "0"
-  }
+  },
+  "video_elenen": [
+   "qFYtEp_HBVU",
+   "odTJMmxw9XA",
+   "aM0syhfD-GE"
+  ]
  },
  {
   "il": null,
@@ -288,7 +358,8 @@
    "ljaRwy9UVko",
    "QrseX8cDigM",
    "HLca4tUsDCM",
-   "4gC95y9KICY"
+   "4gC95y9KICY",
+   "QlrXrGR2gb0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -326,7 +397,8 @@
   "video_elenen": [
    "ljaRwy9UVko",
    "S7cHgZljWrc",
-   "JGrulbBWgb0"
+   "JGrulbBWgb0",
+   "MG8zXkL_9i0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -513,7 +585,12 @@
    "7k3Cr2X867o",
    "7FXZKhI-saM",
    "4gC95y9KICY",
-   "3gqei-_8LDE"
+   "3gqei-_8LDE",
+   "QlrXrGR2gb0",
+   "VZtszuv68xU",
+   "jYLuYRhXXRM",
+   "fpfKFXp2D-M",
+   "ImgcoJjreQ8"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -611,7 +688,11 @@
    "3gqei-_8LDE",
    "0eDu9rSPjLA",
    "-ZNQ390Wnuo",
-   "WEFugFIS7Io"
+   "WEFugFIS7Io",
+   "TCOZTwv5ToY",
+   "jYLuYRhXXRM",
+   "byEZ5tU0pgY",
+   "MG8zXkL_9i0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -644,7 +725,10 @@
   "video_elenen": [
    "HLca4tUsDCM",
    "7qwrXmIWRfY",
-   "4gC95y9KICY"
+   "4gC95y9KICY",
+   "jYLuYRhXXRM",
+   "fpfKFXp2D-M",
+   "ImgcoJjreQ8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -700,6 +784,11 @@
    "video": null,
    "hazir": null,
    "deneme": 1
+  },
+  "gercek_video": {
+   "no": "ImgcoJjreQ8",
+   "kanal": "İhlas Haber Ajansı",
+   "baslik": "Tur otobüsü şarampole devrildi: 23 kişi hayatını kaybetti, 25 kişi yaralandı"
   }
  },
  {
@@ -728,7 +817,9 @@
    "RQVd2-3e1xA",
    "AMvvrcVUq9I",
    "7qwrXmIWRfY",
-   "3gqei-_8LDE"
+   "3gqei-_8LDE",
+   "byEZ5tU0pgY",
+   "TCOZTwv5ToY"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -838,7 +929,11 @@
    "ZtQhqkBL444",
    "GbIs5kYJxTA",
    "0go6N_jpPys",
-   "0cItCZdtZMY"
+   "0cItCZdtZMY",
+   "00e3zN9AB1A",
+   "y9OLYpqxXbg",
+   "jYLuYRhXXRM",
+   "9aTI0lACeMs"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -910,7 +1005,8 @@
    "JVtKj0S3d8c",
    "AMvvrcVUq9I",
    "9_PNbzH4Flc",
-   "7k3Cr2X867o"
+   "7k3Cr2X867o",
+   "MG8zXkL_9i0"
   ]
  },
  {
@@ -996,7 +1092,12 @@
    "3gqei-_8LDE",
    "2nFHb3NRjwE",
    "0eDu9rSPjLA",
-   "WEFugFIS7Io"
+   "WEFugFIS7Io",
+   "jYLuYRhXXRM",
+   "fxyEHLE14Pc",
+   "fpfKFXp2D-M",
+   "dvfNyLol264",
+   "Y_j0074pOXg"
   ],
   "gorsel_ai": {
    "surum": 5,
