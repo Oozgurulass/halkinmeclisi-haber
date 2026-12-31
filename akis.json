@@ -35,7 +35,14 @@
    "video": null,
    "hazir": null,
    "deneme": 1
-  }
+  },
+  "video_elenen": [
+   "uSpYwru0eLo",
+   "sLAGLFw2SIs",
+   "7FXZKhI-saM",
+   "zDpSEJmzodA",
+   "y9OLYpqxXbg"
+  ]
  },
  {
   "no": "20261231-ciftci-destek-286-milyon",
@@ -62,11 +69,25 @@
    "https://www.yeniankara.com.tr/ekonomi/ciftcilere-yilin-son-destek-odemesi-bakan-yumakli-duyurdu-195868"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Tractor%2C_%C3%87i%C3%A7ekli.JPG/1280px-Tractor%2C_%C3%87i%C3%A7ekli.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Tractor,_%C3%87i%C3%A7ekli.JPG",
+    "kim": "Zeynel Cebeci",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Çiftçi traktörü ve tarım arazisi"
+   },
    "video": null,
-   "hazir": null
-  }
+   "hazir": null,
+   "deneme": 1
+  },
+  "video_elenen": [
+   "qFYtEp_HBVU",
+   "odTJMmxw9XA",
+   "XRmEPXYxGbo",
+   "MjJdevjw7_g",
+   "uSUgkAKSLfI"
+  ]
  },
  {
   "no": "20261231-hurmuz-yedi-tanker-mayin",
@@ -103,7 +124,10 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "uLk20O_jk5s"
+  ]
  },
  {
   "no": "20261231-mevduat-guvencesi-1-6-milyon",
@@ -147,7 +171,12 @@
    "lf2sp6OE028",
    "kM0aJ2xXPqY",
    "jYLuYRhXXRM",
-   "_8zeF16mawo"
+   "_8zeF16mawo",
+   "Y_j0074pOXg",
+   "TCOZTwv5ToY",
+   "Od_esrrqQLE",
+   "JVtKj0S3d8c",
+   "ImgcoJjreQ8"
   ]
  },
  {
@@ -180,7 +209,11 @@
    "GEUJM9lJcbM",
    "y9OLYpqxXbg",
    "qFYtEp_HBVU",
-   "SFxvR_MB8JU"
+   "SFxvR_MB8JU",
+   "KHfQBN_7pKo",
+   "Iq7jHx06sl4",
+   "3ndDU70z2QQ",
+   "0eDu9rSPjLA"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -932,8 +965,6 @@
    "basla": "0"
   },
   "video_elenen": [
-   "JvmLROnSx5s",
-   "Jc8nHn9fmp8",
    "_8zeF16mawo",
    "0cItCZdtZMY",
    "_kz9IvRHSGM",
@@ -971,7 +1002,9 @@
    "080xTUKuX-0",
    "bwx_KO6v36E",
    "00e3zN9AB1A",
-   "lf2sp6OE028"
+   "lf2sp6OE028",
+   "ljaRwy9UVko",
+   "QlrXrGR2gb0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1236,7 +1269,8 @@
    "c7iNBUHDTbY",
    "fesvTWesB1Y",
    "4yK7si7J7oY",
-   "lf2sp6OE028"
+   "lf2sp6OE028",
+   "LNV-bCf1ivI"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1694,7 +1728,8 @@
    "HLca4tUsDCM",
    "4gC95y9KICY",
    "QlrXrGR2gb0",
-   "_8zeF16mawo"
+   "_8zeF16mawo",
+   "LNV-bCf1ivI"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2190,7 +2225,8 @@
    "xvHak6M_ZfI",
    "MjJdevjw7_g",
    "Lk2lENOqqzQ",
-   "RMx1jTu86z8"
+   "RMx1jTu86z8",
+   "LNV-bCf1ivI"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2432,7 +2468,8 @@
    "NjIR6J3qPUA",
    "9Cl2gmGo4cQ",
    "arIsjq1ut78",
-   "bwx_KO6v36E"
+   "bwx_KO6v36E",
+   "LNV-bCf1ivI"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -3579,7 +3616,8 @@
    "-aLDQtto0-E",
    "fesvTWesB1Y",
    "vpmkGLzyQNU",
-   "c7iNBUHDTbY"
+   "c7iNBUHDTbY",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -3658,7 +3696,9 @@
    "AuFFHfdbEVI",
    "Qu8FaL5aFlI",
    "2u1ckzI5a7A",
-   "u_YwCwCWZhU"
+   "u_YwCwCWZhU",
+   "LNV-bCf1ivI",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -3733,7 +3773,8 @@
    "3ndDU70z2QQ",
    "0cItCZdtZMY",
    "iu9ZC7XP244",
-   "vpmkGLzyQNU"
+   "vpmkGLzyQNU",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -3790,7 +3831,8 @@
    "CJDBGug7S6k",
    "0NwRp5GNx3M",
    "oXSwPqCprBQ",
-   "1Aj4-CZDZyM"
+   "1Aj4-CZDZyM",
+   "bwx_KO6v36E"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -4148,7 +4190,9 @@
    "fYWhenBVJjU",
    "8wyuQ_4ybpk",
    "3ndDU70z2QQ",
-   "-nKKjoGYRdI"
+   "-nKKjoGYRdI",
+   "xEgNNrkbszY",
+   "lf2sp6OE028"
   ]
  },
  {
