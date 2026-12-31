@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://www.haber61.net/gundem/bakan-ciftci-yilbasi-tedbirlerini-acikladi-310-bini-askin-personel-gorev-yapacak/654385",
    "https://www.sabah.com.tr/gundem/2026/12/31/bakan-ciftci-2027-yilbasi-tedbirlerini-degerlendirdi-18-bin-204-noktada-310-bin-548-personel-gorev-yapacak"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Police_car_of_Turkey_01.jpg/1280px-Police_car_of_Turkey_01.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Police_car_of_Turkey_01.jpg",
+    "kim": "Dickelbers",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Türkiye'de görev yapan Türk polis aracı"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-sivas-erzincan-yolu-sis",
