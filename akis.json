@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://tr.euronews.com/2026/12/31/rusya-ile-ukrayna-arasinda-48-saatlik-yilbasi-ateskesi-yururluge-girdi",
    "https://haberglobal.com/dunya/trumptan-rusya-ve-ukrayna-arasindaki-esir-takasi-ve-yeni-yil-ateskesine-iliskin-aciklama-560403"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ukraine_frontline_-_panoramio_%2810%29.jpg/1280px-Ukraine_frontline_-_panoramio_%2810%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ukraine_frontline_-_panoramio_(10).jpg",
+    "kim": "L-BBE",
+    "lisans": "CC BY 3.0",
+    "ne": "Ukrayna cephesinde karlı bir köy yolu"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-kirikhan-saldiri-5-tutuklama",
