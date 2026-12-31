@@ -1,5 +1,80 @@
 [
  {
+  "no": "20261231-yurt-disi-cikis-harci-1590",
+  "baslik": "Yurt dışına çıkış harcı 1 Ocak'ta 1.590 liraya yükseliyor",
+  "ozet": "Yurt dışına çıkarken ödenen harca yüzde 27 zam geldi. Harcını eski tutardan ödeyenler 10 Ocak akşamına kadar çıkış yaparsa fark ödemeyecek.",
+  "metin": "Yurt dışına çıkış harcı 1 Ocak 2027'den itibaren 1.590 lira olacak. Harç 2026'da 1.250 liraydı. Artış 340 lira, yani yaklaşık yüzde 27,2.\n\nYeni tutar, Hazine ve Maliye Bakanlığına bağlı Gelir İdaresi Başkanlığının tebliğiyle belirlendi. Tebliğ 31 Aralık 2026 tarihli Resmî Gazete'nin mükerrer sayısında yayımlandı.\n\n## Harcını önceden ödeyenler ne yapacak?\n\nNefes'in haberine göre bir geçiş süresi var. Harcını 2026 içinde 1.250 lira olarak ödeyenler, 10 Ocak 2027 günü sonuna kadar yurt dışına çıkarsa aradaki 340 lirayı ödemeyecek.\n\n## Kimler harç ödemiyor?\n\nAynı habere göre şu kişilerden harç alınmıyor:\n\n- Yurt dışında oturma izni olanlar\n- 7 yaşını doldurmamış çocuklar\n- Kuzey Kıbrıs Türk Cumhuriyeti'ne kimlik belgesiyle giden vatandaşlar\n- Uluslararası ticari taşımacılık yapan araçların mürettebatı\n\n## Vatandaş için ne demek, ne yapmalı?\n\nHarç kişi başına ödeniyor. Örneğin harca tabi dört kişilik bir aile 5.000 lira yerine 6.360 lira ödeyecek.\n\nÖdeme Dijital Vergi Dairesi'nden, Gelir İdaresi'nin mobil uygulamasından, yetkili bankalardan, PTT şubelerinden ve vergi dairelerinden yapılabiliyor. Harcını önceden ödeyenlerin makbuzunu yanında bulundurması iyi olur.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": true,
+  "video": null,
+  "foto_ara": [
+   "Istanbul Airport passport control",
+   "Istanbul Airport terminal"
+  ],
+  "gorsel": {
+   "buyuk": "1.590 TL",
+   "kucuk": "2027 yurt dışına çıkış harcı",
+   "simge": "para"
+  },
+  "kaynaklar": [
+   "https://www.nefes.com.tr/yurt-disina-cikis-harcina-zam-resmi-gazetede-yayimlandi-174849",
+   "https://www.cumhuriyet.com.tr/siyaset/resmi-gazete-de-yayimlandi-yurtdisina-cikis-harcina-zam-geldi-2569659"
+  ]
+ },
+ {
+  "no": "20261231-ciftci-destek-286-milyon",
+  "baslik": "Çiftçilere yılın son gününde 286 milyon lira destek aktarılıyor",
+  "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, ödemenin çiftçilerin hesaplarına aktarıldığını duyurdu. Paranın büyük bölümü kırsal kalkınma yatırımlarına gidiyor.",
+  "metin": "Tarım ve Orman Bakanı İbrahim Yumaklı, çiftçilere 286 milyon lira destek ödemesi yapıldığını duyurdu. Açıklama 31 Aralık 2026 akşamı bakanın sosyal medya hesabından geldi.\n\nYumaklı, paranın çiftçilerin hesaplarına aktarıldığını belirtti. Ödemenin tam tutarı 286 milyon 259 bin 677 lira.\n\n## Para hangi desteklere gidiyor?\n\n- Kırsal kalkınma yatırımları: 189 milyon 238 bin 932 lira\n- Tasarruflu tarımsal sulama sistemleri: 48 milyon 606 bin 448 lira\n- Biyolojik ve biyoteknik mücadele: 48 milyon 414 bin 297 lira\n\nBiyolojik ve biyoteknik mücadele, zararlılara karşı kimyasal ilaç yerine faydalı böcek ve tuzak gibi yöntemlerin kullanılması demek.\n\n## Çiftçi için ne demek, ne yapmalı?\n\nBu ödeme bütün çiftçileri kapsamıyor. Yalnız bu üç destekten hak kazananları ilgilendiriyor. Mazot, gübre veya hayvancılık desteği bekleyenler için bu açıklamada bir bilgi yok.\n\nOkuduğumuz haberlerde paranın hesaplara hangi saatte geçeceği ve kaç çiftçiye ödeme yapılacağı yazmıyor. 1 Ocak Cuma resmi tatil, ardından hafta sonu geliyor. Parasını göremeyen üreticiler, 4 Ocak Pazartesi günü il veya ilçe tarım müdürlüğüne sorabilir.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "drip irrigation field Turkey",
+   "tractor field Turkey"
+  ],
+  "gorsel": {
+   "buyuk": "286 milyon TL",
+   "kucuk": "çiftçiye aktarılan destek",
+   "simge": "basak"
+  },
+  "kaynaklar": [
+   "https://www.yeniakit.com.tr/haber/odemeler-hesaplara-yatiyor-ciftcilere-286-milyon-liralik-destek-2041911.html",
+   "https://www.yeniankara.com.tr/ekonomi/ciftcilere-yilin-son-destek-odemesi-bakan-yumakli-duyurdu-195868"
+  ]
+ },
+ {
+  "no": "20261231-hurmuz-yedi-tanker-mayin",
+  "baslik": "İran, Hürmüz'de bir gecede yedi tankerin mayına çarpıp yandığını öne sürdü",
+  "ozet": "İran ordusunun açıklamasına göre tankerler, geçişe kapalı bölgeye girince mayına çarptı. Okuduğumuz haberlerde bu bilgiyi doğrulayan bağımsız bir kaynak yok.",
+  "metin": "İran ordusu, Hürmüz Boğazı'nda yedi petrol tankerinin deniz mayınlarına çarparak alev aldığını duyurdu. Açıklama 31 Aralık 2026 sabahı haber sitelerine yansıdı. Olayların gece boyunca yaşandığı belirtildi.\n\nNet Haber'in aktardığına göre çarpmalar 23.30 ile 02.00 arasında oldu. İran tarafı, tankerlerin boğazın doğusundaki yasak bölgeye izinsiz girdiğini söylüyor.\n\n## Toplam sayı 13'e çıktı iddiası\n\nAynı habere göre İranlı yetkililer, 29 Aralık'tan bu yana bölgede yanan tanker sayısının 13'e yükseldiğini öne sürdü.\n\nAçıklamayı kimin yaptığı konusunda haberler farklı. Hürriyet bilgiyi İran ordusuna, Net Haber ise İran Devrim Muhafızlarına dayandırıyor.\n\n## Neler bilinmiyor?\n\nOkuduğumuz haberlerde tankerlerin adı ve bayrağı ile ölen veya yaralanan olup olmadığı yazmıyor. Bilgiyi doğrulayan bağımsız bir kaynak da yok. Bu yüzden sayılar şimdilik İran'ın iddiası olarak görülmeli.\n\n## Vatandaş için ne demek?\n\nHürmüz Boğazı dünya petrol ticaretinin önemli geçitlerinden biri. Buradaki gerilim petrol fiyatını yükseltebilir. Kalıcı bir artış Türkiye'de benzin ve motorin fiyatına da yansıyabilir. Bu olay nedeniyle açıklanmış bir zam bilgisine ulaşmadık.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Strait of Hormuz",
+   "oil tanker at sea"
+  ],
+  "gorsel": {
+   "buyuk": "7 tanker",
+   "kucuk": "İran'ın Hürmüz'deki mayın iddiası",
+   "simge": "dunya"
+  },
+  "kaynaklar": [
+   "https://www.hurriyet.com.tr/dunya/iran-hurmuz-bogazinda-7-tanker-mayina-carpti-43432719",
+   "https://www.nethaber.com.tr/haber/hurmuz-bogazinda-7-petrol-tankeri-mayina-carpti-1081601"
+  ]
+ },
+ {
   "no": "20261231-mevduat-guvencesi-1-6-milyon",
   "baslik": "Bankadaki parada devlet güvencesi 1 Ocak'ta 1 milyon 600 bin liraya çıkıyor",
   "ozet": "Banka batarsa mevduat sahibine ödenecek en yüksek tutar 400 bin lira artıyor. Sınır her hesap için ayrı değil, her kişi ve her banka için ayrı hesaplanıyor.",
