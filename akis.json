@@ -25,13 +25,25 @@
    "oAO3zno7Y20",
    "geOE4DaG00s",
    "dIr6PxTfJA0",
-   "9x0kVzh9xak"
+   "9x0kVzh9xak",
+   "uLk20O_jk5s",
+   "OHNzjxEoJSg",
+   "JvmLROnSx5s",
+   "BIdg-Np9M4g",
+   "AfKkRD9H1fM"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tortum-center.jpg/1280px-Tortum-center.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Tortum-center.jpg",
+    "kim": "Bertramz",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Tortum ilçe merkezi görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -59,7 +71,8 @@
    "4gC95y9KICY",
    "RQVd2-3e1xA",
    "AMvvrcVUq9I",
-   "7qwrXmIWRfY"
+   "7qwrXmIWRfY",
+   "3gqei-_8LDE"
   ],
   "gorsel_ai": {
    "surum": 4,
