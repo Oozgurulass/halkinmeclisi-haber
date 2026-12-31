@@ -2074,15 +2074,17 @@
    "RMx1jTu86z8"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
-   "video": {
-    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/24/Time-Lapse_of_The_White_House_on_June_26th_2015.webm/Time-Lapse_of_The_White_House_on_June_26th_2015.webm.480p.vp9.webm",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Time-Lapse_of_The_White_House_on_June_26th_2015.webm",
-    "kim": "The White House",
-    "lisans": "Public domain"
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Electrolytic_copper_metal_crystals.jpg/1280px-Electrolytic_copper_metal_crystals.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Electrolytic_copper_metal_crystals.jpg",
+    "kim": "Frey Saori",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Bakır kristalleri"
    },
-   "hazir": null
+   "video": null,
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
