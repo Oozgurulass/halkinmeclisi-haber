@@ -34,7 +34,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "81ZcJj6wGHo",
+   "oL756tYQlAk",
+   "jYLuYRhXXRM",
+   "c7iNBUHDTbY",
+   "_8zeF16mawo"
+  ]
  },
  {
   "no": "20261231-kirikhan-saldiri-5-tutuklama",
@@ -60,7 +67,26 @@
    "https://www.sabah.com.tr/yasam/hatayda-is-yerine-silahli-saldiriya-iliskin-5-supheli-tutuklandi-7733789",
    "https://www.memurlar.net/haber/1189084/hatay-da-2-kisinin-oldugu-4-kisinin-yaralandigi-silahli-saldiriyla-ilgili-5-zanli-tutuklandi.html",
    "https://www.sondakika.com/guncel/haber-kirikhan-daki-restoran-saldirisinda-2-kisi-oldu-4-20580677/"
-  ]
+  ],
+  "video_elenen": [
+   "3lq0d7ASLyc",
+   "EQGjLyCWP24",
+   "AfKkRD9H1fM",
+   "9aTI0lACeMs",
+   "-aLDQtto0-E"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/K%C4%B1r%C4%B1khan_Otogar_-_panoramio.jpg/1280px-K%C4%B1r%C4%B1khan_Otogar_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:K%C4%B1r%C4%B1khan_Otogar_-_panoramio.jpg",
+    "kim": "Hüseyin Öcal",
+    "lisans": "CC BY 3.0",
+    "ne": "Kırıkhan otogarmı"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-disisleri-suriye-kinama",
@@ -98,7 +124,14 @@
    "video": null,
    "hazir": null,
    "deneme": 1
-  }
+  },
+  "video_elenen": [
+   "AfKkRD9H1fM",
+   "0cItCZdtZMY",
+   "xMaUuITKXJ8",
+   "qFYtEp_HBVU",
+   "oL756tYQlAk"
+  ]
  },
  {
   "no": "20261231-trafik-cezalari-2027",
@@ -228,7 +261,12 @@
    "kM0aJ2xXPqY",
    "jYLuYRhXXRM",
    "_8zeF16mawo",
-   "SFxvR_MB8JU"
+   "SFxvR_MB8JU",
+   "MjJdevjw7_g",
+   "Lk2lENOqqzQ",
+   "LNV-bCf1ivI",
+   "JvmLROnSx5s",
+   "ImgcoJjreQ8"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -317,7 +355,7 @@
    "resim": null,
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   },
   "video_elenen": [
    "diyvGYpqcfM",
@@ -329,7 +367,8 @@
    "sLAGLFw2SIs",
    "lcIuAfFKp-s",
    "_8zeF16mawo",
-   "USBIOrFZPCg"
+   "USBIOrFZPCg",
+   "7qwrXmIWRfY"
   ]
  },
  {
@@ -556,7 +595,8 @@
    "0cItCZdtZMY",
    "0NwRp5GNx3M",
    "-2L92HTrM3Q",
-   "81ZcJj6wGHo"
+   "81ZcJj6wGHo",
+   "oL756tYQlAk"
   ]
  },
  {
@@ -687,7 +727,8 @@
    "Iq7jHx06sl4",
    "3ndDU70z2QQ",
    "0eDu9rSPjLA",
-   "KzxTjuMXiXw"
+   "KzxTjuMXiXw",
+   "ju6O3wckDdU"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1077,7 +1118,8 @@
    "HLca4tUsDCM",
    "AMvvrcVUq9I",
    "4gC95y9KICY",
-   "lf2sp6OE028"
+   "lf2sp6OE028",
+   "6S4DHNvlZ0k"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1303,7 +1345,8 @@
    "6WtIYBDKxbQ",
    "u_YwCwCWZhU",
    "bwx_KO6v36E",
-   "81ZcJj6wGHo"
+   "81ZcJj6wGHo",
+   "6S4DHNvlZ0k"
   ]
  },
  {
@@ -1445,8 +1488,6 @@
    "basla": "0"
   },
   "video_elenen": [
-   "z2-AWjubLVg",
-   "xZzuDazYx4A",
    "sLAGLFw2SIs",
    "oAO3zno7Y20",
    "lTBOAIesrmQ",
@@ -1484,7 +1525,9 @@
    "BIdg-Np9M4g",
    "AfKkRD9H1fM",
    "2uJlb_0KuJ0",
-   "0NwRp5GNx3M"
+   "0NwRp5GNx3M",
+   "-aLDQtto0-E",
+   "zDpSEJmzodA"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1616,7 +1659,8 @@
    "SFxvR_MB8JU",
    "KzxTjuMXiXw",
    "81ZcJj6wGHo",
-   "-2L92HTrM3Q"
+   "-2L92HTrM3Q",
+   "oL756tYQlAk"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1682,7 +1726,8 @@
    "DN4Htkc6U-c",
    "RMx1jTu86z8",
    "-fwbAAkkzPM",
-   "-2L92HTrM3Q"
+   "-2L92HTrM3Q",
+   "6S4DHNvlZ0k"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2469,7 +2514,8 @@
    "vpmkGLzyQNU",
    "fesvTWesB1Y",
    "bwx_KO6v36E",
-   "lf2sp6OE028"
+   "lf2sp6OE028",
+   "8cAPNB7zbRg"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -2920,7 +2966,8 @@
    "xEgNNrkbszY",
    "KzxTjuMXiXw",
    "81ZcJj6wGHo",
-   "-2L92HTrM3Q"
+   "-2L92HTrM3Q",
+   "oL756tYQlAk"
   ]
  },
  {
@@ -3300,7 +3347,8 @@
    "9squwZKsIWo",
    "6pI7hg5J1kU",
    "vpmkGLzyQNU",
-   "fesvTWesB1Y"
+   "fesvTWesB1Y",
+   "8cAPNB7zbRg"
   ],
   "gorsel_ai": {
    "surum": 4,
