@@ -34,6 +34,11 @@
    },
    "video": null,
    "hazir": null
+  },
+  "gercek_video": {
+   "no": "MjJdevjw7_g",
+   "kanal": "İçişleri Bakanlığı",
+   "baslik": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı’na Başkanlık Etti"
   }
  },
  {
@@ -59,7 +64,12 @@
   "kaynaklar": [
    "https://www.haber58.com.tr/sivas-erzincan-yolunda-yogun-sis-gorus-mesafesi-10-metreye-dustu/",
    "https://www.aksiyon.com.tr/erzincan-da-sis-gorusu-10-metreye-kadar-dusurdu-423740"
-  ]
+  ],
+  "gercek_video": {
+   "no": "OHNzjxEoJSg",
+   "kanal": "İhlas Haber Ajansı",
+   "baslik": "Erzincan Sivas Kara Yolunda Kar Mesaisi: Sürücüler Zor Anlar Yaşadı"
+  }
  },
  {
   "no": "20261230-besiktas-bayern-basketbol",
@@ -84,6 +94,10 @@
   "kaynaklar": [
    "https://www.baskagazete.com/haber/besiktas-euroleague-de-bayern-munih-i-devirerek-2026-yi-noktaladi-267581.html",
    "https://www.fanatik.com.tr/besiktas/basketbol/anthony-brown-game-winner-atti-besiktas-deplasmanda-bayern-munihi-devirdi-2650146"
+  ],
+  "video_elenen": [
+   "fpfKFXp2D-M",
+   "AVQ0mIG3qLQ"
   ]
  },
  {
@@ -262,7 +276,8 @@
    "AMvvrcVUq9I",
    "8Z4Z_kDNeHc",
    "7qwrXmIWRfY",
-   "7k3Cr2X867o"
+   "7k3Cr2X867o",
+   "IdBP9lpb6aQ"
   ]
  },
  {
@@ -369,7 +384,9 @@
    "GEUJM9lJcbM",
    "AMvvrcVUq9I",
    "7qwrXmIWRfY",
-   "-nKKjoGYRdI"
+   "-nKKjoGYRdI",
+   "AuFFHfdbEVI",
+   "9squwZKsIWo"
   ]
  },
  {
@@ -532,7 +549,12 @@
    "lTBOAIesrmQ",
    "jf7q_dsergw",
    "jYLuYRhXXRM",
-   "dIr6PxTfJA0"
+   "dIr6PxTfJA0",
+   "AuFFHfdbEVI",
+   "9squwZKsIWo",
+   "bx4NTjuW6fU",
+   "aDghYo6R3do",
+   "Pzydys7u0Ow"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -594,7 +616,8 @@
    "ImgcoJjreQ8",
    "AMvvrcVUq9I",
    "3lq0d7ASLyc",
-   "3gqei-_8LDE"
+   "3gqei-_8LDE",
+   "AuFFHfdbEVI"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -719,7 +742,8 @@
    "MjJdevjw7_g",
    "Lk2lENOqqzQ",
    "Jc8nHn9fmp8",
-   "DN4Htkc6U-c"
+   "DN4Htkc6U-c",
+   "RMx1jTu86z8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -783,7 +807,9 @@
    "IekLK-nkvjE",
    "7E5m2lAD9w8",
    "0cItCZdtZMY",
-   "-ZNQ390Wnuo"
+   "-ZNQ390Wnuo",
+   "AuFFHfdbEVI",
+   "9squwZKsIWo"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -833,7 +859,8 @@
    "3ndDU70z2QQ",
    "3gqei-_8LDE",
    "0cItCZdtZMY",
-   "-ZNQ390Wnuo"
+   "-ZNQ390Wnuo",
+   "RMx1jTu86z8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -888,7 +915,9 @@
    "AfKkRD9H1fM",
    "8BdwubBpj1M",
    "2uJlb_0KuJ0",
-   "00e3zN9AB1A"
+   "00e3zN9AB1A",
+   "AuFFHfdbEVI",
+   "9squwZKsIWo"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1043,7 +1072,8 @@
    "HLca4tUsDCM",
    "AMvvrcVUq9I",
    "4gC95y9KICY",
-   "2h5RYIk_aA0"
+   "2h5RYIk_aA0",
+   "RMx1jTu86z8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1473,7 +1503,10 @@
    "ImgcoJjreQ8",
    "_8zeF16mawo",
    "EQGjLyCWP24",
-   "-aLDQtto0-E"
+   "-aLDQtto0-E",
+   "RMx1jTu86z8",
+   "AuFFHfdbEVI",
+   "9squwZKsIWo"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1617,7 +1650,8 @@
    "jYLuYRhXXRM",
    "fpfKFXp2D-M",
    "ImgcoJjreQ8",
-   "_8zeF16mawo"
+   "_8zeF16mawo",
+   "RMx1jTu86z8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1711,7 +1745,8 @@
    "TCOZTwv5ToY",
    "xvHak6M_ZfI",
    "MjJdevjw7_g",
-   "Lk2lENOqqzQ"
+   "Lk2lENOqqzQ",
+   "RMx1jTu86z8"
   ],
   "gorsel_ai": {
    "surum": 4,
