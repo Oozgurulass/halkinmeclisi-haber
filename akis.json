@@ -33,7 +33,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -109,10 +110,17 @@
    "7T1jDQeJuKU"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Azargoun_%28Container_Ship%29_-_IMO_9283019_in_Bosphorus_20190727.jpg/1280px-Azargoun_%28Container_Ship%29_-_IMO_9283019_in_Bosphorus_20190727.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Azargoun_(Container_Ship)_-_IMO_9283019_in_Bosphorus_20190727.jpg",
+    "kim": "Sakhalinio",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul Boğazı'ndan geçen yük ve konteyner gemisi"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -145,7 +153,19 @@
    "CJDBGug7S6k",
    "AMvvrcVUq9I",
    "7qwrXmIWRfY"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/MKA-IstKadikoy-TobaccoShop.jpg/1280px-MKA-IstKadikoy-TobaccoShop.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:MKA-IstKadikoy-TobaccoShop.jpg",
+    "kim": "Veritas.vos.Liberabit.58",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Tütün ürünleri satışı yapılan bir tekel bayii vitrini"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-kirsal-kalkinma-hibe-2027",
@@ -178,10 +198,17 @@
    "7qwrXmIWRfY"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Beekeeping%2C_Adana_01.jpg/1280px-Beekeeping%2C_Adana_01.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Beekeeping,_Adana_01.jpg",
+    "kim": "Zeynel Cebeci",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Adana Sarıçam'da kırsal alanda kurulmuş arı kovanları"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -228,10 +255,17 @@
    "3gqei-_8LDE"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Lgov-Kievsky_%28Lgov-1%29_Train_Station.jpg/1280px-Lgov-Kievsky_%28Lgov-1%29_Train_Station.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Lgov-Kievsky_(Lgov-1)_Train_Station.jpg",
+    "kim": "C.Д. Болашенко",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Lgov kenti tren istasyonu binası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
