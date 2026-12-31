@@ -158,10 +158,17 @@
    "baslik": "Erzincan Sivas Kara Yolunda Kar Mesaisi: Sürücüler Zor Anlar Yaşadı"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sivas_Turkish_eastern_express_view.jpg/1280px-Sivas_Turkish_eastern_express_view.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Sivas_Turkish_eastern_express_view.jpg",
+    "kim": "Kafkasmurat",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Sivas'ta kırsal arazi ve yol manzarası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -666,7 +673,9 @@
    "7qwrXmIWRfY",
    "kkgfBMbcFF8",
    "vpmkGLzyQNU",
-   "6WtIYBDKxbQ"
+   "6WtIYBDKxbQ",
+   "fesvTWesB1Y",
+   "080xTUKuX-0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -925,7 +934,9 @@
    "AuFFHfdbEVI",
    "9squwZKsIWo",
    "kkgfBMbcFF8",
-   "c7iNBUHDTbY"
+   "c7iNBUHDTbY",
+   "fesvTWesB1Y",
+   "4yK7si7J7oY"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1037,7 +1048,8 @@
    "9squwZKsIWo",
    "6pI7hg5J1kU",
    "kkgfBMbcFF8",
-   "vpmkGLzyQNU"
+   "vpmkGLzyQNU",
+   "fesvTWesB1Y"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1628,7 +1640,8 @@
    "AuFFHfdbEVI",
    "9squwZKsIWo",
    "6pI7hg5J1kU",
-   "vpmkGLzyQNU"
+   "vpmkGLzyQNU",
+   "fesvTWesB1Y"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -2439,7 +2452,8 @@
    "MG8zXkL_9i0",
    "9squwZKsIWo",
    "6pI7hg5J1kU",
-   "vpmkGLzyQNU"
+   "vpmkGLzyQNU",
+   "fesvTWesB1Y"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -3156,7 +3170,8 @@
    "9aTI0lACeMs",
    "2uJlb_0KuJ0",
    "kkgfBMbcFF8",
-   "vpmkGLzyQNU"
+   "vpmkGLzyQNU",
+   "fesvTWesB1Y"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -3239,7 +3254,10 @@
    "2h5RYIk_aA0",
    "-nKKjoGYRdI",
    "kkgfBMbcFF8",
-   "-aLDQtto0-E"
+   "-aLDQtto0-E",
+   "fesvTWesB1Y",
+   "vpmkGLzyQNU",
+   "c7iNBUHDTbY"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -3390,7 +3408,8 @@
    "Jc8nHn9fmp8",
    "3ndDU70z2QQ",
    "0cItCZdtZMY",
-   "iu9ZC7XP244"
+   "iu9ZC7XP244",
+   "vpmkGLzyQNU"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -3596,7 +3615,10 @@
    "xvHak6M_ZfI",
    "jYLuYRhXXRM",
    "gUM315xhpEk",
-   "fpfKFXp2D-M"
+   "fpfKFXp2D-M",
+   "fesvTWesB1Y",
+   "c7iNBUHDTbY",
+   "4yK7si7J7oY"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -3653,7 +3675,8 @@
    "9squwZKsIWo",
    "9aTI0lACeMs",
    "6pI7hg5J1kU",
-   "-aLDQtto0-E"
+   "-aLDQtto0-E",
+   "c7iNBUHDTbY"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -3838,7 +3861,9 @@
    "xvHak6M_ZfI",
    "k-AgDTd_Eig",
    "gUM315xhpEk",
-   "_8zeF16mawo"
+   "_8zeF16mawo",
+   "c7iNBUHDTbY",
+   "4yK7si7J7oY"
   ],
   "gorsel_ai": {
    "surum": 4,
