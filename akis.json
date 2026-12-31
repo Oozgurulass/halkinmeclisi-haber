@@ -1,5 +1,55 @@
 [
  {
+  "no": "20261231-ankara-yilbasi-kapali-yollar",
+  "baslik": "Ankara'da yılbaşı gecesi Kızılay ve Tunalı çevresindeki yollar araçlara kapatılıyor",
+  "ozet": "Ankara Valiliğinin kararına göre yollar 31 Aralık Perşembe akşamı saat 18.00'den itibaren iki yönde kapanıyor. Kesin bir açılış saati verilmedi, yollar yoğunluk bitince açılacak.",
+  "metin": "Ankara'da yılbaşı gecesi kent merkezindeki birçok cadde ve sokak araç trafiğine kapatılıyor. Ankara Valiliğinin duyurusuna göre uygulama 31 Aralık Perşembe günü saat 18.00'de başlıyor.\n\nYollar iki yönde de kapalı olacak. Valilik kesin bir açılış saati vermedi. Yolların yoğunluk sona erince açılacağını bildirdi.\n\n## Hangi yollar kapanıyor?\n\nAtatürk Bulvarı'nın Sıhhiye Orduevi ile Akay Kavşağı arası kapanacak. Ziya Gökalp Caddesi de Kolej Kavşağı ile Kızılay Kavşağı arasında kapalı olacak.\n\nTamamı kapanacak cadde ve bulvarlar şunlar: GMK Bulvarı, Millî Müdafaa, Aşkabat (Bahçelievler 7. Cadde), Bestekâr, Kızılırmak, Olgunlar, Selanik, Tunalı Hilmi, Yüksel, Sakarya, Kumrular, Tunus, Tuna ve Yaşam caddeleri.\n\nİnkılap, Konur, Karanfil, Bilge, Bülten, Çığır ve Bayındır sokakları da listede.\n\n## Gerekirse kapanacak yollar\n\nSekiz cadde ise yalnız ihtiyaç olursa kapatılacak. Bunlar Azerbaycan (Bahçelievler 3. Cadde), Oğuzhan Asiltürk, Meşrutiyet, Filistin, Polonya, İran, Arjantin ve Kuleli caddeleri.\n\n## Kaç kişi görev yapacak?\n\nValiliğin tedbir planına göre polis ve jandarmadan toplam 22 bin 378 personel görevde olacak. Hastaneler ve 112 Acil hattı gece boyunca kesintisiz çalışacak. Sağlık ekiplerinde 182 ambulans bulunuyor.\n\n## Ne yapmalı?\n\nAkşam Kızılay, Tunalı Hilmi veya Bahçelievler tarafına gidecekler aracını evde bırakıp toplu taşımayı kullanabilir. Valilik de bunu öneriyor. Aracını bu yollara park edenlerin, çıkışta zorlanmamak için saat 18.00'den önce aracını alması iyi olur.",
+  "kategori": "Yerel",
+  "il": "Ankara",
+  "olay_tarihi": "2026-12-31",
+  "son_gun": "2027-01-01",
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Kızılay Ankara street",
+   "Atatürk Boulevard Ankara"
+  ],
+  "gorsel": {
+   "buyuk": "18.00",
+   "kucuk": "Ankara'da yolların kapanma saati",
+   "simge": "araba"
+  },
+  "kaynaklar": [
+   "https://www.sozcu.com.tr/valilik-duyurdu-baskentte-bu-yollar-yilbasinda-kapatilacak-p394805",
+   "https://www.yeniakit.com.tr/haber/ankarada-yilbasi-gecesi-tedbir-plani-belli-oldu-2041650.html"
+  ]
+ },
+ {
+  "no": "20261231-bddk-degerleme-kredi-siniri",
+  "baslik": "Bankaların iki ayrı değerleme raporu alacağı gayrimenkulde sınır 30 milyon liraya çıkıyor",
+  "ozet": "BDDK'nin kararı 1 Ocak 2027'de yürürlüğe giriyor. Şirketlerin kredi alırken bağımsız denetim raporu ve kredi notu sunma sınırları da yükseliyor.",
+  "metin": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), bankaların kredi ve gayrimenkul değerleme işlemlerindeki parasal sınırları yükseltti. Karar 30 Aralık 2026 tarihini taşıyor. Yeni sınırlar 1 Ocak 2027'de geçerli olacak.\n\n## Gayrimenkulde ne değişiyor?\n\nBankalar, değeri belli bir sınırı aşan gayrimenkul için iki ayrı değerleme raporu almak zorunda. Bu sınır 10 milyon liraydı, 30 milyon liraya çıkıyor.\n\nİki rapor arasındaki fark büyükse üçüncü bir rapor gerekiyor. Bunun için aranan fark oranı da yüzde 10'dan yüzde 20'ye yükseliyor.\n\n## Şirket kredilerinde ne değişiyor?\n\nBankalar, toplam riski belli bir tutarı aşan müşterilerden bağımsız denetimden geçmiş mali tablolar ve raporlar istiyor. Bu tutar 200 milyon liradan 600 milyon liraya çıkıyor.\n\nŞirketlerin yetkili bir kuruluştan kredi derecelendirme notu almasını gerektiren sınır ise 750 milyon liradan 2 milyar liraya yükseliyor.\n\n## Sonraki yıllarda ne olacak?\n\nKurul başka bir karar almazsa bu tutarlar her yıl yeniden değerleme oranında artacak. Çıkan sonuç, milyon liranın katına aşağı doğru yuvarlanacak.\n\n## Vatandaş için ne demek?\n\nBu karar kişilerin çekebileceği kredi tutarını artırmıyor. Değişen, bankanın hangi durumda ek rapor ve belge isteyeceği. Değeri 10 milyon ile 30 milyon lira arasında olan bir gayrimenkulde ikinci rapor artık bu kural nedeniyle zorunlu olmayacak.\n\nBankaların kredi başvurusunu değerlendirme ve riski yönetme sorumluluğu sürüyor. Kredi başvurusu yapacaklar, hangi raporların isteneceğini ve ücretini bankasına önceden sormalı.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2026-12-30",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "apartment buildings Turkey",
+   "Istanbul apartment buildings"
+  ],
+  "gorsel": {
+   "buyuk": "30 milyon TL",
+   "kucuk": "iki değerleme raporu için yeni sınır",
+   "simge": "ev"
+  },
+  "kaynaklar": [
+   "https://www.karar.com/guncel-haberler/bddkdan-bankalarin-kredi-ve-gayrimenkul-degerleme-islemlerine-iliskin-2093735",
+   "https://www.haberturk.com/ekonomi/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3939098"
+  ]
+ },
+ {
   "no": "20261231-derince-kaldirim-coktu",
   "baslik": "Kocaeli Derince'de kaldırım yine çöktü, bir kişi öldü ve metro çalışması durduruldu",
   "ozet": "Denizciler Caddesi'nde kaldırım 4 Aralık'tan bu yana dördüncü kez çöktü. Çukura düşen kişi hastanede hayatını kaybetti. Çökmenin nedeni araştırılıyor.",
