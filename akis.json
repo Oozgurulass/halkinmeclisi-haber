@@ -24,10 +24,17 @@
    "https://www.sozcu.com.tr/son-dakika-disisleri-bakanligindan-israil-in-suriye-ye-yonelik-saldirilarina-kinama-p395279"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mezquita_de_Melike_Hatun%2C_Ankara%2C_Turqu%C3%ADa%2C_2024-10-03%2C_DD_87-89_HDR.jpg/1280px-Mezquita_de_Melike_Hatun%2C_Ankara%2C_Turqu%C3%ADa%2C_2024-10-03%2C_DD_87-89_HDR.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mezquita_de_Melike_Hatun,_Ankara,_Turqu%C3%ADa,_2024-10-03,_DD_87-89_HDR.jpg",
+    "kim": "Diego Delso",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Ankara Kocatepe Camii"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
