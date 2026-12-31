@@ -29,6 +29,23 @@
    "kapanis": "Savunma sanayisindeki gelişmeleri sizlere aktarmaya devam edeceğiz.",
    "gecis": "Stüdyoda gündemin diğer başlıklarıyla devam ediyoruz.",
    "basla": "0"
+  },
+  "gercek_video": {
+   "no": "MG8zXkL_9i0",
+   "kanal": "Anadolu Ajansı",
+   "baslik": "Bayraktar TB3 SİHA, ASELSAN’ın TOLUN F mühimmatı ile hedefini tam isabetle vurdu"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bayraktar_TB3_on_the_runway_of_TCG_Anadolu_-_2.jpg/1280px-Bayraktar_TB3_on_the_runway_of_TCG_Anadolu_-_2.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Bayraktar_TB3_on_the_runway_of_TCG_Anadolu_-_2.jpg",
+    "kim": "Ata Barış",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "TCG Anadolu'nun pistinde Bayraktar TB3 SİHA"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -63,6 +80,25 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimize ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "xMaUuITKXJ8",
+   "c9jih_GAHK0",
+   "Yl3E13sEYnE",
+   "JGrulbBWgb0",
+   "HLca4tUsDCM"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Constitutional_Court_of_Turkey.jpg/1280px-Constitutional_Court_of_Turkey.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Turkey.jpg",
+    "kim": "Murat Karabulut (VOA)",
+    "lisans": "Public domain",
+    "ne": "Türkiye Cumhuriyeti Anayasa Mahkemesi binası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -95,6 +131,25 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Haberlerimize devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "00e3zN9AB1A",
+   "ljaRwy9UVko",
+   "QlrXrGR2gb0",
+   "JvmLROnSx5s",
+   "Jc8nHn9fmp8"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg/1280px-Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg",
+    "kim": "Bjoertvedt",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Bariç mühimmat fabrikasının havadan görünümü"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -135,7 +190,12 @@
    "oAO3zno7Y20",
    "dIr6PxTfJA0",
    "uLk20O_jk5s",
-   "sLAGLFw2SIs"
+   "sLAGLFw2SIs",
+   "aDghYo6R3do",
+   "RlCMCIUMK6E",
+   "RQVd2-3e1xA",
+   "JvmLROnSx5s",
+   "Iq7jHx06sl4"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -188,7 +248,12 @@
    "9_PNbzH4Flc",
    "odTJMmxw9XA",
    "KW0zeD9VJ1U",
-   "xMaUuITKXJ8"
+   "xMaUuITKXJ8",
+   "uSUgkAKSLfI",
+   "kM0aJ2xXPqY",
+   "d1veORh-fpg",
+   "JVtKj0S3d8c",
+   "7k3Cr2X867o"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -233,7 +298,12 @@
    "Yl3E13sEYnE",
    "S7cHgZljWrc",
    "HLca4tUsDCM",
-   "4gC95y9KICY"
+   "4gC95y9KICY",
+   "nm7VSbE1ioE",
+   "iu9ZC7XP244",
+   "XtUDUbJIx54",
+   "Pzydys7u0Ow",
+   "PaN6f1DC4B4"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -273,7 +343,12 @@
    "Od_esrrqQLE",
    "AfKkRD9H1fM",
    "3gqei-_8LDE",
-   "uSUgkAKSLfI"
+   "uSUgkAKSLfI",
+   "uLk20O_jk5s",
+   "jYLuYRhXXRM",
+   "jK5cU3vHXwA",
+   "fxyEHLE14Pc",
+   "figI_ki8wvQ"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -307,7 +382,12 @@
    "ZtQhqkBL444",
    "z2-AWjubLVg",
    "qFYtEp_HBVU",
-   "ljaRwy9UVko"
+   "ljaRwy9UVko",
+   "iu9ZC7XP244",
+   "fpfKFXp2D-M",
+   "JvmLROnSx5s",
+   "JVtKj0S3d8c",
+   "DN4Htkc6U-c"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -347,8 +427,19 @@
    "ImgcoJjreQ8",
    "aDghYo6R3do",
    "QlrXrGR2gb0",
-   "aM0syhfD-GE"
-  ]
+   "aM0syhfD-GE",
+   "oAO3zno7Y20",
+   "dIr6PxTfJA0",
+   "VZtszuv68xU",
+   "lTBOAIesrmQ",
+   "JvmLROnSx5s"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-market-kedisine-tekme-atan-supheliye-2-ay-barinakta-tem",
@@ -485,7 +576,9 @@
    "USBIOrFZPCg",
    "PaN6f1DC4B4",
    "HLca4tUsDCM",
-   "AMvvrcVUq9I"
+   "AMvvrcVUq9I",
+   "4gC95y9KICY",
+   "2h5RYIk_aA0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -626,7 +719,19 @@
    "odTJMmxw9XA",
    "aM0syhfD-GE",
    "k-AgDTd_Eig"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/TR.AY.Aydin_2011-10-03_filling-station_17_3x2-R.jpg/1280px-TR.AY.Aydin_2011-10-03_filling-station_17_3x2-R.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:TR.AY.Aydin_2011-10-03_filling-station_17_3x2-R.jpg",
+    "kim": "Roy Egloff",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Aydın'da bir akaryakıt istasyonu"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "il": null,
@@ -826,7 +931,8 @@
    "HLca4tUsDCM",
    "4gC95y9KICY",
    "sLAGLFw2SIs",
-   "7qwrXmIWRfY"
+   "7qwrXmIWRfY",
+   "KSi2NRfeBvo"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -990,7 +1096,9 @@
    "TCOZTwv5ToY",
    "jYLuYRhXXRM",
    "byEZ5tU0pgY",
-   "MG8zXkL_9i0"
+   "MG8zXkL_9i0",
+   "sOqwCJBibks",
+   "KSi2NRfeBvo"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1450,7 +1558,8 @@
    "Pg92Th_A0Kc",
    "AMvvrcVUq9I",
    "Jc8nHn9fmp8",
-   "-nKKjoGYRdI"
+   "-nKKjoGYRdI",
+   "TCOZTwv5ToY"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1553,7 +1662,9 @@
    "geOE4DaG00s",
    "_SkOQzvrDcI",
    "USBIOrFZPCg",
-   "CPKSMsga5Nw"
+   "CPKSMsga5Nw",
+   "-nKKjoGYRdI",
+   "koGxns0Ydjs"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1605,7 +1716,8 @@
    "Ni71fVuOxIg",
    "JVtKj0S3d8c",
    "7T1jDQeJuKU",
-   "7SBnuNuOQzM"
+   "7SBnuNuOQzM",
+   "MG8zXkL_9i0"
   ],
   "gorsel_ai": {
    "surum": 5,
