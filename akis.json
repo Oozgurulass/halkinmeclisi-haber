@@ -84,7 +84,19 @@
   "kaynaklar": [
    "https://www.hurriyet.com.tr/dunya/iran-hurmuz-bogazinda-7-tanker-mayina-carpti-43432719",
    "https://www.nethaber.com.tr/haber/hurmuz-bogazinda-7-petrol-tankeri-mayina-carpti-1081601"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg/1280px-Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg",
+    "kim": "MODIS Land Rapid Response Team, NASA GSFC",
+    "lisans": "Public domain",
+    "ne": "Hürmüz Boğazı uydu görüntüsü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261231-mevduat-guvencesi-1-6-milyon",
