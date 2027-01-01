@@ -27,10 +27,17 @@
    "bMYuww8lqQI"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Empty_road_in_Istanbul_city.JPG/1280px-Empty_road_in_Istanbul_city.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Empty_road_in_Istanbul_city.JPG",
+    "kim": "Ibrahim Husain Meraj",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İşkur binası ve sokak görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -956,10 +963,6 @@
    "https://www.nethaber.com.tr/haber/denizlide-cikan-yanginda-oglunu-kurtarmak-isteyen-baba-hayatini-1082456"
   ],
   "video_elenen": [
-   "aM0syhfD-GE",
-   "VZtszuv68xU",
-   "PzHD3uiVhSk",
-   "MG8zXkL_9i0",
    "M1Goya9nnG0",
    "arNFwHkXGJE",
    "KSi2NRfeBvo",
@@ -995,7 +998,11 @@
    "2uJlb_0KuJ0",
    "v1pfAYycYos",
    "ntp5zNDAQ-Q",
-   "lf2sp6OE028"
+   "lf2sp6OE028",
+   "lTBOAIesrmQ",
+   "koGxns0Ydjs",
+   "kkgfBMbcFF8",
+   "beT84ckW_mI"
   ],
   "gorsel_ai": {
    "surum": 5,
