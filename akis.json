@@ -54,6 +54,25 @@
    "kapanis": "Futbol dünyasındaki tüm transfer gelişmelerini sizlere aktarmaya devam edeceğiz.",
    "gecis": "Spor gündemindeki gelişmelerle bültenimize devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "l0Ooa7ROnT4",
+   "fpfKFXp2D-M",
+   "PaN6f1DC4B4",
+   "Lk2lENOqqzQ",
+   "y9OLYpqxXbg"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Just_a_soccer_ball_%2834782492153%29.jpg/1280px-Just_a_soccer_ball_%2834782492153%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Just_a_soccer_ball_(34782492153).jpg",
+    "kim": "bluesbby from Mountain View, USA",
+    "lisans": "CC BY 2.0",
+    "ne": "Zemin üzerinde duran futbol topu"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -88,6 +107,21 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimize hava durumu tahminleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "7qwrXmIWRfY"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hot_air_balloon_in_Cappadocia_02.jpg/1280px-Hot_air_balloon_in_Cappadocia_02.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_in_Cappadocia_02.jpg",
+    "kim": "Bernard Gagnon",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Kapadokya'da peri bacaları üzerinde süzülen sıcak hava balonu"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -120,6 +154,16 @@
    "kapanis": "Halkın Meclisi TV ana haber bülteni sona erdi, gelişmelerle yeniden karşınızda olacağız.",
    "gecis": "Ekonomi ve tarım başlıklarıyla devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "bwx_KO6v36E",
+   "kAdPc6XLnjc"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -152,6 +196,25 @@
    "kapanis": "Su kaynaklarımızın geleceğini korumak adına atılacak adımları takip etmeye devam edeceğiz.",
    "gecis": "Ekonomi bülteniyle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "xZzuDazYx4A",
+   "qFYtEp_HBVU",
+   "zDpSEJmzodA",
+   "u_YwCwCWZhU",
+   "lTBOAIesrmQ"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/%C4%B0zmir_Institute_of_Technology.jpg/1280px-%C4%B0zmir_Institute_of_Technology.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:%C4%B0zmir_Institute_of_Technology.jpg",
+    "kim": "Ayratayrat",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İzmir Yüksek Teknoloji Enstitüsü binası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -184,6 +247,22 @@
    "kapanis": "Halkın Meclisi TV haber merkezi gündemi takip etmeyi sürdürecek.",
    "gecis": "Ekonomi bülteni farklı gelişmelerle devam ediyor.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "RMx1jTu86z8",
+   "bMYuww8lqQI"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Empty_pasta_shelves_at_a_supermarket_during_COVID-19_pandemic_in_Izmir.jpg/1280px-Empty_pasta_shelves_at_a_supermarket_during_COVID-19_pandemic_in_Izmir.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Empty_pasta_shelves_at_a_supermarket_during_COVID-19_pandemic_in_Izmir.jpg",
+    "kim": "Maurice Flesier",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Süpermarket rafı"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -218,7 +297,14 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimiz diğer önemli başlıklarla devam ediyor.",
    "basla": "0"
-  }
+  },
+  "video_elenen": [
+   "7qwrXmIWRfY",
+   "MjJdevjw7_g",
+   "y9OLYpqxXbg",
+   "xvHak6M_ZfI",
+   "xqFC3HzvOxI"
+  ]
  },
  {
   "no": "20270101-hatay-daki-gida-denetiminde-olu-fare-ve-siyah-sunger-bu",
@@ -301,7 +387,12 @@
    "zDpSEJmzodA",
    "EQGjLyCWP24",
    "9_PNbzH4Flc",
-   "7T1jDQeJuKU"
+   "7T1jDQeJuKU",
+   "3lq0d7ASLyc",
+   "-aLDQtto0-E",
+   "SvxGziVM2Mw",
+   "JvmLROnSx5s",
+   "9squwZKsIWo"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -397,7 +488,12 @@
    "xvHak6M_ZfI",
    "xEgNNrkbszY",
    "k-AgDTd_Eig",
-   "Tns7LO5fCQI"
+   "Tns7LO5fCQI",
+   "VFQfJEjKMA0",
+   "Sekg290_k5Q",
+   "zwxJ4ifzPp8",
+   "u_YwCwCWZhU",
+   "oXSwPqCprBQ"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -451,7 +547,8 @@
    "l0Ooa7ROnT4",
    "TCOZTwv5ToY",
    "3gqei-_8LDE",
-   "3Huw7wTI9W0"
+   "3Huw7wTI9W0",
+   "1P3lkcvVmyY"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -539,7 +636,8 @@
    "Jc8nHn9fmp8",
    "8cAPNB7zbRg",
    "0cItCZdtZMY",
-   "kAdPc6XLnjc"
+   "kAdPc6XLnjc",
+   "SvxGziVM2Mw"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -873,7 +971,8 @@
    "Jc8nHn9fmp8",
    "GEUJM9lJcbM",
    "AuFFHfdbEVI",
-   "9_PNbzH4Flc"
+   "9_PNbzH4Flc",
+   "SvxGziVM2Mw"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1081,7 +1180,8 @@
    "8BdwubBpj1M",
    "4gC95y9KICY",
    "kAdPc6XLnjc",
-   "l0Ooa7ROnT4"
+   "l0Ooa7ROnT4",
+   "SvxGziVM2Mw"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1526,7 +1626,9 @@
    "-2L92HTrM3Q",
    "81ZcJj6wGHo",
    "oL756tYQlAk",
-   "kAdPc6XLnjc"
+   "kAdPc6XLnjc",
+   "VFQfJEjKMA0",
+   "8m79GuoY7n4"
   ]
  },
  {
@@ -1661,7 +1763,8 @@
    "3ndDU70z2QQ",
    "0eDu9rSPjLA",
    "KzxTjuMXiXw",
-   "ju6O3wckDdU"
+   "ju6O3wckDdU",
+   "U9RxfgTX69Y"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2163,7 +2266,8 @@
    "IdBP9lpb6aQ",
    "KzxTjuMXiXw",
    "R3teRH4-2fE",
-   "-2L92HTrM3Q"
+   "-2L92HTrM3Q",
+   "2vrxSIFnDy8"
   ]
  },
  {
