@@ -1,5 +1,55 @@
 [
  {
+  "no": "20261231-msb-50-bin-personel",
+  "baslik": "Kara Kuvvetleri KPSS'siz 50 bin uzman erbaş ve sözleşmeli er alacak",
+  "ozet": "Alınacakların yarısı uzman erbaş, yarısı sözleşmeli er olacak. Başvurular 4 Ocak'ta açılacak, 28 Ocak'ta bitecek.",
+  "metin": "Kara Kuvvetleri Komutanlığı için 50 bin yeni personel alınacak. Kararı Millî Savunma Bakanlığı Sözcüsü Tuğamiral Zeki Aktürk, bakanlığın haftalık basın toplantısında duyurdu.\n\nAlımın 25 bini uzman erbaş, 25 bini sözleşmeli er kadrosu için yapılacak. İki kadroda da KPSS puanı aranmayacak.\n\n## Başvuru ne zaman?\n\nBaşvurular 4 Ocak 2027 Pazartesi günü açılacak. Son gün 28 Ocak 2027 Perşembe. İki kadro için de aynı tarihler geçerli.\n\nSeçim sınavları nisan, mayıs ve haziran aylarında yapılacak. Sınav merkezleri Ankara, Diyarbakır, Erzurum, İstanbul, İzmir ve Samsun olacak.\n\n## Başvurmak isteyen ne yapmalı?\n\nYaş, öğrenim ve sağlık gibi şartlar incelediğimiz haberlerde yer almıyor. Haberlere göre ayrıntılar bakanlığın yayımlayacağı temin kılavuzunda bulunacak. Bu yüzden başvurudan önce kılavuzu okumak ve şartları taşıyıp taşımadığınıza bakmak gerekiyor.\n\nBaşvuru ayrıntıları bakanlığın Personel Temin Sistemi üzerinden izlenebilecek. Maaş ve sözleşme süresi için de resmî kılavuzu esas almak en doğrusu.\n\nBaşvuruyu son güne bırakmamakta yarar var.",
+  "kategori": "Türkiye",
+  "il": null,
+  "olay_tarihi": "2026-12-31",
+  "son_gun": "2027-01-28",
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Turkish Land Forces soldiers",
+   "Turkish Army parade"
+  ],
+  "gorsel": {
+   "buyuk": "50 bin",
+   "kucuk": "uzman erbaş ve sözleşmeli er alınacak",
+   "simge": "kisi"
+  },
+  "kaynaklar": [
+   "https://www.haber7.com/guncel/haber/3689509-msb-50-bin-personel-alacak-uzman-erbas-ve-sozlesmeli-er-basvuru-tarihleri-aciklandi",
+   "https://www.haber61.net/gundem/msb-50-bin-personel-alacak-basvurular-4-ocak-ta-basliyor/654563"
+  ]
+ },
+ {
+  "no": "20270101-yemen-taiz-cami",
+  "baslik": "Yemen'in Taiz kentinde cuma namazı sırasında bir cami vuruldu",
+  "ozet": "Yerel yetkililer onlarca ölü ve yaralı olduğunu bildirdi, kesin sayı vermedi. Yemen ordusu saldırıdan Husileri sorumlu tuttu.",
+  "metin": "Yemen'in Taiz kentinde bir cami, 1 Ocak Cuma günü namaz sırasında bombalandı. Saldırının hedefi kent merkezindeki Ukbe bin Nafi Camisi oldu.\n\nKentteki kuşatmayı izleyen resmî ofis, onlarca kişinin öldüğünü veya yaralandığını bildirdi. Ölü ve yaralı sayısı ayrı ayrı açıklanmadı. Bu yüzden can kaybının kesin sayısı henüz bilinmiyor.\n\n## Kim sorumlu tutuluyor?\n\nOfis, camiyi Husilerin bombaladığını söyledi. Yemen ordusunun sözcüsü Macid en-Nuzeyli de Husileri suçladı ve saldırıyı savaş suçu olarak niteledi. Bir habere göre cami topçu ateşiyle vuruldu.\n\nBu açıklamalar çatışmanın bir tarafından geliyor. Öğleden sonra yayımlanan haberlerde Husilerin konuyla ilgili bir açıklama yapmadığı belirtildi. Bağımsız bir doğrulama da yer almadı.\n\n## Taiz'de ne oluyor?\n\nTaiz, 2015'ten beri Husilerin kuşatması altında. Kente giden yollar 2024'te kısmen açılmıştı. Haberlere göre bütün yollar Ekim 2026'da yeniden kapandı. Hükümet güçleri ile Husiler arasındaki çatışmalar ise Temmuz 2026'da tekrar başladı.\n\nAynı ofisin 31 Aralık'ta verdiği bilgiye göre kentte ağustos ile aralık ayları arasında 224 sivil öldü, 869 sivil yaralandı. Ölenlerin 60'ı çocuktu.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Taiz Yemen city view",
+   "Taiz"
+  ],
+  "gorsel": {
+   "buyuk": "Taiz",
+   "kucuk": "Yemen'de cuma namazında cami vuruldu",
+   "simge": "dunya"
+  },
+  "kaynaklar": [
+   "https://www.sozcu.com.tr/goruntuler-dehset-verici-cok-sayida-olu-var-cuma-namazi-kilan-cemaati-bombaladilar-p395474",
+   "https://www.sondakika.com/guncel/haber-yemenli-ofise-gore-husiler-taiz-de-camiyi-20582934/"
+  ]
+ },
+ {
   "no": "20270101-gss-primi-2027",
   "baslik": "Genel sağlık sigortası primi 1 Ocak'ta aylık yaklaşık 2 bin 578 liraya çıktı",
   "ozet": "Sigortası olmayan ve primini kendi ödeyenlerin aylık borcu yeni asgari ücretle birlikte arttı. Primi belirleyen gelir testinin sınırı da yükseldi.",
