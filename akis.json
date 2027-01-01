@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://www.haberler.com/guncel/cammu-kesmir-basbakani-cigda-30-kisinin-cansiz-20582199-haberi/",
    "https://www.sabah.com.tr/dunya/hindistanda-cig-faciasi-65-olu-7733954"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Chowgan_ground_in_Kishtwar%2C_Jammu%2C_India_%28crop%29.jpg/1280px-Chowgan_ground_in_Kishtwar%2C_Jammu%2C_India_%28crop%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Chowgan_ground_in_Kishtwar,_Jammu,_India_(crop).jpg",
+    "kim": "Pradeep Parihar ( website ) Derivative work: UnpetitproleX",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Keşmir'de karlı dağlar ve karla kaplı zemin"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-kdv-teblig-degisiklik",
