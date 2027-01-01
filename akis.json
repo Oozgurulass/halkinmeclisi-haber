@@ -29,6 +29,25 @@
    "kapanis": "Halkın Meclisi TV bağımsız ve tarafsız haberciliğe devam edecek.",
    "gecis": "Bültenimize ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "Sekg290_k5Q",
+   "2vrxSIFnDy8",
+   "gXVTnJuk6W4",
+   "SvxGziVM2Mw",
+   "6S4DHNvlZ0k"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Konya_Valili%C4%9Fi_-_Governorship_of_Konya.JPG/1280px-Konya_Valili%C4%9Fi_-_Governorship_of_Konya.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Konya_Valili%C4%9Fi_-_Governorship_of_Konya.JPG",
+    "kim": "Zeynel Cebeci",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Konya Valiliği binasının gece görünümü"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -61,6 +80,25 @@
    "kapanis": "Bilimsel araştırmalara hız kazandırması beklenen yeni düzenlemenin detayları bu şekilde.",
    "gecis": "Ekonomi dünyasındaki diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "kkgfBMbcFF8",
+   "zDpSEJmzodA",
+   "qFYtEp_HBVU",
+   "nm7VSbE1ioE",
+   "iu9ZC7XP244"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/WikiGap_Ankara%2C_Turkey_20221008_%2883%29.jpg/1280px-WikiGap_Ankara%2C_Turkey_20221008_%2883%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:WikiGap_Ankara,_Turkey_20221008_(83).jpg",
+    "kim": "Zafer",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Ankara'da teknoloji ve araştırmacıların bulunduğu toplantı"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -95,6 +133,25 @@
    "kapanis": "Sağlıklı ve huzurlu günler dileriz.",
    "gecis": "Sağlık gündemindeki bu önemli gelişmenin ardından şimdi ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "2u1ckzI5a7A",
+   "LNV-bCf1ivI",
+   "v1pfAYycYos",
+   "koGxns0Ydjs",
+   "XtUDUbJIx54"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Influenza_Virus.jpg/1280px-Influenza_Virus.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Influenza_Virus.jpg",
+    "kim": "NIAID",
+    "lisans": "CC BY 2.0",
+    "ne": "Grip ve solunum yolu virüsü illüstrasyonu"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -131,7 +188,14 @@
    "kapanis": "Bağımsız ve tarafsız haber bültenimiz devam ediyor.",
    "gecis": "Ekonomi ve altyapı gelişmelerinin ardından gündemdeki diğer başlıklarla devam ediyoruz.",
    "basla": "0"
-  }
+  },
+  "video_elenen": [
+   "bMYuww8lqQI",
+   "nm7VSbE1ioE",
+   "ju6O3wckDdU",
+   "iu9ZC7XP244",
+   "KzxTjuMXiXw"
+  ]
  },
  {
   "no": "20270101-gumus-ons-fiyati-2026-yilinda-yuzde-40-6-deger-kaybetti",
@@ -163,7 +227,14 @@
    "kapanis": "Piyasa gelişmelerini ve küresel ekonomideki yansımaları aktarmaya devam edeceğiz.",
    "gecis": "Piyasalardaki son durumu aktardıktan sonra bültenimize diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
-  }
+  },
+  "video_elenen": [
+   "xvHak6M_ZfI",
+   "uSpYwru0eLo",
+   "ntp5zNDAQ-Q",
+   "beT84ckW_mI",
+   "PzHD3uiVhSk"
+  ]
  },
  {
   "no": "20270101-kucuk-hacimli-motorlu-bisikletler-zorunlu-sigorta-kapsa",
@@ -197,7 +268,14 @@
    "kapanis": "Trafikte güvenliğin artırılması amacıyla başlatılan sigorta uygulamasının detaylarını aktardık.",
    "gecis": "Ekonomi bültenine diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
-  }
+  },
+  "video_elenen": [
+   "zDpSEJmzodA",
+   "lf2sp6OE028",
+   "kmVnvJFNlY0",
+   "bwx_KO6v36E",
+   "Sekg290_k5Q"
+  ]
  },
  {
   "no": "20270101-trump-komunist-kontrol-yasasi",
@@ -222,6 +300,13 @@
   "kaynaklar": [
    "https://www.cumhuriyet.com.tr/dunya/trump-tan-soguk-savas-kararnamesi-komunist-kontrol-yasasi-ni-imzaladi-2569733",
    "https://haberiniz.com.tr/trump-soguk-savas-yasasini-yeniden-devreye-soktu-castrodan-yanit-geldi"
+  ],
+  "video_elenen": [
+   "xMaUuITKXJ8",
+   "fpfKFXp2D-M",
+   "byEZ5tU0pgY",
+   "RMx1jTu86z8",
+   "zwxJ4ifzPp8"
   ]
  },
  {
@@ -260,7 +345,12 @@
    "fpfKFXp2D-M",
    "PaN6f1DC4B4",
    "Lk2lENOqqzQ",
-   "y9OLYpqxXbg"
+   "y9OLYpqxXbg",
+   "xvHak6M_ZfI",
+   "xMaUuITKXJ8",
+   "nm7VSbE1ioE",
+   "iu9ZC7XP244",
+   "fesvTWesB1Y"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -309,7 +399,12 @@
    "basla": "0"
   },
   "video_elenen": [
-   "7qwrXmIWRfY"
+   "7qwrXmIWRfY",
+   "fQxYlx3PDQ0",
+   "u_YwCwCWZhU",
+   "1P3lkcvVmyY",
+   "zDpSEJmzodA",
+   "xZzuDazYx4A"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -402,7 +497,12 @@
    "qFYtEp_HBVU",
    "zDpSEJmzodA",
    "u_YwCwCWZhU",
-   "lTBOAIesrmQ"
+   "lTBOAIesrmQ",
+   "kmVnvJFNlY0",
+   "aM0syhfD-GE",
+   "QrseX8cDigM",
+   "M1Goya9nnG0",
+   "LNV-bCf1ivI"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -503,7 +603,12 @@
    "MjJdevjw7_g",
    "y9OLYpqxXbg",
    "xvHak6M_ZfI",
-   "xqFC3HzvOxI"
+   "xqFC3HzvOxI",
+   "l0Ooa7ROnT4",
+   "kmVnvJFNlY0",
+   "kkgfBMbcFF8",
+   "k-AgDTd_Eig",
+   "fQxYlx3PDQ0"
   ]
  },
  {
@@ -592,7 +697,9 @@
    "-aLDQtto0-E",
    "SvxGziVM2Mw",
    "JvmLROnSx5s",
-   "9squwZKsIWo"
+   "9squwZKsIWo",
+   "9aTI0lACeMs",
+   "6pI7hg5J1kU"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -693,7 +800,12 @@
    "Sekg290_k5Q",
    "zwxJ4ifzPp8",
    "u_YwCwCWZhU",
-   "oXSwPqCprBQ"
+   "oXSwPqCprBQ",
+   "l8b8XCo2VFk",
+   "kmVnvJFNlY0",
+   "kkgfBMbcFF8",
+   "geOE4DaG00s",
+   "gUM315xhpEk"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1282,7 +1394,8 @@
    "6pI7hg5J1kU",
    "2uJlb_0KuJ0",
    "8CZSyEkBK_A",
-   "2vrxSIFnDy8"
+   "2vrxSIFnDy8",
+   "K9Rd4qIA59w"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1703,7 +1816,8 @@
    "ImgcoJjreQ8",
    "FJFTvu_2Vys",
    "8BdwubBpj1M",
-   "0NwRp5GNx3M"
+   "0NwRp5GNx3M",
+   "K9Rd4qIA59w"
   ],
   "gorsel_ai": {
    "surum": 5,
