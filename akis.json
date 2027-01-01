@@ -38,14 +38,22 @@
    "JVtKj0S3d8c",
    "81ZcJj6wGHo",
    "4yK7si7J7oY",
-   "4xMw6c3Di3k"
+   "4xMw6c3Di3k",
+   "0eDu9rSPjLA",
+   "0cItCZdtZMY"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Star_Trails_over_Milad_Tower.jpg/1280px-Star_Trails_over_Milad_Tower.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Star_Trails_over_Milad_Tower.jpg",
+    "kim": "Salehi1990mohsen",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Tahran Milad Kulesi ve yıldız izleri"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
