@@ -35,7 +35,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "9QcqjABXDOo",
+   "0eDu9rSPjLA",
+   "xZzuDazYx4A",
+   "vpmkGLzyQNU",
+   "v1pfAYycYos"
+  ]
  },
  {
   "no": "20270101-ukrayna-rusya-ihlal-suclamasi",
@@ -73,7 +80,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "arIsjq1ut78",
+   "9aTI0lACeMs",
+   "xMaUuITKXJ8",
+   "jYLuYRhXXRM",
+   "8cAPNB7zbRg"
+  ]
  },
  {
   "no": "20270101-trump-kuba-iha-florida-evi",
@@ -111,7 +125,14 @@
    },
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "xMaUuITKXJ8",
+   "zwxJ4ifzPp8",
+   "xEgNNrkbszY",
+   "kmVnvJFNlY0",
+   "kkgfBMbcFF8"
+  ]
  },
  {
   "no": "20261230-ticaret-bakanligi-245-personel",
@@ -221,7 +242,10 @@
    "xEgNNrkbszY",
    "uSpYwru0eLo",
    "qFYtEp_HBVU",
-   "RMx1jTu86z8"
+   "RMx1jTu86z8",
+   "MjJdevjw7_g",
+   "DN4Htkc6U-c",
+   "8CZSyEkBK_A"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -350,7 +374,12 @@
    "fesvTWesB1Y",
    "dIr6PxTfJA0",
    "bwx_KO6v36E",
-   "QlrXrGR2gb0"
+   "QlrXrGR2gb0",
+   "KTqbTfQr9YE",
+   "BIdg-Np9M4g",
+   "AuFFHfdbEVI",
+   "9squwZKsIWo",
+   "9QcqjABXDOo"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -515,7 +544,8 @@
    "9aTI0lACeMs",
    "8m79GuoY7n4",
    "8CZSyEkBK_A",
-   "080xTUKuX-0"
+   "080xTUKuX-0",
+   "1dSKkZCBNxc"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -582,7 +612,8 @@
    "1P3lkcvVmyY",
    "1Aj4-CZDZyM",
    "Q-7U3_CReoY",
-   "9QcqjABXDOo"
+   "9QcqjABXDOo",
+   "dPiPCN3ed6M"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -720,7 +751,8 @@
    "DN4Htkc6U-c",
    "8cAPNB7zbRg",
    "4yK7si7J7oY",
-   "-2L92HTrM3Q"
+   "-2L92HTrM3Q",
+   "dPiPCN3ed6M"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -787,7 +819,8 @@
    "VFQfJEjKMA0",
    "KHfQBN_7pKo",
    "EQGjLyCWP24",
-   "-aLDQtto0-E"
+   "-aLDQtto0-E",
+   "dPiPCN3ed6M"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -861,7 +894,10 @@
    "3Huw7wTI9W0",
    "1P3lkcvVmyY",
    "0eDu9rSPjLA",
-   "-aLDQtto0-E"
+   "-aLDQtto0-E",
+   "1dSKkZCBNxc",
+   "-TU2Mn_l3Q4",
+   "-VlMJcvhLEc"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -925,7 +961,12 @@
    "KSi2NRfeBvo",
    "JvmLROnSx5s",
    "9QcqjABXDOo",
-   "8CZSyEkBK_A"
+   "8CZSyEkBK_A",
+   "4xMw6c3Di3k",
+   "3lq0d7ASLyc",
+   "1dSKkZCBNxc",
+   "0eDu9rSPjLA",
+   "-2L92HTrM3Q"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -990,7 +1031,8 @@
    "bHEMnbrhSfs",
    "KHfQBN_7pKo",
    "JVtKj0S3d8c",
-   "81ZcJj6wGHo"
+   "81ZcJj6wGHo",
+   "dPiPCN3ed6M"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1277,7 +1319,8 @@
    "9Cl2gmGo4cQ",
    "6S4DHNvlZ0k",
    "3Huw7wTI9W0",
-   "Q-7U3_CReoY"
+   "Q-7U3_CReoY",
+   "1dSKkZCBNxc"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1331,11 +1374,17 @@
    "baslik": "Restorandaki fareyi gören zabıta çileden çıktı: \"Bu kabul edilemez"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%C4%B0SKENDERUN_-_panoramio.jpg/1280px-%C4%B0SKENDERUN_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:%C4%B0SKENDERUN_-_panoramio.jpg",
+    "kim": "nurettingülay(from T…",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "İskenderun caddesi ve palmiyeler"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   }
  },
  {
@@ -1381,13 +1430,21 @@
    "JvmLROnSx5s",
    "9squwZKsIWo",
    "9aTI0lACeMs",
-   "6pI7hg5J1kU"
+   "6pI7hg5J1kU",
+   "tNg1jrg5GOI"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/%C3%87%C3%9C_T%C4%B1p_Fak%C3%BCltesi_Balcal%C4%B1_Hastanesi_02.jpg/1280px-%C3%87%C3%9C_T%C4%B1p_Fak%C3%BCltesi_Balcal%C4%B1_Hastanesi_02.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:%C3%87%C3%9C_T%C4%B1p_Fak%C3%BCltesi_Balcal%C4%B1_Hastanesi_02.jpg",
+    "kim": "Zeynel Cebeci",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Çukurova Üniversitesi Tıp Fakültesi Balcalı Hastanesi"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -1502,7 +1559,9 @@
    "3lq0d7ASLyc",
    "3Huw7wTI9W0",
    "1P3lkcvVmyY",
-   "Q-7U3_CReoY"
+   "Q-7U3_CReoY",
+   "tNg1jrg5GOI",
+   "dPiPCN3ed6M"
   ],
   "gorsel_ai": {
    "surum": 4,
