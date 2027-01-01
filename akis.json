@@ -31,6 +31,17 @@
    "kapanis": "Halk sağlığını tehlikeye atan bu tür ihlallere karşı denetimlerin sürmesi bekleniyor.",
    "gecis": "Bültenimize ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "gercek_video": {
+   "no": "2vrxSIFnDy8",
+   "kanal": "İhlas Haber Ajansı",
+   "baslik": "Restorandaki fareyi gören zabıta çileden çıktı: \"Bu kabul edilemez"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -63,6 +74,19 @@
    "kapanis": "Sağlık alanındaki gelişmeleri tarafsız bir şekilde aktarmaya devam edeceğiz.",
    "gecis": "Bültenimiz ekonomi haberleriyle devam ediyor.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "LNV-bCf1ivI",
+   "zDpSEJmzodA",
+   "EQGjLyCWP24",
+   "9_PNbzH4Flc",
+   "7T1jDQeJuKU"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -97,6 +121,23 @@
    "kapanis": "Kazada hayatını kaybeden tüm vatandaşlarımıza Allah'tan rahmet, yaralılara acil şifalar diliyoruz.",
    "gecis": "Bülbülümüz günün diğer önemli gelişmeleriyle devam ediyor.",
    "basla": "0"
+  },
+  "gercek_video": {
+   "no": "EQGjLyCWP24",
+   "kanal": "İhlas Haber Ajansı",
+   "baslik": "Erzurum'daki facianın ardından Adli Tıp Kurumu önünde yürek yakan görüntüler"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Nene_Hatun_Historical_National_Park.jpg/1280px-Nene_Hatun_Historical_National_Park.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Nene_Hatun_Historical_National_Park.jpg",
+    "kim": "Muhammed Yahya Kaya",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Erzurum Nene Hatun Tarihi Milli Parkı kış manzarası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -129,6 +170,25 @@
    "kapanis": "Ulaşım planlarınızı gözden geçirmeyi unutmayın, yarın yeniden görüşmek üzere.",
    "gecis": "Şimdi ekonomideki son gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "qFYtEp_HBVU",
+   "xvHak6M_ZfI",
+   "xEgNNrkbszY",
+   "k-AgDTd_Eig",
+   "Tns7LO5fCQI"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ulus_Ankara_Metro_istasyonu_2023.jpg/1280px-Ulus_Ankara_Metro_istasyonu_2023.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ulus_Ankara_Metro_istasyonu_2023.jpg",
+    "kim": "Kaylorensen",
+    "lisans": "CC BY 4.0",
+    "ne": "Ankara metro istasyonu peronu"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -165,14 +225,19 @@
    "dIr6PxTfJA0",
    "c7iNBUHDTbY",
    "bwx_KO6v36E",
-   "WEFugFIS7Io"
+   "WEFugFIS7Io",
+   "l8b8XCo2VFk",
+   "l0Ooa7ROnT4",
+   "TCOZTwv5ToY",
+   "3gqei-_8LDE",
+   "3Huw7wTI9W0"
   ],
   "gorsel_ai": {
    "surum": 4,
    "resim": null,
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
@@ -209,7 +274,10 @@
    "fxyEHLE14Pc",
    "dIr6PxTfJA0",
    "Lk2lENOqqzQ",
-   "CPKSMsga5Nw"
+   "CPKSMsga5Nw",
+   "080xTUKuX-0",
+   "-YOikHRc6Wg",
+   "-VlMJcvhLEc"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -249,7 +317,8 @@
    "c2tr3kHRKJs",
    "Jc8nHn9fmp8",
    "8cAPNB7zbRg",
-   "0cItCZdtZMY"
+   "0cItCZdtZMY",
+   "kAdPc6XLnjc"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -647,7 +716,10 @@
    "ImgcoJjreQ8",
    "9_PNbzH4Flc",
    "7P13wOAxrvs",
-   "3ndDU70z2QQ"
+   "3ndDU70z2QQ",
+   "fQxYlx3PDQ0",
+   "KTqbTfQr9YE",
+   "8CZSyEkBK_A"
   ]
  },
  {
@@ -688,7 +760,9 @@
    "9squwZKsIWo",
    "9_PNbzH4Flc",
    "6pI7hg5J1kU",
-   "2uJlb_0KuJ0"
+   "2uJlb_0KuJ0",
+   "8CZSyEkBK_A",
+   "2vrxSIFnDy8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -784,7 +858,9 @@
    "lcIuAfFKp-s",
    "HLca4tUsDCM",
    "8BdwubBpj1M",
-   "4gC95y9KICY"
+   "4gC95y9KICY",
+   "kAdPc6XLnjc",
+   "l0Ooa7ROnT4"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -832,7 +908,8 @@
    "byEZ5tU0pgY",
    "Qu8FaL5aFlI",
    "PaN6f1DC4B4",
-   "0NwRp5GNx3M"
+   "0NwRp5GNx3M",
+   "ayClVeIT3Zc"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -893,7 +970,10 @@
    "7T1jDQeJuKU",
    "4gC95y9KICY",
    "3Huw7wTI9W0",
-   "1P3lkcvVmyY"
+   "1P3lkcvVmyY",
+   "ayClVeIT3Zc",
+   "U9RxfgTX69Y",
+   "KTqbTfQr9YE"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1224,7 +1304,8 @@
    "0NwRp5GNx3M",
    "-2L92HTrM3Q",
    "81ZcJj6wGHo",
-   "oL756tYQlAk"
+   "oL756tYQlAk",
+   "kAdPc6XLnjc"
   ]
  },
  {
@@ -1264,7 +1345,8 @@
    "hazir": null
   },
   "video_elenen": [
-   "uLk20O_jk5s"
+   "uLk20O_jk5s",
+   "l0Ooa7ROnT4"
   ]
  },
  {
@@ -1317,7 +1399,9 @@
    "ImgcoJjreQ8",
    "GEUJM9lJcbM",
    "7qwrXmIWRfY",
-   "7k3Cr2X867o"
+   "7k3Cr2X867o",
+   "ayClVeIT3Zc",
+   "U9RxfgTX69Y"
   ]
  },
  {
