@@ -23,7 +23,19 @@
    "https://www.turkgun.com/yasam/vanda-kar-yagisi-158-yerlesim-yerinin-yolu-kapandi/431412",
    "https://www.sabirgazetesi.com/van-hakkari-bitlis-ve-musta-260-yerlesim-yerinin-yolu-kardan-kapandi-1-ocak-2027",
    "https://www.vanhabergazetesi.com/yeni-yilin-ilk-gununde-vanda-kar-bilancosu-43-mahalle-ve-115-mezra-yolu-kapali"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bahcesaray_mosque.jpg/1280px-Bahcesaray_mosque.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Bahcesaray_mosque.jpg",
+    "kim": "Tadeáš Gregor",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Bahçesaray'da cami ve karla kaplı dağ manzarası"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-ukrayna-rusya-ihlal-suclamasi",
