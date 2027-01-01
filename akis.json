@@ -1,5 +1,30 @@
 [
  {
+  "no": "20270101-gss-primi-2027",
+  "baslik": "Genel sağlık sigortası primi 1 Ocak'ta aylık yaklaşık 2 bin 578 liraya çıktı",
+  "ozet": "Sigortası olmayan ve primini kendi ödeyenlerin aylık borcu yeni asgari ücretle birlikte arttı. Primi belirleyen gelir testinin sınırı da yükseldi.",
+  "metin": "Genel sağlık sigortası primini kendi cebinden ödeyenler için yeni tutar 1 Ocak 2027'de geçerli oldu. Aylık prim 1.981,80 liradan 2.577,96 liraya yükseldi. Artış ayda yaklaşık 596 lira. Bir yıllık toplam ise 30.935,52 lira ediyor.\n\n## Prim neden arttı?\n\nBu prim, brüt asgari ücretin yüzde 6'sı olarak hesaplanıyor. Brüt asgari ücret 2027 için 33.030 liradan 42.966 liraya çıktı. Asgari ücret artınca prim de aynı oranda, yani yaklaşık yüzde 30 arttı.\n\nHaberlerdeki yeni tutarlar, açıklanan asgari ücret üzerinden yapılan hesaba dayanıyor.\n\n## Gelir testi sınırı da değişti\n\nGelir testinde kişi başına düşen aylık gelire bakılıyor. Sınır, brüt asgari ücretin üçte biri. Bu tutar 11.010 liradan 14.322 liraya yükseldi.\n\nÖrneğin dört kişilik bir ailede toplam aylık gelir 50 bin liraysa kişi başına 12.500 lira düşer. Bu rakam geçen yılın sınırının üstünde, yeni sınırın ise altında kalıyor.\n\n## Vatandaş için ne demek, ne yapmalı?\n\nBir işte sigortalı çalışmayan ve ailesinden biri üzerinden sağlık hakkı bulunmayan kişiler bu konuya dikkat etmeli. Önce sigorta durumunuzu ve prim borcunuz olup olmadığını kontrol edin.\n\nGeliriniz düşükse veya son aylarda azaldıysa gelir testini sorun. Yeni sınır daha yüksek olduğu için geçen yıl sınırı az farkla aşanların durumu değişmiş olabilir. Kesin sonuç, hanenin gelirine göre yapılan inceleme ile belli olur. Kendi durumunuz için Sosyal Güvenlik Kurumu'na danışabilirsiniz.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "stethoscope",
+   "hospital corridor Turkey"
+  ],
+  "gorsel": {
+   "buyuk": "2.577,96 TL",
+   "kucuk": "aylık genel sağlık sigortası primi",
+   "simge": "kalp"
+  },
+  "kaynaklar": [
+   "https://dokuz8haber.net/yeni-asgari-ucret-1-ocak-2027de-yururluge-giriyor-prim-tazminat-ve-desteklerde-yeni-tutarlar",
+   "https://www.milligazete.com.tr/2027-asgari-ucret-sonrasi-issizlik-maasi-kac-tl-gss-primi-ne-kadar-kidem-tazminati-ve-stajyer-ucreti-kac-lira"
+  ]
+ },
+ {
   "no": "20270101-yargitay-farkli-zam",
   "baslik": "Yargıtay: İşveren, zam vermediği çalışana bunun haklı nedenini göstermek zorunda",
   "ozet": "Karar, iş arkadaşlarına zam yapılırken kendisine yapılmayan bir banka çalışanının davasında çıktı. Dosya yeniden incelenecek.",
