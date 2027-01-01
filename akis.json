@@ -122,10 +122,17 @@
    "baslik": "Depremin vurduğu  Van Muradiye'de konteyner kurulumu devam ediyor"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Muradiye-Waterfall_02.JPG/1280px-Muradiye-Waterfall_02.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Muradiye-Waterfall_02.JPG",
+    "kim": "TobiasGr",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Van'ın Muradiye ilçesindeki Muradiye Şelalesi"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
