@@ -60,7 +60,19 @@
   "kaynaklar": [
    "https://www.milligazete.com.tr/gumruk-muhafaza-memuru-alimi-2027-sartlari-neler-boy-siniri-mezuniyet-ve-kpss-puani-kac",
    "https://www.yenisafak.com/galeri/ozgun/ticaret-bakanligi-personel-alimi-2027-kpss-puaniyla-mulakatsiz-alim-yapilacak-kadrolar-ve-basvuru-sartlari-belli-oldu-4887087"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ankara%2C_K%C4%B1z%C4%B1lay_metro%2C_August_2023_signboard.jpg/1280px-Ankara%2C_K%C4%B1z%C4%B1lay_metro%2C_August_2023_signboard.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara,_K%C4%B1z%C4%B1lay_metro,_August_2023_signboard.jpg",
+    "kim": "Robot8A",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Ankara Kızılay İstasyonu tabelası"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-galata-yuruyusu-bitti",
