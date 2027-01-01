@@ -28,13 +28,25 @@
    "VZtszuv68xU",
    "vpmkGLzyQNU",
    "oAO3zno7Y20",
-   "kkgfBMbcFF8"
+   "kkgfBMbcFF8",
+   "dIr6PxTfJA0",
+   "aM0syhfD-GE",
+   "9squwZKsIWo",
+   "6pI7hg5J1kU",
+   "2uJlb_0KuJ0"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/%C5%9Eanl%C4%B1urfa_skyline.jpg/1280px-%C5%9Eanl%C4%B1urfa_skyline.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:%C5%9Eanl%C4%B1urfa_skyline.jpg",
+    "kim": "Damien Halleux Radermecker",
+    "lisans": "CC BY-SA 2.0",
+    "ne": "Şanlıurfa şehir silüeti ve genel görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -908,11 +920,6 @@
    "https://www.nethaber.com.tr/haber/denizlide-cikan-yanginda-oglunu-kurtarmak-isteyen-baba-hayatini-1082456"
   ],
   "video_elenen": [
-   "jYLuYRhXXRM",
-   "_8zeF16mawo",
-   "ImgcoJjreQ8",
-   "vpmkGLzyQNU",
-   "JvmLROnSx5s",
    "oAO3zno7Y20",
    "fesvTWesB1Y",
    "dIr6PxTfJA0",
@@ -947,7 +954,12 @@
    "CPKSMsga5Nw",
    "7ki-MFoYb0M",
    "7T1jDQeJuKU",
-   "-TU2Mn_l3Q4"
+   "-TU2Mn_l3Q4",
+   "3of53d3yulc",
+   "3ndDU70z2QQ",
+   "0eDu9rSPjLA",
+   "00e3zN9AB1A",
+   "-aLDQtto0-E"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -4227,7 +4239,6 @@
    "basla": "0"
   },
   "video_elenen": [
-   "lf2sp6OE028",
    "ljaRwy9UVko",
    "QlrXrGR2gb0",
    "JvmLROnSx5s",
@@ -4266,7 +4277,8 @@
    "6WtIYBDKxbQ",
    "fesvTWesB1Y",
    "080xTUKuX-0",
-   "bwx_KO6v36E"
+   "bwx_KO6v36E",
+   "00e3zN9AB1A"
   ],
   "gorsel_ai": {
    "surum": 4,
