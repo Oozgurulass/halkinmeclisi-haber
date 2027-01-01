@@ -347,10 +347,17 @@
    "vpmkGLzyQNU"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rusty%27s_Bullion_Bar_8.23_%2818%29.jpg/1280px-Rusty%27s_Bullion_Bar_8.23_%2818%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Rusty%27s_Bullion_Bar_8.23_(18).jpg",
+    "kim": "Eric Golub",
+    "lisans": "CC BY 2.0",
+    "ne": "Gümüp külçesi"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
