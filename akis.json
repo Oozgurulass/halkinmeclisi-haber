@@ -22,7 +22,26 @@
   "kaynaklar": [
    "https://www.cumhuriyet.com.tr/turkiye/1-ocak-itibariyla-basladi-tavuk-eti-ureticilerinden-turkiye-genelinde-uretimi-durdurma-karari-2569783",
    "https://www.haberturk.com/ekonomi/tavuk-eti-ureticilerinden-uretimi-durdurma-karari-3939440"
-  ]
+  ],
+  "video_elenen": [
+   "xMaUuITKXJ8",
+   "byEZ5tU0pgY",
+   "bwx_KO6v36E",
+   "-fwbAAkkzPM",
+   "xEgNNrkbszY"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%C4%B0nekler%2C_G%C3%B6yn%C3%BCk%2C_Bolu_2014.jpg/1280px-%C4%B0nekler%2C_G%C3%B6yn%C3%BCk%2C_Bolu_2014.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:%C4%B0nekler,_G%C3%B6yn%C3%BCk,_Bolu_2014.jpg",
+    "kim": "Hamdigumus",
+    "lisans": "CC0",
+    "ne": "Bolu Göynük'te otlayan inekler"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-guvenli-odeme-tapu",
@@ -47,6 +66,13 @@
   "kaynaklar": [
    "https://www.karar.com/ekonomi-haberleri/ev-arsa-ve-is-yeri-satislarinda-yeni-donem-tapu-devri-tamamlanmadan-2093783",
    "https://www.nefes.com.tr/ev-ve-arsa-alim-satiminda-yeni-donem-guvenli-odeme-sistemi-zorunlu-oldu-174946"
+  ],
+  "video_elenen": [
+   "Lk2lENOqqzQ",
+   "Od_esrrqQLE",
+   "JGrulbBWgb0",
+   "8m79GuoY7n4",
+   "3gqei-_8LDE"
   ]
  },
  {
@@ -72,7 +98,12 @@
   "kaynaklar": [
    "https://www.ntv.com.tr/turkiye/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi-1758303",
    "https://www.cnnturk.com/turkiye/muradiyede-deprem-karari-okullar-1-hafta-tatil-3519838"
-  ]
+  ],
+  "gercek_video": {
+   "no": "_kz9IvRHSGM",
+   "kanal": "İhlas Haber Ajansı",
+   "baslik": "Depremin vurduğu  Van Muradiye'de konteyner kurulumu devam ediyor"
+  }
  },
  {
   "no": "20270101-kilimli-madenci-arama",
@@ -109,7 +140,12 @@
    "arNFwHkXGJE",
    "RlCMCIUMK6E",
    "KSi2NRfeBvo",
-   "IlHdH6th93U"
+   "IlHdH6th93U",
+   "GEUJM9lJcbM",
+   "EQGjLyCWP24",
+   "BIdg-Np9M4g",
+   "9squwZKsIWo",
+   "6pI7hg5J1kU"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -160,7 +196,12 @@
    "fxyEHLE14Pc",
    "fpfKFXp2D-M",
    "ayClVeIT3Zc",
-   "_kz9IvRHSGM"
+   "_kz9IvRHSGM",
+   "U9RxfgTX69Y",
+   "Tns7LO5fCQI",
+   "TCOZTwv5ToY",
+   "SFxvR_MB8JU",
+   "RMx1jTu86z8"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -560,11 +601,6 @@
    "https://www.nethaber.com.tr/haber/denizlide-cikan-yanginda-oglunu-kurtarmak-isteyen-baba-hayatini-1082456"
   ],
   "video_elenen": [
-   "jYLuYRhXXRM",
-   "_8zeF16mawo",
-   "ImgcoJjreQ8",
-   "vpmkGLzyQNU",
-   "JvmLROnSx5s",
    "oAO3zno7Y20",
    "fesvTWesB1Y",
    "dIr6PxTfJA0",
@@ -599,7 +635,12 @@
    "CPKSMsga5Nw",
    "8BdwubBpj1M",
    "7ki-MFoYb0M",
-   "7T1jDQeJuKU"
+   "7T1jDQeJuKU",
+   "3of53d3yulc",
+   "3ndDU70z2QQ",
+   "0eDu9rSPjLA",
+   "00e3zN9AB1A",
+   "-aLDQtto0-E"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -3439,7 +3480,8 @@
    "ayRHE4Y015E",
    "S7cHgZljWrc",
    "kkgfBMbcFF8",
-   "c7iNBUHDTbY"
+   "c7iNBUHDTbY",
+   "yad3Odwmb1s"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -3868,8 +3910,6 @@
    "basla": "0"
   },
   "video_elenen": [
-   "MG8zXkL_9i0",
-   "ImgcoJjreQ8",
    "GbIs5kYJxTA",
    "7qwrXmIWRfY",
    "kkgfBMbcFF8",
@@ -3907,7 +3947,9 @@
    "AuFFHfdbEVI",
    "9squwZKsIWo",
    "arNFwHkXGJE",
-   "bx4NTjuW6fU"
+   "bx4NTjuW6fU",
+   "6pI7hg5J1kU",
+   "yad3Odwmb1s"
   ],
   "gorsel_ai": {
    "surum": 4,
