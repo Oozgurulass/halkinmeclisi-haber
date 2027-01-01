@@ -23,7 +23,19 @@
    "https://www.hurriyet.com.tr/dunya/trump-ilk-kez-acikladi-evimi-vuracaklardi-43434195",
    "https://www.yenisafak.com/dunya/trump-ilk-kez-acikladi-evimi-vuracaklardi-4887675",
    "https://www.haberturk.com/dunya/cnn-cia-e-gore-kuba-nin-iha-lari-abd-ana-karasina-ulasabilecek-menzile-sahip-degil-3939194"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1280px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+    "kim": "Jud McCranie",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Trump'ın Florida'daki Mar-a-Lago malikanesi"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20261230-ticaret-bakanligi-245-personel",
