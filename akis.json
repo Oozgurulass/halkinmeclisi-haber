@@ -1,5 +1,80 @@
 [
  {
+  "no": "20270101-arac-kiralama-kurallari",
+  "baslik": "Araç kiralamada yeni kurallar başladı: Depozito en geç yedi günde geri ödenecek",
+  "ozet": "1 Ocak'ta yürürlüğe giren yönetmelikle kısa kiralamalarda depozitoya üst sınır geldi. Sigorta kira bedelinin içinde olacak. Olağan yıpranma için müşteriden para istenemeyecek.",
+  "metin": "Araç kiralamada yeni kurallar 1 Ocak 2027'de yürürlüğe girdi. Ticaret Bakanlığının hazırladığı yönetmelik 15 Ağustos 2026'da Resmi Gazete'de yayımlanmıştı.\n\n## Depozito nasıl değişti?\n\nAltı güne kadar olan kiralamalarda şirket, en fazla üç günlük kira kadar depozito isteyebilecek. Örneğin günlüğü 2 bin lira olan bir araç üç günlüğüne kiralanırsa depozito 6 bin lirayı geçemez. Araç teslim edildikten sonra depozito en geç yedi gün içinde geri ödenecek.\n\n## Başka neler değişti?\n\nSigorta güvenceleri kira bedelinin içinde yer alacak. Aracın olağan kullanımdan yıpranması için müşteriden para istenemeyecek. Şirket, mahkeme veya tahkim kararı olmadan araçtaki değer kaybını da müşteriye ödetemeyecek.\n\nParası önceden ödenen rezervasyonda iptal ve değişiklik, kesinti yapılmadan gerçekleştirilecek.\n\n## Eski araçlar hemen kalkıyor mu?\n\nHayır. Yönetmelik, klasik araçlar dışında altı yaşından büyük araçların kiraya verilmesini yasaklıyor. Kilometre sınırı elektrikli araçlarda 300 bin, diğerlerinde 180 bin. Ancak şirketlere araçlarını bu iki şarta uydurmaları için 1 Ocak 2028'e kadar süre tanındı.\n\nHalen çalışan kiralama şirketlerinin yetki belgesi alması için son tarih ise 1 Temmuz 2027.\n\n## Vatandaş ne yapmalı?\n\nAracı almadan önce sözleşmeyi okuyun, depozito tutarını ve sigortanın neleri kapsadığını sorun. Teslim alırken ve geri verirken aracın her yanını fotoğraflayın. Ödeme belgelerini depozitonuz geri gelene kadar saklayın. Anlaşmazlık olursa bu kayıtlar işinize yarar.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "gorsel": {
+   "buyuk": "7 gün",
+   "kucuk": "kiralık araçta depozito iade süresi",
+   "simge": "araba"
+  },
+  "foto_ara": [
+   "car rental",
+   "rental car parking"
+  ],
+  "kaynaklar": [
+   "https://www.memurlar.net/haber/1188315/arac-kiralamada-yeni-donem-1-ocak-2027-de-basliyor.html",
+   "https://www.milligazete.com.tr/arac-kiralamada-1-ocakta-yeni-donem-depozito-yas-ve-kilometre-siniri-geldi"
+  ]
+ },
+ {
+  "no": "20270101-virginia-siber-ohal",
+  "baslik": "ABD'nin Virginia eyaletinde siber saldırılar nedeniyle olağanüstü hal ilan edildi",
+  "ozet": "Saldırılar eyaletteki kamu kurumlarını etkiledi. Valilik, yapay zekanın saldırıları hızlandırdığını söylüyor. Aralık ayında aynı gerekçeyle dört eyalet daha acil durum ilan etmişti.",
+  "metin": "ABD'nin Virginia eyaletinde, kamu kurumlarını hedef alan siber saldırılar nedeniyle olağanüstü hal ilan edildi. Vali Abigail Spanberger'in imzaladığı kararname 31 Aralık 2026'da duyuruldu.\n\nSiber saldırı, bilgisayar sistemlerine internet üzerinden izinsiz girilmesi veya bu sistemlerin çalışamaz hale getirilmesi demek.\n\n## Virginia'da ne oldu?\n\nSözcü'nün haberine göre Noel arifesinde ve Noel günü eyaletin sosyal hizmetler kurumu hedef alındı. Sosyal yardım başvurularının yapıldığı internet sitesi ve randevu sistemi bundan etkilendi.\n\nValilik, yapay zekanın saldırıların hızını ve etkisini artırdığını belirtiyor. Açıklamaya göre siber olaylara müdahale eden kuruluşlara dünya genelinde gelen yardım talepleri, 1 Aralık'tan bu yana yaklaşık 30 kat arttı.\n\n## Kararname ne getiriyor?\n\nHabere göre kararname 45 gün geçerli olacak. Acil işler için 12 milyon dolara kadar para ayrılabilecek. Eyaletin Ulusal Muhafız birlikleri de siber savunmada görev alacak.\n\n## Diğer eyaletlerde durum\n\nAralık ayında Maryland, Missouri, Kansas ve Wyoming de benzer kararlar almıştı. Kansas'taki kararın, işsizlik maaşına başvuranların bilgilerini içerebilecek verilerin çalınmasından sonra alındığı aktarılıyor.\n\n## Vatandaş için ne demek?\n\nKarar yalnız Virginia'da geçerli, Türkiye'deki hizmetleri kapsamıyor. Yine de benzer saldırılara karşı basit önlemler işe yarar. Her hesapta ayrı bir şifre kullanın ve iki aşamalı girişi açın. Mesajla gelen bağlantılara tıklamak yerine kurumun adresini kendiniz yazın. Şifrenizi veya telefonunuza gelen onay kodunu kimseye söylemeyin.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "gorsel": {
+   "buyuk": "45 gün",
+   "kucuk": "Virginia'daki kararın süresi",
+   "simge": "dunya"
+  },
+  "foto_ara": [
+   "Virginia State Capitol",
+   "Richmond Virginia skyline"
+  ],
+  "kaynaklar": [
+   "https://www.mynet.com/haber/abd-nin-virginia-eyaletinde-siber-saldirilar-nedeniyle-ohal-ilan-edildi-110107327379",
+   "https://www.sozcu.com.tr/yapay-zeka-saldiriya-gecti-5-eyalette-acil-durum-ilan-edildi-p395376"
+  ]
+ },
+ {
+  "no": "20270101-hava-yilin-ilk-gunleri",
+  "baslik": "Yılın ilk hafta sonunda batıda sağanak, doğuda don bekleniyor",
+  "ozet": "Meteoroloji, 1 Ocak Cuma günü Marmara'nın batısında kuvvetli rüzgar, Ege kıyılarında yer yer sağanak bekliyor. İç ve doğu bölgelerde buzlanma ve sise karşı sürücüler uyarıldı.",
+  "metin": "Meteoroloji Genel Müdürlüğünün tahminine göre yeni yılın ilk günlerinde ülkenin batısında yağmur, doğusunda soğuk etkili olacak.\n\n## 1 Ocak Cuma\n\nİzmir, Manisa, Aydın ve Muğla çevreleri ile Balıkesir'in batı ilçelerinde yer yer sağanak bekleniyor. Marmara'nın batısında rüzgar güneyli yönlerden, saatte 40 ile 60 kilometre hızla esecek.\n\nİç ve doğu bölgelerde buzlanma, don, pus ve sis görülebilir. Kuzey, iç ve batı bölgelerde hava 2 ile 4 derece ısınacak.\n\nCuma günü beklenen sıcaklıklardan bazıları şöyle:\n\nİstanbul 14, Ankara 9, İzmir 16, Antalya 18, Kayseri 8, Van 2 derece. Erzurum ve Kars'ta ise sıcaklık sıfırın altında 5 derece.\n\n## Hafta sonu\n\nTakvim'in aktardığı tahmine göre 2 Ocak Cumartesi günü Marmara ve Ege başta olmak üzere batıda sağanak var. İç ve doğu bölgelerde pus ve sis sürecek.\n\n3 Ocak Pazar günü yağış Marmara'nın batısında, Ege'de ve Batı Akdeniz kıyılarında bekleniyor. Doğu Anadolu'da gece sıcaklığı sıfırın altında 14 dereceye kadar inebilir.\n\n## Ne yapmalı?\n\nTatil dönüşü yola çıkacaklar özellikle gece ve sabah saatlerinde buzlanmaya dikkat etmeli. Siste hızınızı düşürün, öndeki araçla aranızı açın ve sis farlarınızı yakın. Marmara'nın batısında balkondaki ve çatıdaki hafif eşyaları sabitleyin.\n\nDon beklenen yerlerde açıktaki su borularını ve sayaçları sarın. Soba kullananlar bacanın iyi çektiğinden emin olmalı. Tahminler değişebilir, yola çıkmadan önce son duruma bakın.",
+  "kategori": "Türkiye",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": "2027-01-03",
+  "son_dakika": false,
+  "video": null,
+  "gorsel": {
+   "buyuk": "60 km",
+   "kucuk": "Batı Marmara'da rüzgarın saatlik hızı",
+   "simge": "yagmur"
+  },
+  "foto_ara": [
+   "rain Izmir",
+   "rainy street Turkey"
+  ],
+  "kaynaklar": [
+   "https://www.takvim.com.tr/meteoroloji/2027/01/01/1-ocak-2027-hava-durumu-meteorolojiden-saganak-ve-kuvvetli-ruzgar-uyarisi",
+   "https://www.24saatgazetesi.com/meteorolojiden-saganak-kuvvetli-ruzgar-ve-don-uyarisi-1-ocak-2027-il-il-hava-durumu-1"
+  ]
+ },
+ {
   "no": "20270101-market-poseti-130",
   "baslik": "Marketlerde plastik poşet zamlandı: Tanesi artık 1 lira 30 kuruş",
   "ozet": "1 Ocak'ta başlayan yeni ücret 2027 boyunca geçerli olacak. Büyük ve küçük poşet aynı fiyata satılıyor. Evden çanta veya file getirenler para ödemiyor.",
