@@ -202,11 +202,17 @@
    "QlrXrGR2gb0"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/AmbulanceMercedesBenz_%282%29.jpg/1280px-AmbulanceMercedesBenz_%282%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:AmbulanceMercedesBenz_(2).jpg",
+    "kim": "CeeGee",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Türkiye'de bir ambulans araci"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
@@ -955,7 +961,7 @@
    "resim": null,
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   }
  },
  {
