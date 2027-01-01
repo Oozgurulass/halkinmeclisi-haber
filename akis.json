@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://www.turkgun.com/gundem/galata-koprusunde-filistine-destek-eylemi-sona-erdi/431432",
    "https://www.habermeydan.com/gundem/galata-koprusunde-gazze-yuruyusu-670-bin-kisi-bir-araya-geldi-h235884/"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg/1280px-Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Istanbul-_Yeni_Cami_(The_New_Mosque),_Galata_Bridge._Turkey,_Southeastern_Europe.jpg",
+    "kim": "Mstyslav Chernov",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Galata Köprüsü ve Yeni Cami panoramik görünümü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-abd-kanada-otomobil-vergisi",
