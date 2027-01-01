@@ -31,10 +31,17 @@
    "TCOZTwv5ToY"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Court_of_Cassation_in_Ankara_%28cropped%29.jpg/1280px-Court_of_Cassation_in_Ankara_%28cropped%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Court_of_Cassation_in_Ankara_(cropped).jpg",
+    "kim": "Metuboy",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Yargıtay binası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
