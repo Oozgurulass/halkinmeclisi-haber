@@ -73,7 +73,19 @@
    "9x0kVzh9xak",
    "8BdwubBpj1M",
    "oAO3zno7Y20"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ceylanp%C4%B1nar_kamu_ziraat_b%C3%B6lgesi_%C5%9Fanl%C4%B1urfa_-_panoramio.jpg/1280px-Ceylanp%C4%B1nar_kamu_ziraat_b%C3%B6lgesi_%C5%9Fanl%C4%B1urfa_-_panoramio.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ceylanp%C4%B1nar_kamu_ziraat_b%C3%B6lgesi_%C5%9Fanl%C4%B1urfa_-_panoramio.jpg",
+    "kim": "Hamit Maskan",
+    "lisans": "CC BY 3.0",
+    "ne": "Ceylanpınar tarım ve kara yolu bölgesi"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-emekli-maasi-zam-teklifi-yeni-yilda-meclis-e-sunulacak",
