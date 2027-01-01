@@ -41,7 +41,12 @@
    "0eDu9rSPjLA",
    "xZzuDazYx4A",
    "vpmkGLzyQNU",
-   "v1pfAYycYos"
+   "v1pfAYycYos",
+   "oAO3zno7Y20",
+   "koGxns0Ydjs",
+   "dIr6PxTfJA0",
+   "d1veORh-fpg",
+   "bwx_KO6v36E"
   ]
  },
  {
@@ -86,7 +91,8 @@
    "9aTI0lACeMs",
    "xMaUuITKXJ8",
    "jYLuYRhXXRM",
-   "8cAPNB7zbRg"
+   "8cAPNB7zbRg",
+   "2uJlb_0KuJ0"
   ]
  },
  {
@@ -131,7 +137,12 @@
    "zwxJ4ifzPp8",
    "xEgNNrkbszY",
    "kmVnvJFNlY0",
-   "kkgfBMbcFF8"
+   "kkgfBMbcFF8",
+   "byEZ5tU0pgY",
+   "QrseX8cDigM",
+   "EQGjLyCWP24",
+   "4xMw6c3Di3k",
+   "-aLDQtto0-E"
   ]
  },
  {
@@ -379,7 +390,12 @@
    "BIdg-Np9M4g",
    "AuFFHfdbEVI",
    "9squwZKsIWo",
-   "9QcqjABXDOo"
+   "9QcqjABXDOo",
+   "6pI7hg5J1kU",
+   "2uJlb_0KuJ0",
+   "v1pfAYycYos",
+   "ntp5zNDAQ-Q",
+   "lf2sp6OE028"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1621,11 +1637,17 @@
    "bHEMnbrhSfs"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/T.C._Sanayi_ve_Ticaret_Bakanl%C4%B1%C4%9F%C4%B1.JPG/1280px-T.C._Sanayi_ve_Ticaret_Bakanl%C4%B1%C4%9F%C4%B1.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:T.C._Sanayi_ve_Ticaret_Bakanl%C4%B1%C4%9F%C4%B1.JPG",
+    "kim": "Bahar",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Ticaret Bakanlığı binası"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   }
  },
  {
@@ -1708,7 +1730,8 @@
    "0cItCZdtZMY",
    "kAdPc6XLnjc",
    "SvxGziVM2Mw",
-   "AGEm1KwD5KA"
+   "AGEm1KwD5KA",
+   "tNg1jrg5GOI"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2047,7 +2070,8 @@
    "GEUJM9lJcbM",
    "AuFFHfdbEVI",
    "9_PNbzH4Flc",
-   "SvxGziVM2Mw"
+   "SvxGziVM2Mw",
+   "dPiPCN3ed6M"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -2308,7 +2332,8 @@
    "Qu8FaL5aFlI",
    "PaN6f1DC4B4",
    "0NwRp5GNx3M",
-   "ayClVeIT3Zc"
+   "ayClVeIT3Zc",
+   "IlHdH6th93U"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2372,7 +2397,10 @@
    "1P3lkcvVmyY",
    "ayClVeIT3Zc",
    "U9RxfgTX69Y",
-   "KTqbTfQr9YE"
+   "KTqbTfQr9YE",
+   "t1tiG2bCHNo",
+   "Q-7U3_CReoY",
+   "9QcqjABXDOo"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -2429,7 +2457,8 @@
    "4gC95y9KICY",
    "sLAGLFw2SIs",
    "9x0kVzh9xak",
-   "7qwrXmIWRfY"
+   "7qwrXmIWRfY",
+   "-TU2Mn_l3Q4"
   ]
  },
  {
@@ -2474,7 +2503,8 @@
    "lcIuAfFKp-s",
    "_8zeF16mawo",
    "USBIOrFZPCg",
-   "7qwrXmIWRfY"
+   "7qwrXmIWRfY",
+   "t1tiG2bCHNo"
   ]
  },
  {
@@ -2803,7 +2833,8 @@
    "7qwrXmIWRfY",
    "7k3Cr2X867o",
    "ayClVeIT3Zc",
-   "U9RxfgTX69Y"
+   "U9RxfgTX69Y",
+   "t1tiG2bCHNo"
   ]
  },
  {
@@ -2843,7 +2874,8 @@
    "0eDu9rSPjLA",
    "KzxTjuMXiXw",
    "ju6O3wckDdU",
-   "U9RxfgTX69Y"
+   "U9RxfgTX69Y",
+   "ymxLJCXyEEU"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -2896,7 +2928,8 @@
   },
   "video_elenen": [
    "xMaUuITKXJ8",
-   "81ZcJj6wGHo"
+   "81ZcJj6wGHo",
+   "9QcqjABXDOo"
   ]
  },
  {
@@ -3346,7 +3379,8 @@
    "KzxTjuMXiXw",
    "R3teRH4-2fE",
    "-2L92HTrM3Q",
-   "2vrxSIFnDy8"
+   "2vrxSIFnDy8",
+   "AGEm1KwD5KA"
   ]
  },
  {
@@ -3400,7 +3434,9 @@
    "4gC95y9KICY",
    "2h5RYIk_aA0",
    "SFxvR_MB8JU",
-   "81ZcJj6wGHo"
+   "81ZcJj6wGHo",
+   "SvxGziVM2Mw",
+   "-TU2Mn_l3Q4"
   ]
  },
  {
