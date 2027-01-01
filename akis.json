@@ -28,10 +28,17 @@
    "LNV-bCf1ivI"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ankara_%2816290014657%29.jpg/1280px-Ankara_%2816290014657%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ankara_(16290014657).jpg",
+    "kim": "Jorge Franganillo from Barcelona, Spain",
+    "lisans": "CC BY 2.0",
+    "ne": "Ankara şehir manzarası"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -856,11 +863,6 @@
    "https://www.nethaber.com.tr/haber/denizlide-cikan-yanginda-oglunu-kurtarmak-isteyen-baba-hayatini-1082456"
   ],
   "video_elenen": [
-   "EQGjLyCWP24",
-   "CPKSMsga5Nw",
-   "8BdwubBpj1M",
-   "7ki-MFoYb0M",
-   "7T1jDQeJuKU",
    "3of53d3yulc",
    "3ndDU70z2QQ",
    "0eDu9rSPjLA",
@@ -895,7 +897,12 @@
    "VZtszuv68xU",
    "PzHD3uiVhSk",
    "MG8zXkL_9i0",
-   "M1Goya9nnG0"
+   "M1Goya9nnG0",
+   "arNFwHkXGJE",
+   "KSi2NRfeBvo",
+   "Jc8nHn9fmp8",
+   "IlHdH6th93U",
+   "GEUJM9lJcbM"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -4175,7 +4182,6 @@
    "basla": "0"
   },
   "video_elenen": [
-   "bwx_KO6v36E",
    "00e3zN9AB1A",
    "lf2sp6OE028",
    "ljaRwy9UVko",
@@ -4214,7 +4220,8 @@
    "kkgfBMbcFF8",
    "vpmkGLzyQNU",
    "6WtIYBDKxbQ",
-   "fesvTWesB1Y"
+   "fesvTWesB1Y",
+   "080xTUKuX-0"
   ],
   "gorsel_ai": {
    "surum": 4,
