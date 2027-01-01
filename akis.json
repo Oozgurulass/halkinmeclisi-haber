@@ -1,5 +1,80 @@
 [
  {
+  "no": "20270101-tavuk-ureticileri-durdurma",
+  "baslik": "Tavuk eti üreticileri birliği, 1 Ocak'ta üretimi durdurma kararının başladığını açıkladı",
+  "ozet": "Birlik başkanı, üreticilerin iki yıldır ücret artışı alamadığını söyledi. Üreticiler yazılı sözleşme ve önceden belli bir ücret istiyor.",
+  "metin": "Tavuk eti üreticileri, Türkiye genelinde üretim yapmama kararının 1 Ocak 2027'de başladığını duyurdu. Açıklamayı Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği Başkanı Abdullah Koç yaptı.\n\nKoç'un verdiği bilgiye göre karar, 26 Aralık'ta Bolu'da yapılan toplantıda alındı. Toplantıya yaklaşık 1.500 üretici katıldı. Koç, karara katılımın yüzde 70'i geçtiğini söyledi. Bu oran birliğin kendi açıklamasıdır.\n\n## Üreticiler neden durdu?\n\nBu üreticiler, tavuk firmaları için kümeste hayvan büyütüyor. Civciv ve yem dışındaki altlık, işçilik ve elektrik gibi giderleri kendileri ödüyor. Karşılığında firmadan ücret alıyor.\n\nKoç'a göre bu ücret Ocak 2025'ten beri artmadı, giderler ise yükseldi. Birlik, sektörde yaklaşık 7.800 işletme ve 16 bin kümes olduğunu, bunların 16 firmaya bağlı çalıştığını belirtiyor.\n\n## Ne istiyorlar?\n\nÜreticiler yazılı sözleşmeyle çalışmak istiyor. Ücretin üretimden önce belli olmasını ve belirlenirken kendilerine de söz verilmesini talep ediyorlar. Devletin yöneteceği bir kurul kurulmasını da istiyorlar.\n\nBirlik; Tarım ve Orman Bakanlığı'na, Meclis'teki tarım komisyonuna ve Cumhurbaşkanlığı'na başvurduğunu, henüz cevap alamadığını söylüyor. Okuduğumuz haberlerde bakanlığın ya da firmaların açıklaması yer almıyor.\n\n## Vatandaş için ne demek?\n\nKararın ne kadar süreceği açıklanmadı. Marketlerde tavuğun azalacağı veya fiyatının artacağı yönünde kesinleşmiş bir bilgi yok. Açıklama yalnız tavuk etiyle ilgili, yumurtadan söz edilmiyor.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "broiler chicken house",
+   "poultry farm"
+  ],
+  "gorsel": {
+   "buyuk": "16 bin kümes",
+   "kucuk": "birliğe göre sektördeki kümes sayısı",
+   "simge": "basak"
+  },
+  "kaynaklar": [
+   "https://www.cumhuriyet.com.tr/turkiye/1-ocak-itibariyla-basladi-tavuk-eti-ureticilerinden-turkiye-genelinde-uretimi-durdurma-karari-2569783",
+   "https://www.haberturk.com/ekonomi/tavuk-eti-ureticilerinden-uretimi-durdurma-karari-3939440"
+  ]
+ },
+ {
+  "no": "20270101-guvenli-odeme-tapu",
+  "baslik": "Ev ve arsa satışında para artık tapu devri bitene kadar bankada bekleyecek",
+  "ozet": "Güvenli Ödeme Sistemi 1 Ocak'ta zorunlu oldu. Alıcının parası, tapu devri tamamlanınca satıcının hesabına kendiliğinden geçecek.",
+  "metin": "Ev, arsa ve iş yeri satışında Güvenli Ödeme Sistemi 1 Ocak 2027'de zorunlu oldu. Uygulamayı Ticaret Bakanlığı duyurdu. Sistem 1 Aralık 2026'dan beri isteğe bağlı olarak kullanılıyordu.\n\nYeni düzende alıcı, parayı doğrudan satıcıya göndermiyor. Para bankadaki bir havuz hesabına yatıyor ve orada bekliyor. Tapu devri bitince satıcının hesabına geçiyor. Amaç, dolandırıcılığı ve kayıt dışı satışı azaltmak.\n\n## Adım adım nasıl yapılacak?\n\nSatıcı, Web Tapu üzerinden satış başvurusu yapıyor. Havuz hesabının açılacağı bankayı seçiyor, tutarı ve kendi IBAN numarasını yazıyor.\n\nBaşvuru tamamlanınca alıcıya ve satıcıya kısa mesajla bir referans numarası geliyor.\n\nAlıcı, kendi bankasının mobil uygulamasında taşınmaz güvenli ödeme bölümüne giriyor. Referans numarasını yazıyor, ekrandaki ev veya arsa bilgilerini kontrol ediyor ve parayı yatırıyor.\n\nTapu müdürlüğünde devir bitince para satıcıya kendiliğinden aktarılıyor.\n\n## Hangi bankalar var?\n\nHavuz hesabı Ziraat Bankası, VakıfBank, Halkbank ve Vakıf Katılım'da açılabiliyor. Tarafların bu bankalarda hesabının olması gerekmiyor. Alıcının ise sisteme bağlı bankalardan birinde hesabı olmalı. Özel bankaların birçoğu da bu listede.\n\n## Nelere dikkat etmeli?\n\nSistem için telefonla arama veya ayrı bir mesaj onayı gerekmiyor. Sizi arayıp bu sistem adına para isteyen olursa inanmayın.\n\nOkuduğumuz haberde işlem ücreti, satıştan vazgeçilirse paranın nasıl iade edileceği ve istisnalar anlatılmıyor. Satıştan önce bunları bankanıza ve tapu müdürlüğüne sorun.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Turkey apartment buildings",
+   "house keys"
+  ],
+  "gorsel": {
+   "buyuk": "1 Ocak",
+   "kucuk": "tapuda güvenli ödeme zorunlu oldu",
+   "simge": "ev"
+  },
+  "kaynaklar": [
+   "https://www.karar.com/ekonomi-haberleri/ev-arsa-ve-is-yeri-satislarinda-yeni-donem-tapu-devri-tamamlanmadan-2093783",
+   "https://www.nefes.com.tr/ev-ve-arsa-alim-satiminda-yeni-donem-guvenli-odeme-sistemi-zorunlu-oldu-174946"
+  ]
+ },
+ {
+  "no": "20270101-muradiye-okul-tatil-uzadi",
+  "baslik": "Muradiye'de depremler yüzünden eğitime 8 Ocak'a kadar ara verildi",
+  "ozet": "Aralıktaki iki depremin ardından ilçedeki bütün resmi ve özel okullar bir hafta daha kapalı kalacak. Kararı Muradiye Kaymakamlığı duyurdu.",
+  "metin": "Van'ın Muradiye ilçesinde okullar 4 Ocak Pazartesi gününden 8 Ocak Cuma gününe kadar kapalı olacak. Kararı Muradiye Kaymakamlığı 1 Ocak'ta sosyal medya hesabından açıkladı.\n\nKarar ilçedeki bütün resmi ve özel eğitim kurumlarını kapsıyor. Sebep, 20 ve 21 Aralık'ta olan 5,7 ve 5,4 büyüklüğündeki depremler. İlçede okullar depremler yüzünden daha önce de kapatılmıştı.\n\n## Kimler izinli sayılacak?\n\nBazı kamu çalışanları da 4-8 Ocak arasında idari izinli olacak. Bunlar engelli, hamile veya süreğen hastalığı olan çalışanlar ile 0-6 yaş arasında çocuğu olan anneler.\n\n## İlçede durum ne?\n\nMuradiye, depremlerden sonra genel hayata etkili afet bölgesi ilan edildi. İçişleri Bakanı Mustafa Çiftçi, kalıcı evlerin Eylül 2027'den itibaren teslim edilmesinin hedeflendiğini söylemişti.\n\n## Veliler ne yapmalı?\n\nKarar yalnız Muradiye ilçesi için açıklandı. Diğer ilçelerdeki öğrenciler kendi kaymakamlıklarının duyurularına bakmalı.\n\nTatilin 8 Ocak'tan sonra uzayıp uzamayacağı henüz belli değil. Veliler hafta sonunda kaymakamlığın ve okulun duyurularını izlemeli.",
+  "kategori": "Eğitim",
+  "il": "Van",
+  "olay_tarihi": "2027-01-01",
+  "son_gun": "2027-01-08",
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Muradiye Van",
+   "Muradiye Waterfall"
+  ],
+  "gorsel": {
+   "buyuk": "4-8 Ocak",
+   "kucuk": "Muradiye'de okullar kapalı",
+   "simge": "kep"
+  },
+  "kaynaklar": [
+   "https://www.ntv.com.tr/turkiye/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi-1758303",
+   "https://www.cnnturk.com/turkiye/muradiyede-deprem-karari-okullar-1-hafta-tatil-3519838"
+  ]
+ },
+ {
   "no": "20270101-kilimli-madenci-arama",
   "baslik": "Zonguldak Kilimli'de göçük altındaki madenciyi kurtarma çalışması üçüncü gününde",
   "ozet": "Ruhsatsız maden ocağında 30 Aralık sabahı göçük oldu. Bir işçi hayatını kaybetti, 47 yaşındaki diğer işçiye henüz ulaşılamadı. Ocağın sahibi olduğu öne sürülen kişi tutuklandı.",
