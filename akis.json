@@ -70,10 +70,17 @@
    "mySenJG6uV8"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/City_of_Taiz%2C_Yemen.jpg/1280px-City_of_Taiz%2C_Yemen.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:City_of_Taiz,_Yemen.jpg",
+    "kim": "Rod Waddington",
+    "lisans": "CC BY-SA 2.0",
+    "ne": "Taiz kenti genel görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
