@@ -2581,11 +2581,17 @@
    "uSpYwru0eLo"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Artvin_Sokak.jpg/1280px-Artvin_Sokak.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Artvin_Sokak.jpg",
+    "kim": "Utancan",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Halkbank şubesinin bulunduğu cadde ve sokak görünümü"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
