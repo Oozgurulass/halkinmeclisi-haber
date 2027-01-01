@@ -24,7 +24,12 @@
    "JvmLROnSx5s",
    "vpmkGLzyQNU",
    "oAO3zno7Y20",
-   "fesvTWesB1Y"
+   "fesvTWesB1Y",
+   "dIr6PxTfJA0",
+   "_8zeF16mawo",
+   "QlrXrGR2gb0",
+   "ImgcoJjreQ8",
+   "kkgfBMbcFF8"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -65,7 +70,12 @@
    "bwx_KO6v36E",
    "WEFugFIS7Io",
    "GEUJM9lJcbM",
-   "9QcqjABXDOo"
+   "9QcqjABXDOo",
+   "1P3lkcvVmyY",
+   "xMaUuITKXJ8",
+   "t1tiG2bCHNo",
+   "lf2sp6OE028",
+   "jYLuYRhXXRM"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -494,7 +504,12 @@
    "VZtszuv68xU",
    "PzHD3uiVhSk",
    "MG8zXkL_9i0",
-   "M1Goya9nnG0"
+   "M1Goya9nnG0",
+   "arNFwHkXGJE",
+   "KSi2NRfeBvo",
+   "Jc8nHn9fmp8",
+   "IlHdH6th93U",
+   "GEUJM9lJcbM"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -936,7 +951,8 @@
    "KHfQBN_7pKo",
    "EQGjLyCWP24",
    "-aLDQtto0-E",
-   "dPiPCN3ed6M"
+   "dPiPCN3ed6M",
+   "arNFwHkXGJE"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1215,7 +1231,8 @@
    "GEUJM9lJcbM",
    "-VlMJcvhLEc",
    "t1tiG2bCHNo",
-   "Q-7U3_CReoY"
+   "Q-7U3_CReoY",
+   "arNFwHkXGJE"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1437,7 +1454,8 @@
    "6S4DHNvlZ0k",
    "3Huw7wTI9W0",
    "Q-7U3_CReoY",
-   "1dSKkZCBNxc"
+   "1dSKkZCBNxc",
+   "arNFwHkXGJE"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1678,7 +1696,8 @@
    "1P3lkcvVmyY",
    "Q-7U3_CReoY",
    "tNg1jrg5GOI",
-   "dPiPCN3ed6M"
+   "dPiPCN3ed6M",
+   "arNFwHkXGJE"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1791,11 +1810,17 @@
    "-VlMJcvhLEc"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/ISS006-E-35934_-_View_of_Virginia.jpg/1280px-ISS006-E-35934_-_View_of_Virginia.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS006-E-35934_-_View_of_Virginia.jpg",
+    "kim": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Sp",
+    "lisans": "Public domain",
+    "ne": "Uzaydan Virginia eyaletinin görünümü"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
@@ -2173,7 +2198,8 @@
    "AuFFHfdbEVI",
    "9_PNbzH4Flc",
    "SvxGziVM2Mw",
-   "dPiPCN3ed6M"
+   "dPiPCN3ed6M",
+   "arNFwHkXGJE"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -2348,7 +2374,8 @@
    "SFxvR_MB8JU",
    "JVtKj0S3d8c",
    "IdBP9lpb6aQ",
-   "AGEm1KwD5KA"
+   "AGEm1KwD5KA",
+   "arNFwHkXGJE"
   ]
  },
  {
@@ -2502,7 +2529,8 @@
    "KTqbTfQr9YE",
    "t1tiG2bCHNo",
    "Q-7U3_CReoY",
-   "9QcqjABXDOo"
+   "9QcqjABXDOo",
+   "arNFwHkXGJE"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -2839,7 +2867,8 @@
    "oL756tYQlAk",
    "kAdPc6XLnjc",
    "VFQfJEjKMA0",
-   "8m79GuoY7n4"
+   "8m79GuoY7n4",
+   "arNFwHkXGJE"
   ]
  },
  {
@@ -3749,9 +3778,6 @@
    "basla": "0"
   },
   "video_elenen": [
-   "bx4NTjuW6fU",
-   "aDghYo6R3do",
-   "Pzydys7u0Ow",
    "6pI7hg5J1kU",
    "MG8zXkL_9i0",
    "ImgcoJjreQ8",
@@ -3788,7 +3814,10 @@
    "IlHdH6th93U",
    "AGEm1KwD5KA",
    "jYLuYRhXXRM",
-   "dIr6PxTfJA0"
+   "dIr6PxTfJA0",
+   "AuFFHfdbEVI",
+   "9squwZKsIWo",
+   "arNFwHkXGJE"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -4030,7 +4059,6 @@
    "https://www.haberler.com/haberler/cumhurbaskani-erdogandan-emeklileri-sevindirecek-20577406-haberi/"
   ],
   "video_elenen": [
-   "AfKkRD9H1fM",
    "3gqei-_8LDE",
    "uSUgkAKSLfI",
    "uLk20O_jk5s",
@@ -4069,7 +4097,8 @@
    "tNg1jrg5GOI",
    "fQxYlx3PDQ0",
    "IIksKTN2jJY",
-   "TCOZTwv5ToY"
+   "TCOZTwv5ToY",
+   "Od_esrrqQLE"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -4415,7 +4444,8 @@
    "bHEMnbrhSfs",
    "SvxGziVM2Mw",
    "Q-7U3_CReoY",
-   "3Huw7wTI9W0"
+   "3Huw7wTI9W0",
+   "arNFwHkXGJE"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -4757,7 +4787,8 @@
    "81ZcJj6wGHo",
    "fiYQa9nVNfg",
    "SvxGziVM2Mw",
-   "KTqbTfQr9YE"
+   "KTqbTfQr9YE",
+   "ooawcGxBZXc"
   ],
   "gorsel_ai": {
    "surum": 5,
