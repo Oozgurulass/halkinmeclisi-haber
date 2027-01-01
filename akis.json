@@ -1,5 +1,55 @@
 [
  {
+  "no": "20270101-yargitay-farkli-zam",
+  "baslik": "Yargıtay: İşveren, zam vermediği çalışana bunun haklı nedenini göstermek zorunda",
+  "ozet": "Karar, iş arkadaşlarına zam yapılırken kendisine yapılmayan bir banka çalışanının davasında çıktı. Dosya yeniden incelenecek.",
+  "metin": "Yargıtay 9. Hukuk Dairesi, aynı iş yerinde çalışanlara farklı zam yapılmasıyla ilgili bir karar verdi. Karara göre işveren farklı oranda zam yapabilir ya da bir çalışanı zam dışında tutabilir. Ancak bunun haklı ve objektif bir nedeni olmalı.\n\nİşveren böyle bir neden gösteremezse işçi, ücret ve ikramiye farkını isteyebilir.\n\n## Dava nasıl başladı?\n\nDavayı İstanbul'da bir bankada müdür olarak çalışan bir kişi açtı. Habere göre 2019'da diğer çalışanlara yüzde 20,3 zam yapıldı, bu kişiye yapılmadı. Çalışan bunun ayrımcılık olduğunu söyledi. Maaş ve ikramiye farkını, ödenmeyen primlerini, fazla mesai ücretini ve tazminat istedi.\n\nİstanbul 28. İş Mahkemesi yalnız prim alacağının ödenmesine karar verdi. Fazla mesai ve ayrımcılık tazminatı isteklerini reddetti. Bir üst mahkeme de sonucu değiştirmeyince dosya Yargıtay'a gitti.\n\nYargıtay dosyayı yeniden değerlendirilmesi için geri gönderdi. Yani dava henüz bitmedi ve çalışana ödenecek kesin bir para belirlenmedi.\n\n## Çalışan için ne demek, ne yapmalı?\n\nBu karar herkese aynı zammın yapılacağı anlamına gelmiyor. Farklı zam tek başına hukuka aykırı sayılmıyor. Önemli olan, işverenin farkın nedenini açıklayabilmesi.\n\nBenzer durumda olan çalışan, önce işverenden zam farkının nedenini yazılı olarak sorabilir. Maaş bordrolarını ve zamla ilgili yazışmaları saklamak da işe yarar. Her dosya kendi koşullarına göre incelendiği için dava açmadan önce bir avukata veya baronun adli yardım bürosuna danışmak doğru olur.\n\nKarar 1 Ocak 2027'de basına yansıdı. Okuduğumuz haberlerde kararın tarihi ve numarası yer almıyor.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Yargıtay building Ankara",
+   "Court of Cassation Turkey"
+  ],
+  "gorsel": {
+   "buyuk": "Haklı neden",
+   "kucuk": "farklı zam yapan işverenden isteniyor",
+   "simge": "terazi"
+  },
+  "kaynaklar": [
+   "https://www.memurlar.net/haber/1189113/herkese-zam-yapip-bir-calisani-disarida-birakmak-mumkun-mu.html",
+   "https://gdhdijital.com/haber/yargitay-dan-zam-karari-calisanlar-arasinda-ucret-farkinin-gerekcesi-aciklanmali-d00hcnwomj8"
+  ]
+ },
+ {
+  "no": "20261231-kars-havalimani-pist",
+  "baslik": "Kars Harakani Havalimanı'nda yeni pist uçuşlara açıldı",
+  "ozet": "Üç buçuk kilometrelik piste ilk uçuş 31 Aralık'ta yapıldı. Uçakların inişine yardım eden cihazlar da yenilendi.",
+  "metin": "Kars Harakani Havalimanı'nın yeni pisti 31 Aralık 2026'da hizmete girdi. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yeni piste ilk uçuşun aynı gün yapıldığını açıkladı.\n\nPist 3 bin 500 metre uzunluğunda ve 60 metre genişliğinde. Uçakların pist ile park alanı arasında gidip gelmesi için beş bağlantı yolu da yapıldı. Bunların ikisi, inen uçağın pistten daha hızlı çıkmasını sağlayan türden.\n\n## İniş cihazları da yenilendi\n\nHavalimanında pilota yön ve mesafe bilgisi veren cihazlar ile inişe yardım eden sistem değiştirildi. Bakanlığa göre cihazlar uçuş testlerini geçti. Pistin elektrik sistemi de daha üst bir düzeye çıkarıldı.\n\nUraloğlu, yenilenen sistemlerin zorlu kış şartlarında uçuşları destekleyeceğini söyledi.\n\n## Yolcu için ne demek?\n\nAçıklamada kaç seferin etkileneceği, yeni sefer konup konmayacağı ya da iptallerin ne kadar azalacağı söylenmedi. Projenin maliyeti de okuduğumuz haberde yer almıyor.\n\nYeni pist, kötü havada uçuşların hiç aksamayacağı anlamına gelmez. Kışın Kars'a uçacak yolcuların yola çıkmadan önce uçuş durumunu havayolundan kontrol etmesi iyi olur.",
+  "kategori": "Türkiye",
+  "il": "Kars",
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Kars Harakani Airport",
+   "Kars Airport"
+  ],
+  "gorsel": {
+   "buyuk": "3.500 metre",
+   "kucuk": "Kars'taki yeni pistin uzunluğu",
+   "simge": "kopru"
+  },
+  "kaynaklar": [
+   "https://havahaber.com/kars-harakani-havalimaninda-3-bin-500-metrelik-yeni-pist-hizmete-acildi/",
+   "http://www.haberport.com/haber/kars-harakani-havalimaninda-3-bin-500-metrelik-yeni-pist-devrede/98569"
+  ]
+ },
+ {
   "no": "20270101-tavuk-ureticileri-durdurma",
   "baslik": "Tavuk eti üreticileri birliği, 1 Ocak'ta üretimi durdurma kararının başladığını açıkladı",
   "ozet": "Birlik başkanı, üreticilerin iki yıldır ücret artışı alamadığını söyledi. Üreticiler yazılı sözleşme ve önceden belli bir ücret istiyor.",
