@@ -1,5 +1,137 @@
 [
  {
+  "no": "20270101-hatay-daki-gida-denetiminde-olu-fare-ve-siyah-sunger-bu",
+  "baslik": "Hatay'daki gıda denetiminde ölü fare ve siyah sünger bulundu",
+  "ozet": "Hatay'da gerçekleştirilen zabıta denetimlerinde, bir restoranda tezgah altında ölmüş fare bulundu. Pastanede ise tavanın yağlanmasında kullanılan süngerin simsiyah olduğu belirlendi.",
+  "metin": "İskenderun Belediyesi zabıta müdürlüğü ekipleri, halkın sağlığını korumak amacıyla yılbaşı öncesinde gıda üretimi yapan işletmelere yönelik denetimler gerçekleştirdi. Yapılan kontrollerde bir pastane ve bir restoranda karşılaşılan manzaralar tepki topladı.\n\nBir restoranda yapılan incelemede tezgah altında telef olmuş halde bir fare bulundu. Durumu fark eden zabıta memuru, iş yeri sahibine tepki göstererek, fareyi hemen kaldırmasını istedi ve bu durumun kabul edilemez olduğunu belirtti. Aynı denetimler kapsamında kontrol edilen bir pastanede ise tavanın yağlanması için kullanılan süngerin simsiyah olduğu görüldü. İş yeri sahibi ise bu duruma karşı kendini tavaların zaten siyah olduğu iddiasıyla savundu.",
+  "kategori": "Yerel",
+  "il": "Hatay",
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "ÖLÜ FARE",
+   "kucuk": "Restorandaki denetim sırasında çekilen gör",
+   "simge": "tabak"
+  },
+  "kaynaklar": [
+   "https://www.haberturk.com/gundem/restoranda-yasandi-fare-olmus-haberin-yok-3939322",
+   "https://www.cumhuriyet.com.tr/turkiye/denetimde-skandal-goruntuler-fare-olmus-haberin-yok-2569754",
+   "https://www.milliyet.com.tr/gundem/zabita-denetiminde-soke-eden-manzara-fare-olmus-senin-haberin-yok-7837067"
+  ],
+  "kaynak_adlari": [
+   "Habertürk",
+   "Cumhuriyet",
+   "Milliyet"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Hatay'da belediye ekiplerinin yaptığı yılbaşı öncesi gıda denetimlerinde pes dedirten görüntüler ortaya çıktı. Bir restoranda ölü fare, pastanede ise kararmış sünger bulundu.",
+   "anlatim": "İskenderun'da zabıta ekiplerinin gıda işletmelerine yönelik kontrolleri sırasında skandal manzaralarla karşılaşıldı. Restorandaki tezgah altında ölü fare bulunurken, bir pastanede ise tava yağlamada kullanılan süngerin simsiyah olduğu belirlendi. Zabıta ekipleri işletme sahibine tepki göstererek durumu kayda geçirdi.",
+   "kapanis": "Halk sağlığını tehlikeye atan bu tür ihlallere karşı denetimlerin sürmesi bekleniyor.",
+   "gecis": "Bültenimize ekonomi haberleriyle devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
+  "no": "20270101-adana-da-8-kanser-hastasi-nestersiz-yontemle-ayni-gun-t",
+  "baslik": "Adana'da 8 kanser hastası neştersiz yöntemle aynı gün taburcu edildi",
+  "ozet": "Adana'daki bir üniversite hastanesinde düzenlenen eğitim atölyesinde, sekiz kanser hastası mikrodalga ablasyon yöntemiyle tedavi edildi. Ameliyatsız yapılan bu işlemlerin ardından hastalar aynı gün evlerine gönderildi.",
+  "metin": "Adana'da gerçekleştirilen Neştersiz Cerrahi Atölyesi kapsamında farklı organlarında tümör bulunan sekiz hasta ameliyatsız yöntemle sağlığına kavuştu. Çukurova Üniversitesi Tıp Fakültesi bünyesinde düzenlenen eğitime farklı şehirlerden on beş girişimsel radyolog katıldı.\n\nFarklı branşlardaki uzmanların yer aldığı konsey kararlarıyla belirlenen hastalar, mikrodalga ablasyon yöntemiyle tedavi edildi. Bir yetkilinin aktardığı bilgilere göre, ameliyatın riskli bulunduğu, operasyona izin vermeyen veya yeniden kesi atılmasının sakıncalı olduğu vakalarda bu lokal yaklaşım tercih ediliyor. Genel anestezi altında açılan çok ufak bir iğne deliğinden ilerleyen uzmanlar, doğrudan hedef alınan kitleyi yakarak yok ediyor.\n\nUygulamanın ardından yaklaşık altı saatlik gözlem süreci geçiren hastalarda olumsuz bir duruma rastlanmadığı takdirde aynı gün taburculuk sağlanıyor. Uzun hastane yatışlarına gerek duyulmayan bu teknik, karaciğer ve akciğer metastazlarının yanı sıra böbrek üstü bezi ve kemik dokulardaki kitlelerde de devreye sokulabiliyor. Ayrıca yöntem sadece kanser vakalarıyla sınırlı kalmayıp, nefes darlığı ve yutma güçlüğü yaratan iyi huylu tiroid nodüllerinin küçültülmesinde de kullanılıyor.",
+  "kategori": "Sağlık",
+  "il": "Adana",
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "8 HASTA",
+   "kucuk": "Adana'da neştersiz kanser tedavisi",
+   "simge": "ilac"
+  },
+  "kaynaklar": [
+   "https://www.hurriyet.com.tr/gundem/tek-igne-deliginden-tumor-tedavisi-8-hasta-ayni-gun-evine-dondu-43434149",
+   "https://www.haberturk.com/saglik/nestersiz-cerrahiyle-8-kanser-vakasi-ayni-anda-tedavi-edildi-3939331"
+  ],
+  "kaynak_adlari": [
+   "Hürriyet",
+   "Habertürk"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Ameliyatsız tümör tedavisinde dikkat çeken bir uygulama hayata geçirildi. Adana'da düzenlenen çalıştayda sekiz kanser hastası aynı gün taburcu edildi.",
+   "anlatim": "Çukurova Üniversitesi Tıp Fakültesi'nde düzenlenen Neştersiz Cerrahi Atölyesi'nde sekiz kanser hastası mikrodalga ablasyon yöntemiyle tedavi edildi. On beş girişimsel radyoloğun katıldığı uygulamada, hastalar küçük bir iğne deliğinden girilerek aynı gün evlerine gönderildi. Uzmanlar bu yöntemin iyi huylu tiroid nodüllerinde de başarıyla uygulandığını belirtti.",
+   "kapanis": "Sağlık alanındaki gelişmeleri tarafsız bir şekilde aktarmaya devam edeceğiz.",
+   "gecis": "Bültenimiz ekonomi haberleriyle devam ediyor.",
+   "basla": "0"
+  }
+ },
+ {
+  "no": "20270101-erzurum-daki-otobus-kazasinda-surucu-supheli-olarak-bel",
+  "baslik": "Erzurum'daki otobüs kazasında sürücü şüpheli olarak belirlendi",
+  "ozet": "Erzurum'da 23 kişinin yaşamını yitirdiği tur otobüsü kazasıyla ilgili soruşturmada, aracı kullanan şüpheli sürücü PTS kayıtlarıyla tespit edildi. Hayatını kaybeden vatandaşlar memleketlerinde gözyaşlarıyla toprağa verildi.",
+  "metin": "Erzurum'un Tortum ilçesinde 31 Aralık 2026 tarihinde meydana gelen ve 23 kişinin hayatını kaybettiği, 26 kişinin ise yaralandığı otobüs kazasına ilişkin adli soruşturma çok yönlü olarak sürdürülüyor. Gürcistan'ın Batum kentine gitmek üzere yola çıkan Ahura Tur firmasına ait otobüsün, Taşbaşı mevkisinde şarampole devrilmesiyle ilgili yeni detaylar ortaya çıktı.\n\nErzurum Cumhuriyet Başsavcılığı tarafından yürütülen soruşturmada, 2 Cumhuriyet başsavcı vekili ile 5 Cumhuriyet savcısı görevlendirildi. Olay yerindeki ilk tespitlerde aracı kazada yaşamını yitiren tur şirketi sahibinin kullandığı belirtilmişti. Ancak yapılan incelemelerde, kazadan yaralı kurtulan şirket sahibinin oğlunun ilk ifadesinde kolluk kuvvetlerini yanıltmaya çalıştığı belirlendi. Plaka Tanıma Sistemi kayıtlarını inceleyen ekipler, kaza anında direksiyon başında ikinci sürücünün bulunduğunu tespit etti. Yaralı sürücü hakkında, tedavisinin tamamlanmasının ardından gözaltına alınması talimatı verildi.\n\n## Cenazeler toprağa verildi\n\nKazada hayatını kaybedenlerin otopsi işlemleri Erzurum Adli Tıp Kurumu'nda tamamlandı. Ailelerine teslim edilen cenazeler memleketlerinde defnedildi.\n\nDiyarbakır'da 45 yaşındaki bir çift yan yana toprağa verilirken, kazada yaralanan çocuklarının hastanedeki tedavilerinin sürdüğü bildirildi. Aynı şehirde defnedilen diğer vatandaşlar arasında anne ile çocukları da yer aldı. Mardin'de ise aynı hastanede görev yapan iki sağlık çalışanı son yolculuklarına uğurlandı.",
+  "kategori": "Türkiye",
+  "il": "Erzurum",
+  "olay_tarihi": "2027-01-01",
+  "son_gun": "2027-01-02",
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "23 CAN",
+   "kucuk": "Erzurum'daki otobüs kazası soruşturması",
+   "simge": "otobus"
+  },
+  "kaynaklar": [
+   "https://www.yenisafak.com/galeri/hayat/erzurumdaki-otobus-faciasinda-yurek-yakan-detay-mesai-arkadaslari-ayni-yolculuga-cikti-kaderleri-birlikte-yazildi-4887695",
+   "https://www.sozcu.com.tr/erzurum-daki-faciada-hayatini-kaybeden-cift-diyarbakir-da-yan-yana-topraga-verildi-p395389",
+   "https://www.hurriyet.com.tr/gundem/erzurumdaki-otobus-kazasinda-yeni-gelisme-yarali-sofor-hakkinda-karar-verildi-hayatini-kaybedenlere-son-veda-43434160"
+  ],
+  "kaynak_adlari": [
+   "Yeni Şafak",
+   "Sözcü",
+   "Hürriyet"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Erzurum'daki faciada hayatını kaybedenler toprağa verilirken, kazaya ilişkin soruşturmada kritik bir gelişme yaşandı. Aracı kullanan sürücü Plaka Tanıma Sistemi kayıtlarıyla belirlendi.",
+   "anlatim": "Erzurum Tortum'da tur otobüsünün şarampole devrilmesi sonucu 23 kişi yaşamını yitirmiş, 26 kişi yaralanmıştı. Soruşturmayı derinleştiren savcılık, ilk ifadenin aksine direksiyonda ikinci bir sürücünün olduğunu tespit etti. Hastanedeki tedavisi süren şüpheli sürücü hakkında gözaltı kararı verildi.",
+   "kapanis": "Kazada hayatını kaybeden tüm vatandaşlarımıza Allah'tan rahmet, yaralılara acil şifalar diliyoruz.",
+   "gecis": "Bülbülümüz günün diğer önemli gelişmeleriyle devam ediyor.",
+   "basla": "0"
+  }
+ },
+ {
+  "no": "20270101-yeni-yilin-ilk-gununde-buyuksehirlerde-toplu-tasima-tar",
+  "baslik": "Yeni yılın ilk gününde büyükşehirlerde toplu taşıma tarifeleri",
+  "ozet": "Yılın ilk gününde İstanbul'da bazı hatlar bedava hizmet verirken, Ankara'da ise sadece tek bir raylı sistem ücretsiz yolcu taşıyor. Cumhurbaşkanı Kararı doğrultusunda uygulanan seyahat düzenlemeleri şehirlere göre farklılık gösteriyor.",
+  "metin": "Yeni yılın ilk gününde seyahat edecek yurttaşlar için toplu taşıma tarifeleri netleşti. İstanbul ve Ankara'daki yerel yönetimler ile ilgili kuruluşlar, yılın ilk gününe özel sefer planlamalarını duyurdu. Yayımlanan resmi kararlar ve açıklamalar doğrultusunda, iki büyükşehirde geçerli olan kurallar farklılık gösteriyor.\n\nİstanbul genelinde, belediyeye ait kara ve raylı sistemlerin yanı sıra deniz ulaşımında bazı kolaylıklar sağlanıyor. Belirtilen hatlardan yararlanmak isteyen kişilerin kişiselleştirilmiş kartlarını yanlarında bulundurması gerekiyor. Yolcu yoğunluğunun artması beklenen güzergahlarda ise ilave seferler devreye sokuluyor.\n\n## Ankara'daki uygulama\n\nBaşkentte ise toplu taşımada farklı bir tarife uygulanıyor. Resmi düzenlemeye göre, belediyeye bağlı otobüsler ile bazı raylı ağlar normal ücret tarifesi üzerinden çalışmaya devam ediyor. Bu araçları tercih edecek olan yolcuların mevcut bilet tarifesine göre ödeme yapması gerekiyor.\n\n## Resmi kararın kapsamı\n\nYılın ilk gününde hangi hatların ücretsiz olacağı, Resmi Gazete'de yayımlanan 12173 sayılı Cumhurbaşkanı Kararı ile belirlendi. Bu karar kapsamında Ankara'da yalnızca belirli bir raylı sistem hattı ücretsiz hizmet veriyor. İstanbul'da ise Marmaray, Sirkeci-Kazlıçeşme hattı ile havalimanı bağlantılı metro hattı, İzmir'de ise İZBAN da bu kapsamda ücretsiz olarak hizmet sunuyor. Uygulama sadece ilk günü kapsıyor.",
+  "kategori": "Türkiye",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": "2027-01-01",
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "1 OCAK",
+   "kucuk": "Toplu taşıma ücret tarifeleri",
+   "simge": "otobus"
+  },
+  "kaynaklar": [
+   "https://www.cnnturk.com/turkiye/istanbulda-1-ocak-toplu-tasima-ucretsiz-mi-hangi-hatlar-ucretsiz-hangileri-ucretli-ozel-halk-otobusleri-ve-minibusler-ucretsiz-mi-3517816",
+   "https://www.haberturk.com/bilgi/foto/ankara-da-bugun-toplu-tasima-ucretsiz-mi-1-ocak-yilbasinda-ego-otobusleri-metro-ve-ankaray-bedava-mi-3938985"
+  ],
+  "kaynak_adlari": [
+   "CNN TÜRK",
+   "Habertürk"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Yılın ilk gününde yola çıkacaklar dikkat! İstanbul ve Ankara'da toplu taşıma araçları bugün nasıl çalışıyor, hangi hatlar ücretsiz?",
+   "anlatim": "Milyonlarca yurttaşı ilgilendiren yılın ilk günkü ulaşım tarifeleri açıklandı. İstanbul'daki bazı ana hatlar ve deniz taşıtları ücretsiz hizmet verirken, Ankara'da ise sadece tek bir raylı sistem bu kapsama alındı. Uygulama yalnızca bugüne özel olarak geçerliliğini koruyor.",
+   "kapanis": "Ulaşım planlarınızı gözden geçirmeyi unutmayın, yarın yeniden görüşmek üzere.",
+   "gecis": "Şimdi ekonomideki son gelişmelerle devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270101-arac-kiralama-kurallari",
   "baslik": "Araç kiralamada yeni kurallar başladı: Depozito en geç yedi günde geri ödenecek",
   "ozet": "1 Ocak'ta yürürlüğe giren yönetmelikle kısa kiralamalarda depozitoya üst sınır geldi. Sigorta kira bedelinin içinde olacak. Olağan yıpranma için müşteriden para istenemeyecek.",
