@@ -28,13 +28,19 @@
    "RMx1jTu86z8",
    "oAO3zno7Y20",
    "lf2sp6OE028",
-   "lcIuAfFKp-s"
+   "lcIuAfFKp-s",
+   "fxyEHLE14Pc",
+   "dIr6PxTfJA0",
+   "c7iNBUHDTbY",
+   "bwx_KO6v36E",
+   "WEFugFIS7Io"
   ],
   "gorsel_ai": {
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -66,7 +72,12 @@
    "oXSwPqCprBQ",
    "v1pfAYycYos",
    "oAO3zno7Y20",
-   "lTBOAIesrmQ"
+   "lTBOAIesrmQ",
+   "koGxns0Ydjs",
+   "fxyEHLE14Pc",
+   "dIr6PxTfJA0",
+   "Lk2lENOqqzQ",
+   "CPKSMsga5Nw"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -104,8 +115,22 @@
    "RMx1jTu86z8",
    "xZzuDazYx4A",
    "c2tr3kHRKJs",
-   "Jc8nHn9fmp8"
-  ]
+   "Jc8nHn9fmp8",
+   "8cAPNB7zbRg",
+   "0cItCZdtZMY"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Snow_in_Turkey_%28MODIS_2021-03-31%29.jpg/1280px-Snow_in_Turkey_%28MODIS_2021-03-31%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Snow_in_Turkey_(MODIS_2021-03-31).jpg",
+    "kim": "MODIS Land Rapid Response Team, NASA GSFC",
+    "lisans": "Public domain",
+    "ne": "Türkiye'nin uydudan karla kaplı görünümü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-market-poseti-130",
