@@ -22,7 +22,19 @@
   "kaynaklar": [
    "https://www.haberler.com/3-sayfa/almanya-da-yilbasi-kutlamalarindaki-olaylarda-5-20582300-haberi/",
    "https://www.nethaber.com.tr/haber/almanyada-yilbasi-kutlamalari-kanli-bitti-5-olu-1082619"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Mitte_June_2023_01.jpg/1280px-Berlin_Mitte_June_2023_01.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Berlin_Mitte_June_2023_01.jpg",
+    "kim": "ArildV",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Almanya'nın başkenti Berlin'in genel görünümü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-umman-tanker-patlama",
@@ -47,7 +59,19 @@
   "kaynaklar": [
    "https://www.denizhaber.com/yilbasi-gecesi-umman-aciklarinda-bir-tanker-vuruldu/129046",
    "https://ydh.com.tr/d/49256/hurmuz-de-yeni-yil-tanker-patlamalariyla-ba"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Mina_Al_Fahal_from_sea.jpg/1280px-Mina_Al_Fahal_from_sea.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mina_Al_Fahal_from_sea.jpg",
+    "kim": "Wusel007",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Umman açıklarında bir tanker"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-konya-da-yilbasi-denetimlerinde-14-eglence-yeri-muhurle",
@@ -373,7 +397,19 @@
    "JVtKj0S3d8c",
    "xMaUuITKXJ8",
    "kAdPc6XLnjc"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Moped_%22Riga%22.jpg/1280px-Moped_%22Riga%22.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Moped_%22Riga%22.jpg",
+    "kim": "Elveres",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Mavi renkli bir motorlu bisiklet (moped)"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-trump-komunist-kontrol-yasasi",
@@ -410,7 +446,19 @@
    "sOqwCJBibks",
    "kmVnvJFNlY0",
    "fxyEHLE14Pc"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/WhiteHouseSouthFacade.JPG/1280px-WhiteHouseSouthFacade.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:WhiteHouseSouthFacade.JPG",
+    "kim": "This image or media was taken or created by Matt H. Wade . T",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "ABD'nin başkentindeki Beyaz Saray binası"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-futbolda-2026-2027-sezonu-ara-transfer-donemi-basladi",
@@ -729,7 +777,19 @@
    "SvxGziVM2Mw",
    "Sekg290_k5Q",
    "RMx1jTu86z8"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hino_Diesel%2C_Istanbul_%28P1100281%29.jpg/1280px-Hino_Diesel%2C_Istanbul_%28P1100281%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Hino_Diesel,_Istanbul_(P1100281).jpg",
+    "kim": "Matti Blume",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul'da sokakta park halindeki sarı kamyon"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-hatay-daki-gida-denetiminde-olu-fare-ve-siyah-sunger-bu",
