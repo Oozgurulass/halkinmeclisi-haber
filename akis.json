@@ -61,7 +61,19 @@
    "https://www.turkgun.com/dunya/rusya-ve-ukrayna-birbirini-ateskesi-ihlal-etmekle-sucladi/431443",
    "https://www.nefes.com.tr/rusya-ve-ukraynadan-karsilikli-ateskes-ihlali-suclamalari-6-kisi-oldu-175009",
    "https://www.haberturk.com/dunya/rusya-dan-kiev-e-suclama-ukrayna-yilbasi-ateskesini-4-bin-7-kez-ihlal-etti-3939405"
-  ]
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/4/4a/UA_military_FPV_drones_02.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:UA_military_FPV_drones_02.jpg",
+    "kim": "АрміяInform",
+    "lisans": "CC BY 4.0",
+    "ne": "FPV drone kumandası kullanan Ukraynalı asker"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-trump-kuba-iha-florida-evi",
