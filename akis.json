@@ -34,6 +34,11 @@
    },
    "video": null,
    "hazir": null
+  },
+  "gercek_video": {
+   "no": "AuFFHfdbEVI",
+   "kanal": "Anadolu Ajansı",
+   "baslik": "Hindistan'da çığ altında kalan köyde 65'ten fazla kişi hayatını kaybetti"
   }
  },
  {
@@ -65,7 +70,13 @@
    "resim": null,
    "video": null,
    "hazir": null
-  }
+  },
+  "video_elenen": [
+   "9Cl2gmGo4cQ",
+   "xvHak6M_ZfI",
+   "qFYtEp_HBVU",
+   "Jc8nHn9fmp8"
+  ]
  },
  {
   "no": "20270101-denizli-pamukkale-ev-yangini",
@@ -90,7 +101,20 @@
   "kaynaklar": [
    "https://www.sabirgazetesi.com/denizli-pamukkalede-ev-yangini-baba-oldu-oglu-agir-yarali-1-ocak-2027",
    "https://www.nethaber.com.tr/haber/denizlide-cikan-yanginda-oglunu-kurtarmak-isteyen-baba-hayatini-1082456"
-  ]
+  ],
+  "video_elenen": [
+   "jYLuYRhXXRM",
+   "_8zeF16mawo",
+   "ImgcoJjreQ8",
+   "vpmkGLzyQNU",
+   "JvmLROnSx5s"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-almanya-yilbasi-gecesi",
@@ -133,7 +157,12 @@
    "VZtszuv68xU",
    "QlrXrGR2gb0",
    "ImgcoJjreQ8",
-   "oAO3zno7Y20"
+   "oAO3zno7Y20",
+   "jYLuYRhXXRM",
+   "fesvTWesB1Y",
+   "dIr6PxTfJA0",
+   "aM0syhfD-GE",
+   "9squwZKsIWo"
   ]
  },
  {
@@ -177,7 +206,10 @@
    "vpmkGLzyQNU",
    "jYLuYRhXXRM",
    "ImgcoJjreQ8",
-   "9squwZKsIWo"
+   "9squwZKsIWo",
+   "8cAPNB7zbRg",
+   "6pI7hg5J1kU",
+   "2h5RYIk_aA0"
   ]
  },
  {
@@ -226,7 +258,10 @@
    "Tns7LO5fCQI",
    "SFxvR_MB8JU",
    "GEUJM9lJcbM",
-   "9aTI0lACeMs"
+   "9aTI0lACeMs",
+   "8m79GuoY7n4",
+   "8CZSyEkBK_A",
+   "080xTUKuX-0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -287,7 +322,11 @@
    "QKMUrwEGWAo",
    "MjJdevjw7_g",
    "JVtKj0S3d8c",
-   "3gqei-_8LDE"
+   "3gqei-_8LDE",
+   "2u1ckzI5a7A",
+   "2h5RYIk_aA0",
+   "1P3lkcvVmyY",
+   "1Aj4-CZDZyM"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -415,7 +454,12 @@
    "d1veORh-fpg",
    "byEZ5tU0pgY",
    "ZnnSLwdRdB4",
-   "TxJWNbvB6H8"
+   "TxJWNbvB6H8",
+   "RMx1jTu86z8",
+   "MjJdevjw7_g",
+   "Lk2lENOqqzQ",
+   "KHfQBN_7pKo",
+   "JVtKj0S3d8c"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -476,7 +520,12 @@
    "l0Ooa7ROnT4",
    "k-AgDTd_Eig",
    "ju6O3wckDdU",
-   "fesvTWesB1Y"
+   "fesvTWesB1Y",
+   "d1veORh-fpg",
+   "byEZ5tU0pgY",
+   "VFQfJEjKMA0",
+   "KHfQBN_7pKo",
+   "EQGjLyCWP24"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -540,7 +589,12 @@
    "jNUqxsrhNU4",
    "fxyEHLE14Pc",
    "fpfKFXp2D-M",
-   "bMYuww8lqQI"
+   "bMYuww8lqQI",
+   "Od_esrrqQLE",
+   "EQGjLyCWP24",
+   "8BdwubBpj1M",
+   "3lq0d7ASLyc",
+   "3gqei-_8LDE"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -594,7 +648,12 @@
    "dvfNyLol264",
    "bwx_KO6v36E",
    "Y_j0074pOXg",
-   "WEFugFIS7Io"
+   "WEFugFIS7Io",
+   "TCOZTwv5ToY",
+   "R3teRH4-2fE",
+   "QrseX8cDigM",
+   "MG8zXkL_9i0",
+   "M1Goya9nnG0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -940,7 +999,9 @@
    "LNV-bCf1ivI",
    "KTqbTfQr9YE",
    "HbcCD0bP5OQ",
-   "9Cl2gmGo4cQ"
+   "9Cl2gmGo4cQ",
+   "6S4DHNvlZ0k",
+   "3Huw7wTI9W0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1159,7 +1220,11 @@
    "HbcCD0bP5OQ",
    "AGEm1KwD5KA",
    "9_PNbzH4Flc",
-   "4yK7si7J7oY"
+   "4yK7si7J7oY",
+   "4xMw6c3Di3k",
+   "3lq0d7ASLyc",
+   "3Huw7wTI9W0",
+   "1P3lkcvVmyY"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1422,7 +1487,8 @@
    "0eDu9rSPjLA",
    "0cItCZdtZMY",
    "3Huw7wTI9W0",
-   "1P3lkcvVmyY"
+   "1P3lkcvVmyY",
+   "6c5khF36Nhw"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -1527,7 +1593,8 @@
    "3gqei-_8LDE",
    "2h5RYIk_aA0",
    "3Huw7wTI9W0",
-   "1P3lkcvVmyY"
+   "1P3lkcvVmyY",
+   "bHEMnbrhSfs"
   ],
   "gorsel_ai": {
    "surum": 4,
