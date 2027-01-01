@@ -2272,11 +2272,17 @@
    "LNV-bCf1ivI"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Covid-19_vaccine_point_at_Seyhan_State_Hospital%2C_Turkey.jpg/1280px-Covid-19_vaccine_point_at_Seyhan_State_Hospital%2C_Turkey.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Covid-19_vaccine_point_at_Seyhan_State_Hospital,_Turkey.jpg",
+    "kim": "Fatih Renkligil",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Covid-19 aşı uygulama alanı tabelası"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
