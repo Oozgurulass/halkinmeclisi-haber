@@ -1,5 +1,57 @@
 [
  {
+  "no": "20270101-van-kar-kapali-yollar",
+  "baslik": "Van'da kar 158 mahalle ve mezranın yolunu kapattı, en çok etkilenen ilçe Bahçesaray",
+  "ozet": "Muş, Bitlis ve Hakkâri'de de köy yolları kapandı. Ekipler yolları açmak için çalışıyor.",
+  "metin": "Van'da kar yağışı ve tipi yüzünden 158 yerleşim yerine araçla ulaşılamıyor. Bunların 43'ü mahalle, 115'i mezra. Bu sayılar 1 Ocak 2027 Cuma gününe ait.\n\n## Hangi ilçede kaç yol kapalı?\n\nEn çok kapalı yol Bahçesaray'da. İlçelere göre durum şöyle:\n\nBahçesaray 66, Gürpınar 52, Başkale 16, Çatak 11, Gevaş 10 ve Saray 3.\n\n## Komşu illerde durum\n\nAnadolu Ajansına dayanan habere göre Muş'ta 51, Bitlis'te 30 köyün yolu kapalı. Hakkâri'de ise 9 köy ve 12 mezraya gidilemiyor. Van ile birlikte dört ildeki toplam 260'ı buluyor.\n\nMuş İl Özel İdaresi, 31 Aralık'tan bu yana 153 köy yolunun açıldığını bildirdi. Hakkâri'nin merkezinde belediye ekipleri yolları temizliyor, çatılardan sarkan kar ve buzları da indiriyor.\n\n## Vatandaş ne yapmalı?\n\nBu illerde köye ya da mezraya gidecekler, yola çıkmadan önce yolun açık olup olmadığını öğrenmeli. Van'da büyükşehir belediyesine, diğer illerde il özel idaresine sorulabilir. Yollar gün içinde açılabilir, tipi yüzünden yeniden de kapanabilir.\n\nYola çıkmak zorundaysanız kış lastiği, zincir, battaniye, su ve dolu bir telefon bulundurun. Kentte yürürken buz sarkan saçakların altından geçmeyin. Yolu kapalı bir yerde acil hasta varsa 112'yi arayın ve yolun kapalı olduğunu mutlaka söyleyin.",
+  "kategori": "Türkiye",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": "2027-01-02",
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Bahçesaray Van winter",
+   "Van Turkey snow mountains"
+  ],
+  "gorsel": {
+   "buyuk": "158 yol",
+   "kucuk": "Van'da kar yüzünden kapalı",
+   "simge": "kar"
+  },
+  "kaynaklar": [
+   "https://www.turkgun.com/yasam/vanda-kar-yagisi-158-yerlesim-yerinin-yolu-kapandi/431412",
+   "https://www.sabirgazetesi.com/van-hakkari-bitlis-ve-musta-260-yerlesim-yerinin-yolu-kardan-kapandi-1-ocak-2027",
+   "https://www.vanhabergazetesi.com/yeni-yilin-ilk-gununde-vanda-kar-bilancosu-43-mahalle-ve-115-mezra-yolu-kapali"
+  ]
+ },
+ {
+  "no": "20270101-ukrayna-rusya-ihlal-suclamasi",
+  "baslik": "Rusya ve Ukrayna yılbaşı ateşkesini bozmakla birbirini suçluyor",
+  "ozet": "Ukrayna ordusu saldırılarda altı kişinin öldüğünü bildirdi. Rusya ise Ukrayna'nın ateşkesi dört bin kez ihlal ettiğini öne sürdü.",
+  "metin": "Rusya ile Ukrayna, yılbaşı için ilan edilen kısa ateşkese uymamakla birbirini suçladı. İki ordunun açıklamaları 1 Ocak 2027 Cuma günü geldi. Aşağıdaki sayılar tarafların kendi iddiası. Okuduğumuz haberlerde bunları doğrulayan bağımsız bir bilgi yok.\n\n## Ukrayna ne diyor?\n\nUkrayna Genelkurmayı, Rusya'nın ateşkesi yaklaşık 6 bin kez ihlal ettiğini söyledi. Açıklamaya göre cuma sabahı saat 08.00'e kadar 4 bin 681 insansız hava aracı saldırısı ve 990 topçu saldırısı kaydedildi. Saldırılarda 6 kişi öldü. Ukrayna ordusu, kendisinin ateşkese bağlı kaldığını belirtti.\n\n## Rusya ne diyor?\n\nRusya Savunma Bakanlığı ise Ukrayna'nın ateşkesi 4 bin 7 kez bozduğunu öne sürdü. Bakanlığa göre Ukrayna bir füze saldırısı yaptı ve 3 bin 840 insansız hava aracı kullandı.\n\nRusya, suçlamalara karşın doğudaki cephede çatışmaların azaldığını da kabul etti.\n\n## Ateşkes ne zaman bitiyor?\n\nAteşkesin süresi, 1 Ocak'ı 2 Ocak'a bağlayan gece Türkiye saatiyle 00.01'de doluyor. Ortodoks Noel'i için 6-8 Ocak tarihlerinde yeni bir kısa ateşkes bekleniyor.\n\n## Bu ne anlama geliyor?\n\nAteşkes çatışmayı azaltmış görünüyor ama tam olarak durdurmadı. Geçici ateşkes savaşın bittiği anlamına gelmiyor. Bölgede yakını olanların, resmî uyarıları izlemesi ve ateşkese güvenerek cepheye yakın yerlere yolculuk planlamaması daha güvenli olur.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Kyiv winter street",
+   "Kyiv skyline"
+  ],
+  "gorsel": {
+   "buyuk": "Ateşkes",
+   "kucuk": "iki taraf da ihlal iddiasında",
+   "simge": "dunya"
+  },
+  "kaynaklar": [
+   "https://www.turkgun.com/dunya/rusya-ve-ukrayna-birbirini-ateskesi-ihlal-etmekle-sucladi/431443",
+   "https://www.nefes.com.tr/rusya-ve-ukraynadan-karsilikli-ateskes-ihlali-suclamalari-6-kisi-oldu-175009",
+   "https://www.haberturk.com/dunya/rusya-dan-kiev-e-suclama-ukrayna-yilbasi-ateskesini-4-bin-7-kez-ihlal-etti-3939405"
+  ]
+ },
+ {
   "no": "20270101-trump-kuba-iha-florida-evi",
   "baslik": "Trump, Küba'dan kalkacak insansız hava araçlarının Florida'daki evini vurabileceğini söyledi",
   "ozet": "ABD Başkanı, bu bilgiyi İsrail istihbaratından aldığını belirtti. İddiayı doğrulayan bağımsız bir kanıt haberlerde yer almadı.",
