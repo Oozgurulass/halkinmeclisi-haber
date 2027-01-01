@@ -1,5 +1,55 @@
 [
  {
+  "no": "20270101-almanya-yilbasi-gecesi",
+  "baslik": "Almanya'da yılbaşı gecesindeki olaylarda beş kişi öldü, en az 41 kişi yaralandı",
+  "ozet": "Ölümlerin ikisi havai fişek kazasında yaşandı. Başkent Berlin'de gece boyunca çıkan olaylarda en az 200 kişi gözaltına alındı.",
+  "metin": "Almanya'da 31 Aralık akşamından 1 Ocak sabahına kadar yaşanan olaylarda beş kişi hayatını kaybetti, en az 41 kişi yaralandı. Bu sayılar, Türkiye'deki haber sitelerinin ajans haberine dayanarak 1 Ocak öğle saatlerinde verdiği bilançodan alındı. Daha önce çıkan bir haberde en az iki ölümden söz ediliyordu.\n\n## Ölümler nasıl oldu?\n\nÖlümlerin hepsi havai fişekle ilgili değil. Ülkenin kuzeybatısındaki Saterland'da 39 yaşındaki bir erkek, başına isabet eden havai fişek yüzünden öldü. Brandenburg eyaletinin Prignitz bölgesinde bir erkek de benzer bir kazada can verdi.\n\nFlensburg kentinde bir apartman yangınında bir kişi öldü. A31 otoyolundaki trafik kazasında en az bir kişi yaşamını yitirdi. Berlin'de ise bir erkek tramvaydan düşerek öldü.\n\n## Yaralıların durumu\n\nBerlin'deki Marzahn Kaza Hastanesi'nde 20 kişi havai fişek yaralanması nedeniyle tedavi edildi. Bunlardan 10'unun durumu ağır. Hastanede parmak ucu kopması, yanık ve göz yaralanması görüldü.\n\nErfurt kentinde bebek arabasındaki 2 yaşında bir çocuğa havai fişek isabet etti. Çocuk ameliyata alındı. Hattingen kentinde bir balkonda patlayan havai fişek apartmanda yangına yol açtı.\n\n## Berlin'de gözaltılar\n\nBerlin'de sabaha kadar süren olaylarda en az 200 kişi gözaltına alındı. Sonnenallee caddesi çevresinde polislere de havai fişek atıldı. Gözaltına alınmak, kişinin suçlu olduğu anlamına gelmez.\n\n## Vatandaş için ne demek?\n\nYaşananlar, havai fişeğin yalnız ateşleyen kişiyi değil, yoldan geçeni ve evinde oturanı da yaralayabildiğini gösteriyor. Eldeki haberlerde ölen ya da yaralananlar arasında Türkiye vatandaşı olup olmadığına dair bir bilgi yer almıyor.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Sonnenallee Berlin",
+   "Berlin police car"
+  ],
+  "gorsel": {
+   "buyuk": "5 ölü",
+   "kucuk": "Almanya'da yılbaşı gecesinin bilançosu",
+   "simge": "dunya"
+  },
+  "kaynaklar": [
+   "https://www.haberler.com/3-sayfa/almanya-da-yilbasi-kutlamalarindaki-olaylarda-5-20582300-haberi/",
+   "https://www.nethaber.com.tr/haber/almanyada-yilbasi-kutlamalari-kanli-bitti-5-olu-1082619"
+  ]
+ },
+ {
+  "no": "20270101-umman-tanker-patlama",
+  "baslik": "Yılbaşı gecesi Umman açıklarında bir tankerde patlama oldu, yaralanan yok",
+  "ozet": "Patlama, Umman'ın Sohar Limanı'nın yaklaşık 17 kilometre kuzeyinde yaşandı. Saldırıyı üstlenen olmadı, olay araştırılıyor.",
+  "metin": "Umman açıklarında bir tankerde 1 Ocak gecesi patlama oldu. Olayı, denizdeki güvenlik uyarılarını duyuran İngiliz kuruluşu UKMTO bildirdi. Ölen ya da yaralanan bildirilmedi.\n\nPatlama, Sohar Limanı'nın yaklaşık 17 kilometre kuzeyinde, geminin sol yanında meydana geldi. Saat Türkiye'de 01.56'ydı.\n\n## Patlamanın nedeni ne?\n\nHaberlerdeki bilgiler tam örtüşmüyor. Bir haberde, ne olduğu belirlenemeyen bir mühimmattan söz ediliyor. Diğerinde patlamanın nedeninin belirlenemediği, ancak UKMTO'nun olayı saldırı olarak sınıflandırdığı yazıyor.\n\nSaldırıyı üstlenen olmadı. Haberlerde suçlanan bir ülke ya da grup da yok. Geminin adı, bayrağı ve yükü açıklanmadı. Hasarın büyüklüğü ile denize yakıt sızıp sızmadığı da ilk saatlerde bilinmiyordu.\n\n## Bölgede olaylar artıyor\n\nDenizcilik haberlerine göre aynı kıyı şeridinde bir haftada üç olay yaşandı. 24 Aralık'ta Sohar açıklarında demirli bir tanker, 30 Aralık'ta Füceyre yakınlarında araç taşıyan bir gemi vuruldu.\n\nSohar, Hürmüz Boğazı'nın dışında kalıyor. Boğazdan uzak durmak isteyen gemiler bu kıyıda bekliyor ya da yük aktarıyor. UKMTO bölgedeki gemilerden dikkatli olmalarını istedi.\n\n## Vatandaş için ne demek?\n\nHürmüz Boğazı, dünya petrol ticaretinin en önemli geçitlerinden biri. Buradaki olaylar petrol fiyatını ve taşıma masrafını etkileyebilir. Ancak bu patlamanın Türkiye'deki akaryakıt fiyatına yansıdığını gösteren bir bilgi yok. Bu olay nedeniyle sürücülerin yapması gereken bir şey bulunmuyor.",
+  "kategori": "Dünya",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "video": null,
+  "foto_ara": [
+   "Sohar port Oman",
+   "oil tanker Gulf of Oman"
+  ],
+  "gorsel": {
+   "buyuk": "Umman",
+   "kucuk": "Sohar açıklarında tankerde patlama",
+   "simge": "dunya"
+  },
+  "kaynaklar": [
+   "https://www.denizhaber.com/yilbasi-gecesi-umman-aciklarinda-bir-tanker-vuruldu/129046",
+   "https://ydh.com.tr/d/49256/hurmuz-de-yeni-yil-tanker-patlamalariyla-ba"
+  ]
+ },
+ {
   "no": "20270101-konya-da-yilbasi-denetimlerinde-14-eglence-yeri-muhurle",
   "baslik": "Konya'da yılbaşı denetimlerinde 14 eğlence yeri mühürlendi",
   "ozet": "Konya genelinde yılbaşında gerçekleştirilen denetimlerde, kurallara uymadığı tespit edilen 14 işletme kapatıldı. Yetkililer, bu tür kontrollerin kararlılıkla devam edeceğini açıkladı.",
