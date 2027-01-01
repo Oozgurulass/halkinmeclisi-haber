@@ -192,11 +192,17 @@
    "9_PNbzH4Flc"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/TBMM%2C_October_2021.jpg/1280px-TBMM%2C_October_2021.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:TBMM,_October_2021.jpg",
+    "kim": "Yıldız Yazıcıoğlu",
+    "lisans": "Public domain",
+    "ne": "TBMM Genel Kurulu"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 2
+   "deneme": 3
   }
  },
  {
