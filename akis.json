@@ -34,6 +34,11 @@
    },
    "video": null,
    "hazir": null
+  },
+  "gercek_video": {
+   "no": "t1tiG2bCHNo",
+   "kanal": "Anadolu Ajansı",
+   "baslik": "Filistin'e destek eylemi için yaklaşık 670 bin kişi Galata Köprüsü'nde buluştu"
   }
  },
  {
@@ -59,7 +64,26 @@
   "kaynaklar": [
    "https://www.haberturk.com/ekonomi/abd-den-kanada-ya-yeni-tarife-karari-3939324",
    "https://www.sabah.com.tr/ekonomi/trumptan-kanada-otomobillerine-yeni-vergi-gumruk-tarifesi-yuzde-35e-cikacak-7734120"
-  ]
+  ],
+  "video_elenen": [
+   "xMaUuITKXJ8",
+   "xEgNNrkbszY",
+   "uSpYwru0eLo",
+   "qFYtEp_HBVU",
+   "RMx1jTu86z8"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/The_White_House%2C_Washington_DC_%28August_2015%29.jpg/1280px-The_White_House%2C_Washington_DC_%28August_2015%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:The_White_House,_Washington_DC_(August_2015).jpg",
+    "kim": "Vintage Fan 5678",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Beyaz Saray"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270101-kesmir-gurez-cig",
@@ -132,7 +156,7 @@
    "resim": null,
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   },
   "video_elenen": [
    "9Cl2gmGo4cQ",
@@ -170,7 +194,12 @@
    "_8zeF16mawo",
    "ImgcoJjreQ8",
    "vpmkGLzyQNU",
-   "JvmLROnSx5s"
+   "JvmLROnSx5s",
+   "oAO3zno7Y20",
+   "fesvTWesB1Y",
+   "dIr6PxTfJA0",
+   "bwx_KO6v36E",
+   "QlrXrGR2gb0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -225,7 +254,11 @@
    "fesvTWesB1Y",
    "dIr6PxTfJA0",
    "aM0syhfD-GE",
-   "9squwZKsIWo"
+   "9squwZKsIWo",
+   "8CZSyEkBK_A",
+   "7T1jDQeJuKU",
+   "6pI7hg5J1kU",
+   "080xTUKuX-0"
   ]
  },
  {
@@ -389,7 +422,9 @@
    "2u1ckzI5a7A",
    "2h5RYIk_aA0",
    "1P3lkcvVmyY",
-   "1Aj4-CZDZyM"
+   "1Aj4-CZDZyM",
+   "Q-7U3_CReoY",
+   "9QcqjABXDOo"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -452,7 +487,8 @@
    "CPKSMsga5Nw",
    "0cItCZdtZMY",
    "-nKKjoGYRdI",
-   "-YOikHRc6Wg"
+   "-YOikHRc6Wg",
+   "9QcqjABXDOo"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -522,7 +558,11 @@
    "MjJdevjw7_g",
    "Lk2lENOqqzQ",
    "KHfQBN_7pKo",
-   "JVtKj0S3d8c"
+   "JVtKj0S3d8c",
+   "DN4Htkc6U-c",
+   "8cAPNB7zbRg",
+   "4yK7si7J7oY",
+   "-2L92HTrM3Q"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -588,7 +628,8 @@
    "byEZ5tU0pgY",
    "VFQfJEjKMA0",
    "KHfQBN_7pKo",
-   "EQGjLyCWP24"
+   "EQGjLyCWP24",
+   "-aLDQtto0-E"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -657,7 +698,12 @@
    "EQGjLyCWP24",
    "8BdwubBpj1M",
    "3lq0d7ASLyc",
-   "3gqei-_8LDE"
+   "3gqei-_8LDE",
+   "9QcqjABXDOo",
+   "3Huw7wTI9W0",
+   "1P3lkcvVmyY",
+   "0eDu9rSPjLA",
+   "-aLDQtto0-E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -716,7 +762,12 @@
    "R3teRH4-2fE",
    "QrseX8cDigM",
    "MG8zXkL_9i0",
-   "M1Goya9nnG0"
+   "M1Goya9nnG0",
+   "KTqbTfQr9YE",
+   "KSi2NRfeBvo",
+   "JvmLROnSx5s",
+   "9QcqjABXDOo",
+   "8CZSyEkBK_A"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -845,7 +896,9 @@
    "XtUDUbJIx54",
    "U9RxfgTX69Y",
    "GEUJM9lJcbM",
-   "-VlMJcvhLEc"
+   "-VlMJcvhLEc",
+   "t1tiG2bCHNo",
+   "Q-7U3_CReoY"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -994,7 +1047,8 @@
   },
   "video_elenen": [
    "RMx1jTu86z8",
-   "bMYuww8lqQI"
+   "bMYuww8lqQI",
+   "9QcqjABXDOo"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1064,7 +1118,8 @@
    "HbcCD0bP5OQ",
    "9Cl2gmGo4cQ",
    "6S4DHNvlZ0k",
-   "3Huw7wTI9W0"
+   "3Huw7wTI9W0",
+   "Q-7U3_CReoY"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1287,7 +1342,8 @@
    "4xMw6c3Di3k",
    "3lq0d7ASLyc",
    "3Huw7wTI9W0",
-   "1P3lkcvVmyY"
+   "1P3lkcvVmyY",
+   "Q-7U3_CReoY"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -1840,7 +1896,8 @@
    "3ndDU70z2QQ",
    "fQxYlx3PDQ0",
    "KTqbTfQr9YE",
-   "8CZSyEkBK_A"
+   "8CZSyEkBK_A",
+   "HbcCD0bP5OQ"
   ]
  },
  {
