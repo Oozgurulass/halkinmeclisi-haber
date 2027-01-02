@@ -1,5 +1,39 @@
 [
  {
+  "no": "20270102-motorlu-tasitlar-vergisi-ilk-taksit-odeme-donemi-baslad",
+  "baslik": "Motorlu Taşıtlar Vergisi ilk taksit ödeme dönemi başladı",
+  "ozet": "Araç sahiplerini ilgilendiren Motorlu Taşıtlar Vergisi ilk taksit ödeme dönemi resmen başladı. Ödemeler için belirlenen son tarih 1 Şubat Pazartesi olarak duyuruldu.",
+  "metin": "Araç sahiplerinin bütçesini yakından ilgilendiren Motorlu Taşıtlar Vergisi'nin bu yıla ait ilk taksit ödeme dönemi başladı. Gelir İdaresi Başkanlığı tarafından yapılan bilgilendirmeye göre, ödemeler için son gün 1 Şubat Pazartesi olarak belirlendi.\n\nÖdeme İşlemleri Nasıl Yapılacak\n\nVergi ödemeleri, yetkili bankalar, vergi dairesi vezneleri ve PTT şubeleri aracılığıyla gerçekleştirilebiliyor. Bunun yanı sıra dijital kanalları tercih edenler, Dijital Vergi Dairesi ya da GİB Mobil uygulaması üzerinden işlemlerini tamamlayabiliyor. Belirtilen platformlarda ödemeler gece yarısından sonra belirli saat aralıklarında yapılabiliyor. Anlaşmalı bankaların banka veya kredi kartları, hesaptan havale yöntemleri ve yurt dışındaki bankalara ait kartlar da ödeme seçenekleri arasında yer alıyor.\n\nİnternet Üzerinden Ödeme Yaparken Dikkat Edilmesi Gerekenler\n\nDijital platformlar üzerinden şifre gerektirmeden işlem yapmak mümkün. Bu aşamada taşıtın resmi bilgileri, kimlik bilgileri ve belgenin düzenlenme zamanına ait detaylar kullanılabiliyor. Yetkililer, internet üzerinden yapılacak ödemelerde herhangi bir mağduriyet yaşanmaması adına resmi web adreslerinin doğrudan tarayıcılara yazılması gerektiği konusunda uyarıda bulunuyor.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2027-01-02",
+  "son_gun": "2027-02-01",
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "MTV",
+   "kucuk": "Araç sahipleri için MTV ilk taksit dönemi",
+   "simge": "araba"
+  },
+  "kaynaklar": [
+   "https://www.sabah.com.tr/ekonomi/arac-sahipleri-dikkat-mtvde-ilk-taksit-donemi-basladi-nereden-ve-nasil-odenir-iste-son-odeme-tarihi-7734857",
+   "https://www.sozcu.com.tr/arac-sahipleri-1-subat-a-kadar-odemek-zorunda-p395643",
+   "https://www.aa.com.tr/tr/ekonomi/mtvnin-bu-yila-ait-ilk-taksit-odeme-donemi-basladi/4179572"
+  ],
+  "kaynak_adlari": [
+   "Sabah",
+   "Sözcü",
+   "Anadolu Ajansı"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Araç sahiplerini yakından ilgilendiren Motorlu Taşıtlar Vergisi ilk taksit ödeme dönemi başladı. Ödemelerin nereden ve nasıl yapılacağı ile son tarihin ne olduğu netleşti.",
+   "anlatim": "Gelir İdaresi Başkanlığı tarafından yapılan duyuruyla birlikte araç sahipleri için vergi ödeme takvimi başladı. Mükellefler işlemlerini vergi daireleri, PTT şubeleri ve yetkili bankalar aracılığıyla yapabiliyor. Dijital platformları kullanmak isteyenler ise mobil uygulamalar ve resmi internet siteleri üzerinden ödemelerini gerçekleştirebiliyor.",
+   "kapanis": "Motorlu Taşıtlar Vergisi ilk taksit ödemelerine ilişkin detaylar bu şekilde.",
+   "gecis": "Bültenimiz ekonomi haberleriyle devam ediyor.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-istanbul-da-aralikta-en-cok-salatalik-zamlandi-ucak-bil",
   "baslik": "İstanbul'da aralıkta en çok salatalık zamlandı, uçak bileti ucuzladı",
   "ozet": "İstanbul Ticaret Odası verilerine göre, aralık ayında en fazla fiyat artışı salatalıkta yaşandı. Uçak bileti ise fiyatı en çok düşen kalem olarak kayıtlara geçti.",
