@@ -1,5 +1,39 @@
 [
  {
+  "no": "20270102-alanya-da-elektrikli-bisikletle-dusen-kisi-yasamini-yit",
+  "baslik": "Alanya'da elektrikli bisikletle düşen kişi yaşamını yitirdi",
+  "ozet": "Antalya'nın Alanya ilçesinde elektrikli bisikletiyle rampadan inerken beton zemine düşen bir kişi hayatını kaybetti. Olay yerindeki incelemelerin ardından cenaze morga kaldırıldı.",
+  "metin": "Antalya'nın Alanya ilçesinde sabaha karşı meydana gelen olayda, elektrikli bisiklet kullanan 1 kişi evinin bulunduğu sitenin rampasından indiği sırada direksiyon hakimiyetini kaybetti. \n\nŞekerhane Mahallesi Rektör Hasan Sipahioğlu Sokak üzerinde gerçekleşen kazada, bisikletten beton zemine düşen şahıs başını çarptı. Kaynaklar arasında yükseklik konusunda 1,5 ile 2 metre arasında farklı bilgiler yer aldı. Çarpmanın etkisiyle yerde hareketsiz kalan kişi olay yerinde yaşamını yitirdi.\n\nSabah saatlerinde yerde yatan kişiyi fark eden çevre sakinleri durumu yetkili mercilere bildirdi. Yapılan yönlendirme sonrasında bölgeye güvenlik görevlileri ve tıbbi yardım ekipleri ulaştı. Tıbbi görevlilerin yaptığı muayenede şahsın hayatını kaybettiği saptandı.\n\nEmniyet birimlerinin incelemelerinin ardından cenazenin kaldırıldığı yer konusunda kaynaklarda farklı bilgiler paylaşıldı. Bir kaynak cenazenin Alanya Belediye Morgu'na götürüldüğünü belirtirken, diğer kaynak Adli Tıp Kurumu morguna kaldırıldığını ve memleketi Karaman'ın Ermenek ilçesinde defnedileceğini aktardı. Kaza anının çevredeki bir iş yerinin güvenlik kamerasına yansıdığı kaydedildi.",
+  "kategori": "Türkiye",
+  "il": "Antalya",
+  "olay_tarihi": "2027-01-01",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "2 metre",
+   "kucuk": "Güvenlik kamerasına yansıyan kaza anı",
+   "simge": "araba"
+  },
+  "kaynaklar": [
+   "https://www.cnnturk.com/yerel-haberler/antalya/alanya/elektrikli-bisikletiyle-2-metreden-dusup-oldu-3519925",
+   "https://www.haberturk.com/gundem/alanya-da-rampadan-inerken-2-metreden-dusen-34-yasindaki-mevlut-soner-bilgili-hayatini-kaybetti-3939503",
+   "https://www.gazetevatan.com/gundem/1-5-metre-yukseklikten-elektrikli-bisikletiyle-dusen-adam-hayatini-kaybetti-2483465"
+  ],
+  "kaynak_adlari": [
+   "CNN TÜRK",
+   "Habertürk",
+   "Vatan"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Alanya'da elektrikli bisikletiyle rampadan inerken düşen bir kişi hayatını kaybetti. Kaza anı kameralara yansıdı.",
+   "anlatim": "Antalya'nın Alanya ilçesinde sabah saatlerinde üzücü bir kaza yaşandı. Elektrikli bisikletiyle seyir halindeyken yüksekten düşen şahıs olay yerinde hayatını kaybetti. Çevredekilerin ihbarı üzerine bölgeye gelen ekipler inceleme başlattı. Kaza anı bir iş yerinin güvenlik kamerası tarafından kaydedildi.",
+   "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
+   "gecis": "Merkez haberlerimizle devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-tarim-ve-orman-bakanligi-ndan-beyaz-et-arzi-ve-uretim-a",
   "baslik": "Tarım ve Orman Bakanlığı'ndan beyaz et arzı ve üretim açıklaması",
   "ozet": "Tarım ve Orman Bakanlığı, bir birliğin üretim durdurma girişiminin arzda kesinti yaratmayacağını duyurdu. Vatandaşların tedarik konusunda endişe duymasını gerektiren bir durum olmadığı vurgulandı.",
