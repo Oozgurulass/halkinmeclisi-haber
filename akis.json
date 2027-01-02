@@ -29,6 +29,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ana haber bültenine diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Turkey_ambulance_02.JPG/1280px-Turkey_ambulance_02.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Turkey_ambulance_02.JPG",
+    "kim": "Dickelbers",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "İstanbul 112 Acil Yardım Ambulansı"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -63,6 +75,25 @@
    "kapanis": "Teknolojideki gelişmeler ve altyapı yatırımlarına dair haberlerimizi takip etmeyi sürdüreceğiz.",
    "gecis": "Ekonomi ve teknoloji gündemindeki diğer gelişmelerle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "bMYuww8lqQI",
+   "vhsWJ9VmF_4",
+   "fiYQa9nVNfg",
+   "IlHdH6th93U",
+   "EQGjLyCWP24"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Fiber_Splice.jpg/1280px-Fiber_Splice.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Fiber_Splice.jpg",
+    "kim": "Dhaluza at English Wikipedia",
+    "lisans": "CC BY 3.0",
+    "ne": "Açılmış fiber optik ek kutusu ve kablolar"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -101,7 +132,12 @@
    "v1pfAYycYos",
    "koGxns0Ydjs",
    "jYLuYRhXXRM",
-   "c7iNBUHDTbY"
+   "c7iNBUHDTbY",
+   "_8zeF16mawo",
+   "WEFugFIS7Io",
+   "VFQfJEjKMA0",
+   "ImgcoJjreQ8",
+   "E_MDWe0tnbU"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -157,7 +193,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -203,7 +240,12 @@
    "vpmkGLzyQNU",
    "tNg1jrg5GOI",
    "l0Ooa7ROnT4",
-   "k-AgDTd_Eig"
+   "k-AgDTd_Eig",
+   "QlrXrGR2gb0",
+   "KTqbTfQr9YE",
+   "HbcCD0bP5OQ",
+   "AGEm1KwD5KA",
+   "8cAPNB7zbRg"
   ],
   "gorsel_ai": {
    "surum": 5,
@@ -258,11 +300,17 @@
    "baslik": "İran'dan fırlatılan füzeler Tel Aviv ve Hayfa semalarında görüntülendi"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Tehran_is_the_capital_city_of_Iran%2C.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Tehran_is_the_capital_city_of_Iran,.jpg",
+    "kim": "REZA GHANBARZADEH",
+    "lisans": "CC0",
+    "ne": "Tahran şehir manzarası ve karlı dağlar"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
@@ -356,15 +404,17 @@
    "K9Rd4qIA59w"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
-   "video": {
-    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/13/%C4%B0zmir_Tarihi_Asans%C3%B6r_Manzaras%C4%B1.webm/%C4%B0zmir_Tarihi_Asans%C3%B6r_Manzaras%C4%B1.webm.480p.vp9.webm",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:%C4%B0zmir_Tarihi_Asans%C3%B6r_Manzaras%C4%B1.webm",
-    "kim": "Gcinar1",
-    "lisans": "CC BY-SA 4.0"
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Skyscrapers_in_Izmir_-_Turkey.jpg/1280px-Skyscrapers_in_Izmir_-_Turkey.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Skyscrapers_in_Izmir_-_Turkey.jpg",
+    "kim": "BerkeKayalarr",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İzmir genel görünümü ve gökdelenler"
    },
-   "hazir": null
+   "video": null,
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -446,7 +496,12 @@
    "vpmkGLzyQNU",
    "jYLuYRhXXRM",
    "_8zeF16mawo",
-   "QlrXrGR2gb0"
+   "QlrXrGR2gb0",
+   "KTqbTfQr9YE",
+   "AuFFHfdbEVI",
+   "AGEm1KwD5KA",
+   "9QcqjABXDOo",
+   "8qTDz-TwfbI"
   ],
   "gorsel_ai": {
    "surum": 4,
