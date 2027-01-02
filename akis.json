@@ -1,5 +1,39 @@
 [
  {
+  "no": "20270102-ortadogu-daki-hava-sahasi-kisitlamalari-ucuslari-aksati",
+  "baslik": "Ortadoğu'daki hava sahası kısıtlamaları uçuşları aksatıyor",
+  "ozet": "Bölgedeki çatışmalar ve kapanan hava sahaları nedeniyle pek çok hava yolu şirketi seferlerini askıya aldı. Ulaştırma Bakanı Uraloğlu, bölgede çok sayıda Türk uçağının yerde kaldığını açıkladı.",
+  "metin": "ABD ve İsrail'in İran'a yönelik hava saldırıları ile bölgedeki karşılıklı adımlar, uluslararası hava yolu ulaşımını olumsuz etkilemeye devam ediyor. Yaşanan gelişmeler neticesinde birçok hava sahası kapanırken, hava yolu şirketleri de uçuş planlamalarında büyük düzenlemelere gitmek zorunda kaldı.\n\nUlaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yaptığı açıklamada, alınan güvenlik önlemleri kapsamında Türkiye hava sahasındaki trafiğin emniyetli şekilde sürdürüldüğünü belirtti. Bakan Uraloğlu, kapanan hava sahaları sebebiyle çeşitli ülkelerde mahsur kalan uçaklara değinerek, bölgede toplam 12 Türk uçağının yerde beklediğini bildirdi. Öte yandan, Doha yönüne hareket eden Katar Havayollarına ait bazı uçaklar İstanbul Havalimanı'na yönlendirilerek art arda iniş yaptı.\n\nUluslararası alanda faaliyet gösteren pek çok hava yolu şirketi de Orta Doğu'daki seferlerini durdurdu. Lufthansa Grubu, bölgedeki altı noktaya karşılıklı uçuşların ilk etapta 4 Ocak Pazartesi günü dâhil olmak üzere 72 saat süreyle askıya alındığını duyurdu. Bu kararın, grubun bünyesindeki farklı hava yolu şirketlerini de kapsadığı ifade edildi. Air France da Birleşik Arap Emirlikleri, Suudi Arabistan, İsrail ve Lübnan gibi ülkelere yönelik seferlerin iki yönlü olarak durdurulduğunu, iptallerin ülkelere göre değişen tarihlere kadar süreceğini açıkladı.\n\nRusya Ulaştırma Bakanlığı, ülke genelindeki havalimanlarından İran, Irak ve İsrail'e yapılacak uçuşların geçici olarak yasaklandığını duyurdu. Açıklamada, ilgili hava sahalarının kapatıldığı ve söz konusu ülkelere uçuşların ikinci bir duyuruya kadar yasaklandığı bilgisi yer aldı. Emirates ve Katar Hava Yolları da yaşanan aksaklıklar dolayısıyla çok sayıda seferin iptal edildiğini, yolcuların seyahat öncesinde uçuş durumlarını kontrol etmeleri ve iletişim bilgilerini güncellemeleri gerektiğini bildirdi. Biletleri iptal edilen yolculara ücretsiz yeniden rezervasyon veya ücret iadesi seçenekleri sunuluyor.",
+  "kategori": "Dünya",
+  "il": "İstanbul",
+  "olay_tarihi": "2027-01-02",
+  "son_gun": "2027-01-04",
+  "son_dakika": true,
+  "gorsel": {
+   "buyuk": "12 UÇAK",
+   "kucuk": "Bölgede yerde kalan Türk uçakları ve kapan",
+   "simge": "otobus"
+  },
+  "kaynaklar": [
+   "https://www.cnnturk.com/turkiye/hava-sahalari-kapandi-bakan-uraloglu-duyurdu-12-turk-ucagi-bolgede-yerde-3520156",
+   "https://www.yenisafak.com/gundem/istanbul-dohaya-giden-8-ucak-istanbul-havalimanina-yonlendirildi-4887959",
+   "https://www.aa.com.tr/tr/dunya/bazi-hava-yolu-sirketleri-orta-dogudaki-ucuslarini-askiya-aldi/4179774"
+  ],
+  "kaynak_adlari": [
+   "CNN TÜRK",
+   "Yeni Şafak",
+   "Anadolu Ajansı"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Ortadoğu hava sahasında yaşanan gelişmeler, dünya genelinde uçuş trafiğini altüst etti. Birçok hava yolu şirketi seferlerini askıya alırken, Türkiye bağlantılı uçuşlarda da önemli değişiklikler yaşanıyor.",
+   "anlatim": "Bölgedeki çatışmaların ardından kapanan hava sahaları uluslararası ulaşımı durma noktasına getirdi. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, bölge ülkelerinde çok sayıda Türk uçağının yerde kaldığını açıkladı. Katar Havayollarına ait bazı uçaklar ise İstanbul Havalimanı'na yönlendirilerek iniş yaptı. Dünyanın önde gelen hava yolu şirketleri Orta Doğu seferlerini geçici olarak iptal ettiğini duyurdu.",
+   "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
+   "gecis": "Ekonomi turuyla devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-turkiye-den-irak-ve-iran-daki-vatandaslara-kritik-guven",
   "baslik": "Türkiye'den Irak ve İran'daki vatandaşlara kritik güvenlik uyarısı",
   "ozet": "Dışişleri temsilcilikleri, güvenlik şartlarının kötüleşmesi nedeniyle Irak ve İran'daki vatandaşlara kritik uyarılarda bulundu. Zorunlu olmadıkça seyahat edilmemesi istenirken, kara sınır kapılarının açık olduğu bildirildi.",
