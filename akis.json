@@ -1,5 +1,39 @@
 [
  {
+  "no": "20270102-turkiye-den-irak-ve-iran-daki-vatandaslara-kritik-guven",
+  "baslik": "Türkiye'den Irak ve İran'daki vatandaşlara kritik güvenlik uyarısı",
+  "ozet": "Dışişleri temsilcilikleri, güvenlik şartlarının kötüleşmesi nedeniyle Irak ve İran'daki vatandaşlara kritik uyarılarda bulundu. Zorunlu olmadıkça seyahat edilmemesi istenirken, kara sınır kapılarının açık olduğu bildirildi.",
+  "metin": "Türkiye'nin Bağdat ve Tahran büyükelçilikleri, bölgede yaşanan gelişmelerin ardından güvenlik şartlarının hızla bozulması nedeniyle peş peşe kritik duyurular yayımladı. Vatandaşların can güvenliği için çeşitli uyarılarda bulunuldu.\n\nBağdat Büyükelçiliği, İsrail ve ABD'nin İran'a yönelik saldırıları ile bölgedeki çatışmaların etkisiyle güvenlik koşullarının kötüleştiğini vurguladı. Zorunlu bir neden bulunmadıkça Irak'a seyahat edilmemesi istendi. Ülkedeki Türk vatandaşlarının kalabalık alanlar, meydanlar, toplanma bölgeleri, sivil yerleşim yerleri, üçüncü ülke vatandaşlarının sıklıkla bulunduğu mekanlar ve dini alanlardan uzak durmaları gerektiği belirtildi. Ayrıca Bağdat'taki Yeşil Bölge ve çevresi, Bağdat, Erbil ve Süleymaniye'deki uluslararası havalimanları ile Kerkük, Anbar, Kerbela, Basra, Ninova ve Müsenna vilayetlerindeki askeri bölgeler ile petrol sahalarından uzak durulması istendi. Hava savunma sistemlerinin müdahaleleri nedeniyle açık alanlarda dikkatli olunması gerektiği kaydedildi.\n\nIrak hava sahasının 3 Ocak tarihine kadar kapalı olduğu, ancak Türkiye ile Irak arasındaki kara yolunun ve Habur ile İbrahim Halil Sınır Kapısı'nın faaliyetlerini sürdürdüğü aktarıldı. Vatandaşların acil durumlarda Bağdat Büyükelçiliği ile Basra, Erbil, Musul ve Necef başkonsolosluklarına ya da +90 312 292 29 29 numaralı Konsolosluk Çağrı Merkezi'ne ulaşabileceği bildirildi.\n\nTahran Büyükelçiliği ise İran'daki Türk vatandaşlarına yönelik güvenlik duyurusu yayımladı. Güvenli bölgelerde kalınması, askeri alanlardan uzak durulması ve zorunlu haller dışında dışarı çıkılmaması tavsiye edildi. İran hava sahasının kapalı olduğu bilgisi paylaşılırken, Türkiye'ye dönmek isteyenlerin Esendere, Kapıköy ve Gürbulak kara sınır kapılarını kara yolu ulaşımı için kullanabileceği kaydedildi. İran'daki vatandaşların acil durumlarda Tahran Büyükelçiliği ile Tebriz, Urumiye ve Meşhed başkonsolosluklarının acil hatlarına ve Konsolosluk Çağrı Merkezi'ne başvurabileceği hatırlatıldı.",
+  "kategori": "Türkiye",
+  "il": null,
+  "olay_tarihi": "2027-01-02",
+  "son_gun": "2027-01-03",
+  "son_dakika": true,
+  "gorsel": {
+   "buyuk": "GÜVENLİK UYARI",
+   "kucuk": "Büyükelçiliklerden Irak ve İran için kriti",
+   "simge": "telefon"
+  },
+  "kaynaklar": [
+   "https://www.cumhuriyet.com.tr/dunya/turkiye-nin-bagdat-buyukelciligi-nden-seyahat-uyarisi-2570132",
+   "https://www.cnnturk.com/turkiye/turkiyeden-irandaki-vatandaslara-guvenlik-uyarisi-askeri-alanlardan-uzak-durun-3520133",
+   "https://www.aa.com.tr/tr/gundem/turkiyenin-bagdat-buyukelciliginden-iraktaki-turk-vatandaslarina-guvenlik-uyarisi/4180274"
+  ],
+  "kaynak_adlari": [
+   "Cumhuriyet",
+   "CNN TÜRK",
+   "Anadolu Ajansı"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Türkiye'nin Bağdat ve Tahran büyükelçilikleri, bölgedeki artan gerilim ve güvenlik riskleri nedeniyle iki ülkedeki vatandaşlarımız için acil durum uyarısı yayımladı.",
+   "anlatim": "Büyükelçiliklerin yayımladığı duyurularda, askeri alanlar, kritik altyapı tesisleri ve kalabalık meydanlardan uzak durulması istendi. Bölgedeki hava sahalarının ulaşıma kapalı olduğu, ancak kara sınır kapılarının ve Habur ile İbrahim Halil Sınır Kapısı'nın açık olduğu duyuruldu. Vatandaşların acil durumlarda konsolosluk hatlarına ve çağrı merkezine başvurabileceği bildirildi.",
+   "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
+   "gecis": "Bölgedeki gelişmeler ve güvenlik uyarılarıyla bültenimiz devam ediyor.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-akaryakit-fiyatlarinda-degisimlar-yasanirken-yeni-bekle",
   "baslik": "Akaryakıt fiyatlarında değişimlar yaşanırken yeni beklentiler duyuruldu",
   "ozet": "Yeni yılın ilk günlerinde akaryakıt tarifelerinde farklı fiyat değişimleri görüldü. Sektör kaynakları, önümüzdeki günlerde yeni zam ve indirimlerin yaşanabileceğini aktarıyor.",
