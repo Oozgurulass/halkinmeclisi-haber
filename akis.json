@@ -31,6 +31,25 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimiz diğer haberlerle devam ediyor.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "vpmkGLzyQNU",
+   "K9Rd4qIA59w",
+   "9QcqjABXDOo",
+   "VZtszuv68xU",
+   "ImgcoJjreQ8"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Emergency_Ambulance_%28Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%29_%28T%C3%BCrkiye%29.jpg/1280px-Emergency_Ambulance_%28Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%29_%28T%C3%BCrkiye%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Emergency_Ambulance_(Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1)_(T%C3%BCrkiye).jpg",
+    "kim": "Zalasem1",
+    "lisans": "CC BY 4.0",
+    "ne": "Sağlık Bakanlığı Acil Yardım Ambulansı"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -63,6 +82,22 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Ekonomi haberleriyle devam ediyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "bwx_KO6v36E",
+   "LNV-bCf1ivI"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Food_shop%2C_Istanbul%2C_July_2018_-_3.jpg/1280px-Food_shop%2C_Istanbul%2C_July_2018_-_3.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Food_shop,_Istanbul,_July_2018_-_3.jpg",
+    "kim": "Yann Forget",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "İstanbul'da bir dükkanda sergilenen bal peteği"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -147,7 +182,10 @@
    "vhsWJ9VmF_4",
    "fiYQa9nVNfg",
    "IlHdH6th93U",
-   "EQGjLyCWP24"
+   "EQGjLyCWP24",
+   "AuFFHfdbEVI",
+   "8cAPNB7zbRg",
+   "-aLDQtto0-E"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -203,7 +241,8 @@
    "WEFugFIS7Io",
    "VFQfJEjKMA0",
    "ImgcoJjreQ8",
-   "E_MDWe0tnbU"
+   "E_MDWe0tnbU",
+   "080xTUKuX-0"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -256,11 +295,17 @@
    "AuFFHfdbEVI"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kars%2C_gazi_ahmet_muhtar_pasha_cd.jpg/1280px-Kars%2C_gazi_ahmet_muhtar_pasha_cd.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Kars,_gazi_ahmet_muhtar_pasha_cd.jpg",
+    "kim": "Francesco Bini",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Kars sokak ve binaları"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
@@ -311,7 +356,11 @@
    "KTqbTfQr9YE",
    "HbcCD0bP5OQ",
    "AGEm1KwD5KA",
-   "8cAPNB7zbRg"
+   "8cAPNB7zbRg",
+   "7In9Mdb0Mnc",
+   "2vrxSIFnDy8",
+   "1dSKkZCBNxc",
+   "-2L92HTrM3Q"
   ],
   "gorsel_ai": {
    "surum": 5,
