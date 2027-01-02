@@ -35,13 +35,25 @@
    "lEWnMYMmZ3c",
    "U9RxfgTX69Y",
    "Qu8FaL5aFlI",
-   "GEUJM9lJcbM"
+   "GEUJM9lJcbM",
+   "xEgNNrkbszY",
+   "vhsWJ9VmF_4",
+   "u_YwCwCWZhU",
+   "gXVTnJuk6W4",
+   "fxyEHLE14Pc"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/The_Campus_of_Turkish_German_University_%28TDU%29.jpg/1280px-The_Campus_of_Turkish_German_University_%28TDU%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:The_Campus_of_Turkish_German_University_(TDU).jpg",
+    "kim": "BWV784",
+    "lisans": "CC BY 4.0",
+    "ne": "Türk-Alman Üniversitesi kampüs genel görünümü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
