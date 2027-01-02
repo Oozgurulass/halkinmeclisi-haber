@@ -37,13 +37,25 @@
    "lEWnMYMmZ3c",
    "fxyEHLE14Pc",
    "fpfKFXp2D-M",
-   "bwx_KO6v36E"
+   "bwx_KO6v36E",
+   "bHEMnbrhSfs",
+   "U9RxfgTX69Y",
+   "9QcqjABXDOo",
+   "3Huw7wTI9W0",
+   "2u1ckzI5a7A"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/50_T%C3%BCrk_Liras%C4%B1_front.jpg/1280px-50_T%C3%BCrk_Liras%C4%B1_front.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:50_T%C3%BCrk_Liras%C4%B1_front.jpg",
+    "kim": "Central Bank of the Republic of Turkey",
+    "lisans": "Public domain",
+    "ne": "50 Türk Lirası ön yüzü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
