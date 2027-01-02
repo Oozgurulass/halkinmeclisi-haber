@@ -1,5 +1,39 @@
 [
  {
+  "no": "20270102-istanbul-da-aralikta-en-cok-salatalik-zamlandi-ucak-bil",
+  "baslik": "İstanbul'da aralıkta en çok salatalık zamlandı, uçak bileti ucuzladı",
+  "ozet": "İstanbul Ticaret Odası verilerine göre, aralık ayında en fazla fiyat artışı salatalıkta yaşandı. Uçak bileti ise fiyatı en çok düşen kalem olarak kayıtlara geçti.",
+  "metin": "İstanbul'da aralık ayında perakende fiyatı en çok artan ve azalan ürünler açıklandı. İstanbul Ticaret Odası tarafından paylaşılan verilere göre, aralıkta bir önceki aya kıyasla indekste yer alan yüzlerce üründen bir kısmının fiyatında artış görülürken, bazılarında ise düşüş yaşandı.\n\n## Zam Şampiyonu Salatalık Oldu\n\nGeçen ay fiyatı en yüksek oranla artan ürün salatalık olarak belirlendi. Salatalığı sırasıyla karnabahar, patlıcan, kabak, kıvırcık salata, yeşil soğan, taze fasulye, roka, dolmalık biber, havuç, kraker ve maydanoz takip etti. Listede kuru soğan, domates, günlük araba kiralama ücreti ve bisküvi fiyatlarında da artışlar kaydedildi.\n\n## Uçak Biletleri Ucuzladı\n\nÖte yandan aralık ayında bir önceki aya göre fiyatı en çok azalan ürünlerin başında uçak bileti geldi. Uçak biletindeki düşüşü şehirler arası otobüs bileti, portakal, erkek ceket, otogaz, erkek takım elbise, erkek ve kadın pantolon çeşitleri, çocuk eşofmanı, kadın hırka ve eşofmanları ile kadın etekleri izledi. Ayrıca muz, kadın montu, fındık ve limon fiyatlarında da düşüş gerçekleştiği bildirildi.",
+  "kategori": "Ekonomi",
+  "il": "İstanbul",
+  "olay_tarihi": "2027-01-02",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "SALATALIK",
+   "kucuk": "İstanbul'da aralıkta en çok salatalık zaml",
+   "simge": "para"
+  },
+  "kaynaklar": [
+   "https://www.haberturk.com/ekonomi/aralik-ayinda-fiyati-en-cok-artan-urun-salatalik-en-cok-dusen-ise-ucak-bileti-oldu-3939607",
+   "https://www.sozcu.com.tr/aralik-ayi-zam-ve-indirim-sampiyonlari-belli-oldu-p395647",
+   "https://www.aa.com.tr/tr/ekonomi/aralik-ayinda-fiyati-en-cok-artan-urun-salatalik-en-cok-dusen-ise-ucak-bileti-oldu/4179625"
+  ],
+  "kaynak_adlari": [
+   "Habertürk",
+   "Sözcü",
+   "Anadolu Ajansı"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "İstanbul'da aralık ayının fiyat değişim tablosu açıklandı. Hangi ürünler zamlandı, hangilerinin fiyatı düştü?",
+   "anlatim": "İstanbul Ticaret Odası, aralık ayına ilişkin perakende fiyat hareketlerini duyurdu. Buna göre kentte en yüksek fiyat artışı salatalıkta görülürken, en büyük düşüş ise uçak biletlerinde yaşandı. Açıklanan verilerde gıda ürünleri ve ulaşım kalemlerindeki değişimler dikkat çekti.",
+   "kapanis": "Ekonomi gündeminin detaylarıyla bültenimiz devam ediyor.",
+   "gecis": "Ekonomideki fiyat hareketlerini izledik, şimdi diğer gelişmelerle devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-tekirdag-corlu-da-iki-arac-takla-atarak-tarlaya-devrild",
   "baslik": "Tekirdağ Çorlu'da iki araç takla atarak tarlaya devrildi",
   "ozet": "Tekirdağ'ın Çorlu ilçesinde ilerleyen iki araç yoldan çıkarak tarlaya devrildi. Kazada yaralanan bir sürücü hastaneye kaldırılarak tedavisinin ardından taburcu edildi.",
