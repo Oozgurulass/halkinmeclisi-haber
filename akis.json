@@ -1,5 +1,37 @@
 [
  {
+  "no": "20270102-akaryakit-fiyatlarinda-degisimlar-yasanirken-yeni-bekle",
+  "baslik": "Akaryakıt fiyatlarında değişimlar yaşanırken yeni beklentiler duyuruldu",
+  "ozet": "Yeni yılın ilk günlerinde akaryakıt tarifelerinde farklı fiyat değişimleri görüldü. Sektör kaynakları, önümüzdeki günlerde yeni zam ve indirimlerin yaşanabileceğini aktarıyor.",
+  "metin": "Yeni yılın ilk günlerinde akaryakıt pompa fiyatlarında hareketlilik yaşanıyor. Küresel piyasalardaki gelişmeler ve döviz kurunun seyri, akaryakıt fiyatlarına ilişkin beklentileri artırırken vatandaşlar il il güncel tarifeleri yakından takip ediyor. \n\n## Fiyat Değişiklikleri ve Beklentiler\n\nKaynakların aktardığı bilgiye göre, yeni yılın ilk gününde motorinin litre fiyatına indirim yapılırken benzine zam yansıdı, LPG fiyatlarında ise bir değişiklik yaşanmadı. Öte yandan sektör kaynaklarından edinilen bilgiler doğrultusunda, 5 Ocak tarihinde motorin grubuna zam gelmesi, otogaz fiyatlarında ise indirim yaşanması bekleniyor. Küresel enerji piyasalarında yaşanan arz endişeleri ve jeopolitik risklerin petrol fiyatlarındaki seyrini etkilediği ifade ediliyor. \n\n## Güncel Akaryakıt Tarifeleri\n\n2 Ocak 2027 tarihi itibarıyla büyükşehirlerdeki akaryakıt istasyonlarında uygulanan güncel pompa fiyatları şu şekilde sıralanıyor:\n\nİstanbul Avrupa Yakası'nda benzin litre fiyatı yedi basamaklı rakamlarla satılırken, motorin ve LPG tarifeleri de buna yakın seviyelerde bulunuyor. İstanbul Anadolu Yakası'nda ise fiyatlar bir miktar farklılık gösteriyor. Başkent Ankara ve İzmir illerinde de akaryakıt ve otogaz pompa satış fiyatları güncel tarifeler üzerinden vatandaşlara sunuluyor.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2027-01-02",
+  "son_gun": "2027-01-05",
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "AKARYAKIT",
+   "kucuk": "Akaryakıt fiyatlarındaki son durum",
+   "simge": "pompa"
+  },
+  "kaynaklar": [
+   "https://www.cnnturk.com/ekonomi/benzin-motorin-ve-lpg-fiyatlari-2-ocak-2027-benzine-motorine-ve-lpgye-zam-veya-indirim-var-mi-2-ocak-cumartesi-istanbul-ankara-3520138",
+   "https://www.sabah.com.tr/ekonomi/arac-sahipleri-dikkat-akaryakit-fiyatlarinda-yeni-degisiklik-kapida-lpgye-4-tl-indirim-bekleniyor-7734890"
+  ],
+  "kaynak_adlari": [
+   "CNN TÜRK",
+   "Sabah"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Akaryakıt fiyatlarında peş peşe gelen değişiklikler araç sahiplerinin gündeminde yer alıyor. Yeni tarifeler ve beklenen indirim ile zam haberlerinin detayları haberimizde.",
+   "anlatim": "Yeni yılın ilk günlerinde akaryakıt pompa fiyatlarında indirim ve zamlar peş peşe geldi. Sektör kaynakları, önümüzdeki günlerde motorine zam yapılmasının, LPG otogaz fiyatlarında ise indirim yaşanmasının beklendiğini bildirdi. Küresel piyasalardaki gelişmeler petrol fiyatlarını etkilerken, büyükşehirlerdeki güncel akaryakıt tarifeleri de merakla takip ediliyor.",
+   "kapanis": "Akaryakıt piyasasındaki gelişmeleri ve yansıyacak yeni tarifeleri aktarmaya devam edeceğiz.",
+   "gecis": "Ekonomi turumuzla devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-motorlu-tasitlar-vergisi-ilk-taksit-odeme-donemi-baslad",
   "baslik": "Motorlu Taşıtlar Vergisi ilk taksit ödeme dönemi başladı",
   "ozet": "Araç sahiplerini ilgilendiren Motorlu Taşıtlar Vergisi ilk taksit ödeme dönemi resmen başladı. Ödemeler için belirlenen son tarih 1 Şubat Pazartesi olarak duyuruldu.",
