@@ -1,5 +1,71 @@
 [
  {
+  "no": "20270102-istanbul-zekeriyakoy-deki-atv-kazasinda-iki-kisi-hayati",
+  "baslik": "İstanbul Zekeriyaköy'deki ATV kazasında iki kişi hayatını kaybetti",
+  "ozet": "İstanbul Sarıyer'de meydana gelen kazada sürücü ile bir çocuk yaşamını yitirdi, bir çocuk da ağır yaralandı. Olayla ilgili soruşturma başlatıldı.",
+  "metin": "İstanbul'un Sarıyer ilçesine bağlı Zekeriyaköy Mahallesi'nde bir site içerisinde yaşanan kazada iki kişi hayatını kaybetti. Alınan bilgilere göre kaza, 31 Aralık 2026 tarihinde saat 14.15 sıralarında meydana geldi.\n\n## Hastaneye kaldırıldılar\n\n56 yaşındaki bir kişinin yönetimindeki ATV, site içinde ilerlerken henüz belirlenemeyen bir sebepten ötürü duvara çarptı. Çarpmanın şiddetiyle sürücü ile araçta bulunan 5 yaşındaki bir çocuk ve aynı yaştaki başka bir çocuk ağır yaralandı. Çevredeki kişilerin ihbarı üzerine olay yerine sağlık ve polis ekipleri yönlendirildi. Sağlık ekiplerinin ilk müdahalesinin ardından yaralılar hastanelere sevk edildi.\n\n## Soruşturma sürüyor\n\nHastanede yapılan tüm müdahalelere rağmen araç sürücüsü ile 5 yaşındaki çocuk kurtarılamayarak yaşamını yitirdi. Kazada ağır yaralanan diğer çocuğun ise hayati tehlikesinin devam ettiği bildirildi. Yaşanan feci olayın ardından güvenlik güçleri tarafından soruşturma başlatıldı.",
+  "kategori": "Türkiye",
+  "il": "İstanbul",
+  "olay_tarihi": "2026-12-31",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "2 ÖLÜ",
+   "kucuk": "İstanbul'da ATV kazası",
+   "simge": "araba"
+  },
+  "kaynaklar": [
+   "https://www.milliyet.com.tr/gundem/istanbulda-atv-faciasi-1i-cocuk-2-olu-7838088",
+   "https://www.haberturk.com/gundem/istanbul-da-atv-faciasi-1-i-cocuk-2-kisi-oldu-3939574"
+  ],
+  "kaynak_adlari": [
+   "Milliyet",
+   "Habertürk"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "İstanbul Sarıyer'de meydana gelen ATV kazasında, aralarında bir çocuğun da bulunduğu iki kişi yaşamını yitirdi.",
+   "anlatim": "Zekeriyaköy Mahallesi'ndeki bir site içerisinde 31 Aralık 2026 günü öğle saatlerinde yaşanan kazada, şüpheli bir şekilde duvara çarpan araçtaki iki kişi hayatını kaybetti. Sağlık ekiplerinin ilk müdahalesinin ardından hastaneye kaldırılan yaralılardan sürücü ve bir çocuk kurtarılamadı. Olayda ağır yaralanan bir başka çocuğun ise hayati tehlikesinin sürdüğü ve kazayla ilgili soruşturmanın devam ettiği bildirildi.",
+   "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
+   "gecis": "Ana haber bültenine diğer gelişmelerle devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
+  "no": "20270102-turkiye-nin-fiber-internet-abone-sayisi-11-milyonu-gect",
+  "baslik": "Türkiye'nin fiber internet abone sayısı 11 milyonu geçti",
+  "ozet": "Bilgi Teknolojileri ve İletişim Kurumu verilerine göre Türkiye'de fiber internet abone sayısı 11,2 milyona ulaştı. Ülkenin fiber optik kablo uzunluğu son beş yılda 290 bin kilometre artarak 744 bin kilometreyi geçti.",
+  "metin": "Halkın Meclisi TV ekranlarından merhabar. Bilgi Teknolojileri ve İletişim Kurumu verilerine göre hazırlanan son rakamlar, ülkedeki iletişim altyapısında yaşanan değişimi gözler önüne serdi. Açıklanan bilgilere göre, daha hızlı internet talebi ve yapılan yatırımlar neticesinde abone sayılarında büyük bir artış kaydedildi.\n\nVerilere göre, toplam abone sayısı beş yıllık sürede yaklaşık 6,6 milyon kişi yükseldi ve 2026 yılının üçüncü çeyreğinde 11,2 milyon seviyesine ulaştı. Toplam abone sayısı 2021 yılının aynı döneminde 4,6 milyon civarındaydı. Bu süreçte özellikle konutlara kadar uzanan hatlarda büyük bir ilerleme yaşandığı, doğrudan konutlara giren abone sayısının 3,3 milyondan 10 milyonun üzerine çıktığı görüldü. Buna karşın, binaya kadar uzanan hatlardaki abone sayısının ise 1,3 milyondan 1,1 milyon seviyesine gerilediği tespit edildi.\n\n## Altyapı yatırımları hız kazandı\n\nAbone sayısındaki bu büyüme, optik kablo ağının uzunluğuna da doğrudan yansıdı. Beş yıl önce 455 bin kilometre olan toplam hat uzunluğu, yeni döşenen hatlarla birlikte 744 bin kilometreye çıktı. Böylece bilişim altyapısına 290 bin kilometre yeni optik kablo eklendi.\n\nDiğer yandan, sektördeki bazı şirketlerin yaptığı açıklamalara göre, altyapıdaki bu gücün yeni nesil mobil teknolojilere taşındığı ifade edildi. Açıklamalarda, mobil şebekelerin bağlı olduğu noktalardaki oranların da yükseldiği bilgisi paylaşıldı.",
+  "kategori": "Teknoloji",
+  "il": null,
+  "olay_tarihi": "2027-01-02",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "11,2 MİLYON",
+   "kucuk": "Türkiye'nin fiber internet abone sayısı",
+   "simge": "telefon"
+  },
+  "kaynaklar": [
+   "https://www.sabah.com.tr/ekonomi/turkiyenin-fiber-altyapisi-744-bin-kilometreye-ulasti-abone-sayisi-11-milyonu-asti-iste-2021-2026-degisimi-7734817",
+   "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyede-5-yilda-yaklasik-6-6-milyon-yeni-abone-fiberle-tanisti/4179370",
+   "https://www.milliyet.com.tr/ekonomi/fiber-ag-uzunlugu-613-bin-kmye-cikti-7837870"
+  ],
+  "kaynak_adlari": [
+   "Sabah",
+   "Anadolu Ajansı",
+   "Milliyet"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Türkiye'nin fiber internet abone sayısı ve altyapı uzunluğundaki beş yıllık değişim rapor edildi. Rakamlar internet kullanımındaki artışı gözler önüne seriyor.",
+   "anlatim": "Bilgi Teknolojileri ve İletişim Kurumu tarafından paylaşılan verilere göre Türkiye'nin fiber internet abone sayısı 11,2 milyona yükseldi. Ülke genelindeki fiber optik kablo uzunluğu ise son beş yılda 290 bin kilometre artarak 744 bin kilometreyi aştı. Doğrudan konutlara kadar uzanan hat aboneliklerinde büyük bir artış yaşandığı görüldü.",
+   "kapanis": "Teknolojideki gelişmeler ve altyapı yatırımlarına dair haberlerimizi takip etmeyi sürdüreceğiz.",
+   "gecis": "Ekonomi ve teknoloji gündemindeki diğer gelişmelerle devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-palandoken-kayak-merkezi-nde-yilbasi-tatili-yogunlugu-y",
   "baslik": "Palandöken Kayak Merkezi'nde yılbaşı tatili yoğunluğu yaşandı",
   "ozet": "Palandöken Kayak Merkezi'nde yılbaşı tatilinde kar kalınlığı 170 santimetreyi aştı. Ziyaretçiler gündüz ve gece saatlerinde pistlerde yoğunluk oluşturdu.",
