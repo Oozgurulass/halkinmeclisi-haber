@@ -1,5 +1,39 @@
 [
  {
+  "no": "20270102-istanbul-da-hafta-sonu-sicaklik-artacak-yeni-haftada-ya",
+  "baslik": "İstanbul'da hafta sonu sıcaklık artacak, yeni haftada yağmur geliyor",
+  "ozet": "İstanbul Büyükşehir Belediyesi AKOM, 2 ila 8 Ocak tarihlerini kapsayan hava tahmin raporunu paylaştı. Rapora göre hafta sonu yağış beklenmezken rüzgarın hızı saatte 60 kilometreye ulaşacak.",
+  "metin": "İstanbul'da hafta sonu hava durumu nasıl olacak, yeni haftada hangi önlemler alınmalı ve yağışlar ne zaman başlayacak? İstanbul Büyükşehir Belediyesi Afet Koordinasyon Merkezi ile Afet İşleri ve Risk Yönetimi Dairesi Başkanlığı AKOM, 2 ila 8 Ocak 2027 tarihlerini kapsayan haftalık hava tahmin raporunu yayımladı.\n\n## Hafta sonu hava nasıl olacak\n\nPaylaşılan verilere göre kent genelinde hafta sonu yağış beklenmiyor. Gökyüzünün parçalı bulutlu olması öngörülürken, güney ve kuzey yönlerden esecek rüzgarların etkili olacağı bildirildi. Rüzgarın hızının saatte 30 ila 60 kilometreye ulaşabileceği tahmin ediliyor. Kaynaklar arasında rüzgarın yönü konusunda farklılıklar bulunuyor; bir kaynak rüzgarın kuzey yönlerden, diğer kaynak ise güney yönlerden eseceğini aktarıyor. Güneyden esecek rüzgarların sıcak hava taşınımı yapacağı, cumartesi günü sıcaklığın sabah saatlerinde 13, öğle saatlerinde 16 dereceye kadar yükseleceği, akşam 11 ve gece saatlerinde 10 derece civarında olacağı kaydedildi. Deniz suyu sıcaklığının 10 derece, nem oranının ise yüzde 55 ile 75 arasında olacağı belirtildi. Pazar günü ise en düşük sıcaklığın 10, en yüksek sıcaklığın 15 derece civarında seyretmesi bekleniyor.\n\n## Yeni haftada yağmur bekleniyor\n\nHafta sonunun ardından İstanbul'da hava sıcaklıklarının düşüşe geçeceği ve yağışlı havanın etkisini göstereceği öngörülüyor. 4 Ocak Pazartesi günü hafif yağmur ve sağanak geçişlerinin başlaması beklenirken, bu yağışların salı, çarşamba, perşembe ve cuma günleri de aralıklarla devam edeceği tahmin ediliyor. Sıcaklıkların yeni haftada 6 ila 14 derece arasında değişeceği, bazı tahminlere göre çarşamba ve perşembe günleri 9 dereceye kadar gerileyeceği ifade ediliyor. Meteoroloji Genel Müdürlüğü verilerine göre ise yağışlı sistem yalnızca İstanbul'da değil, yeni haftada Türkiye genelinde etkili olacak. Özellikle çarşamba ve perşembe günleri kıyı kesimlerde yağmur ve sağanak, iç ve doğu kesimlerin yükseklerinde ise karla karışık yağmur ve kar bekleniyor. İç ve doğu bölgelerde buzlanma ve don olaylarına karşı dikkatli olunması isteniyor.",
+  "kategori": "Türkiye",
+  "il": "İstanbul",
+  "olay_tarihi": "2027-01-02",
+  "son_gun": "2027-01-08",
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "60 km",
+   "kucuk": "İstanbul haftalık hava durumu raporu",
+   "simge": "yagmur"
+  },
+  "kaynaklar": [
+   "https://www.sozcu.com.tr/akom-tarih-vererek-uyardi-saatte-60-kilometreyi-bulacak-p395605",
+   "https://www.cumhuriyet.com.tr/turkiye/akom-tarih-vererek-duyurdu-yagmur-geliyor-sicakliklar-dusecek-2569997",
+   "https://www.sozcu.com.tr/istanbul-da-pazartesi-baslayip-persembeye-kadar-surecek-p395575"
+  ],
+  "kaynak_adlari": [
+   "Sözcü",
+   "Cumhuriyet",
+   "Sözcü"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "İstanbul'da hafta sonu hava sıcaklıkları yükseliyor ancak yeni haftayla birlikte sağanak yağışlar geliyor. AKOM ve Meteoroloji'nin haftalık hava tahmin raporunun detayları haberimizde.",
+   "anlatim": "İstanbul'da hafta sonu yağış beklenmezken termometrelerin 16 dereceye kadar çıkması öngörülüyor. Ancak yeni haftanın ilk gününden itibaren yağmurlu hava kente giriş yapacak. Meteoroloji verilerine göre yağışlar Türkiye genelinde de etkisini gösterecek.",
+   "kapanis": "Hava koşullarına karşı dikkatli ve tedbirli olunması dileğiyle, iyi günler.",
+   "gecis": "Haberlerimize devam ediyoruz.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-hukumetten-yeni-yil-ekonomi-adimlari-destekler-ve-hedef",
   "baslik": "Hükümetten yeni yıl ekonomi adımları: Destekler ve hedefler açıklandı",
   "ozet": "Hazine ve Maliye Bakanlığı, 2027 yılı ekonomi yol haritasını kamuoyuyla paylaştı. Yeni dönemde emekli refahı, konut arzı ve kredi destekleri öne çıkıyor.",
