@@ -564,11 +564,17 @@
    "basla": "0"
   },
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Basphorous_View.jpg/1280px-Basphorous_View.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basphorous_View.jpg",
+    "kim": "Roohul77",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Sarıyer İstanbul Boğazı manzarası ve yeşillik"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
