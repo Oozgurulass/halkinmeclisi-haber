@@ -29,6 +29,25 @@
    "kapanis": "Haber bültenimiz sona erdi, gelişmelerle yeniden karşınızda olacağız.",
    "gecis": "Merkez stüdyoya dönüyoruz.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "oL756tYQlAk",
+   "v1pfAYycYos",
+   "koGxns0Ydjs",
+   "jYLuYRhXXRM",
+   "c7iNBUHDTbY"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Paland%C3%B6ken_Mt%2C_Erzurum_01.JPG/1280px-Paland%C3%B6ken_Mt%2C_Erzurum_01.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Paland%C3%B6ken_Mt,_Erzurum_01.JPG",
+    "kim": "Zeynel Cebeci",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "Palandöken Dağı kış manzarası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -61,6 +80,18 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimiz hava durumu ile devam ediyor.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "v1pfAYycYos",
+   "koGxns0Ydjs",
+   "KTqbTfQr9YE",
+   "AuFFHfdbEVI"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": null,
+   "hazir": null
   }
  },
  {
@@ -101,13 +132,25 @@
    "AuFFHfdbEVI",
    "00e3zN9AB1A",
    "ayClVeIT3Zc",
-   "VFQfJEjKMA0"
+   "VFQfJEjKMA0",
+   "U9RxfgTX69Y",
+   "vpmkGLzyQNU",
+   "tNg1jrg5GOI",
+   "l0Ooa7ROnT4",
+   "k-AgDTd_Eig"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Damage_in_Gaza_Strip_during_the_October_2023_-_16.jpg/1280px-Damage_in_Gaza_Strip_during_the_October_2023_-_16.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_16.jpg",
+    "kim": "Photo by Mahmoud Fareed \\ WAFA in contract with a local comp",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Gazze'de saldırı sonrası yıkıntıları inceleyen Filistinliler"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -152,7 +195,8 @@
    "surum": 4,
    "resim": null,
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
@@ -242,7 +286,8 @@
    "1dSKkZCBNxc",
    "kmVnvJFNlY0",
    "-TU2Mn_l3Q4",
-   "SvxGziVM2Mw"
+   "SvxGziVM2Mw",
+   "K9Rd4qIA59w"
   ],
   "gorsel_ai": {
    "surum": 4,
@@ -330,8 +375,25 @@
    "koGxns0Ydjs",
    "yad3Odwmb1s",
    "lf2sp6OE028",
-   "bwx_KO6v36E"
-  ]
+   "bwx_KO6v36E",
+   "-nKKjoGYRdI",
+   "vpmkGLzyQNU",
+   "jYLuYRhXXRM",
+   "_8zeF16mawo",
+   "QlrXrGR2gb0"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kars_%C3%87%C4%B1ld%C4%B1r_G%C3%B6l%C3%BC.jpg/1280px-Kars_%C3%87%C4%B1ld%C4%B1r_G%C3%B6l%C3%BC.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Kars_%C3%87%C4%B1ld%C4%B1r_G%C3%B6l%C3%BC.jpg",
+    "kim": "Redlabubu",
+    "lisans": "CC0",
+    "ne": "Kars Çıldır Gölü"
+   },
+   "video": null,
+   "hazir": null
+  }
  },
  {
   "no": "20270102-galata-koprusu-nde-binlerce-kisi-filistin-e-destek-yuru",
