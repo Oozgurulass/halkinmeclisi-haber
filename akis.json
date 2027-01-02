@@ -31,6 +31,24 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bölgedeki gelişmeler ve güvenlik uyarılarıyla bültenimiz devam ediyor.",
    "basla": "0"
+  },
+  "video_elenen": [
+   "WEFugFIS7Io",
+   "GEUJM9lJcbM",
+   "EQGjLyCWP24",
+   "-aLDQtto0-E",
+   "v1pfAYycYos"
+  ],
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": null,
+   "video": {
+    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/dc/Qom_City_-_raw_file_-_Qom_metropolis_on_track_05.ogv/Qom_City_-_raw_file_-_Qom_metropolis_on_track_05.ogv.480p.vp9.webm",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Qom_City_-_raw_file_-_Qom_metropolis_on_track_05.ogv",
+    "kim": "Mostafameraji",
+    "lisans": "CC BY-SA 4.0"
+   },
+   "hazir": null
   }
  },
  {
@@ -2234,7 +2252,6 @@
    "https://www.nethaber.com.tr/haber/denizlide-cikan-yanginda-oglunu-kurtarmak-isteyen-baba-hayatini-1082456"
   ],
   "video_elenen": [
-   "Jc8nHn9fmp8",
    "IlHdH6th93U",
    "GEUJM9lJcbM",
    "EQGjLyCWP24",
@@ -2273,7 +2290,8 @@
    "mXZyszL-SWY",
    "VZtszuv68xU",
    "MG8zXkL_9i0",
-   "arNFwHkXGJE"
+   "arNFwHkXGJE",
+   "KSi2NRfeBvo"
   ],
   "gorsel_ai": {
    "surum": 5,
