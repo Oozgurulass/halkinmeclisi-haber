@@ -31,6 +31,23 @@
    "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
    "gecis": "Bültenimiz diğer haberlerle sürecek.",
    "basla": "0"
+  },
+  "gercek_video": {
+   "no": "t1tiG2bCHNo",
+   "kanal": "Anadolu Ajansı",
+   "baslik": "Filistin'e destek eylemi için yaklaşık 670 bin kişi Galata Köprüsü'nde buluştu"
+  },
+  "gorsel_ai": {
+   "surum": 4,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bosphorus-Bridge-night-traffic-Istanbul.jpg/1280px-Bosphorus-Bridge-night-traffic-Istanbul.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Bosphorus-Bridge-night-traffic-Istanbul.jpg",
+    "kim": "SeablueTravelOfficial",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul Boğaz Köprüsü gece manzarası"
+   },
+   "video": null,
+   "hazir": null
   }
  },
  {
