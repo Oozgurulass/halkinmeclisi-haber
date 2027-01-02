@@ -37,13 +37,25 @@
    "vpmkGLzyQNU",
    "AuFFHfdbEVI",
    "9squwZKsIWo",
-   "6pI7hg5J1kU"
+   "6pI7hg5J1kU",
+   "_8zeF16mawo",
+   "Jc8nHn9fmp8",
+   "ImgcoJjreQ8",
+   "EQGjLyCWP24",
+   "-aLDQtto0-E"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Alanyafromcastle.JPG/1280px-Alanyafromcastle.JPG",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Alanyafromcastle.JPG",
+    "kim": "Ozgurmulazimoglu",
+    "lisans": "CC BY-SA 3.0",
+    "ne": "Alanya genel görünümü ve sahil"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
