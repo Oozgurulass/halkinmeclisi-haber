@@ -1,5 +1,69 @@
 [
  {
+  "no": "20270102-palandoken-kayak-merkezi-nde-yilbasi-tatili-yogunlugu-y",
+  "baslik": "Palandöken Kayak Merkezi'nde yılbaşı tatili yoğunluğu yaşandı",
+  "ozet": "Palandöken Kayak Merkezi'nde yılbaşı tatilinde kar kalınlığı 170 santimetreyi aştı. Ziyaretçiler gündüz ve gece saatlerinde pistlerde yoğunluk oluşturdu.",
+  "metin": "Türkiye'nin önemli kış turizm merkezlerinden biri olan Palandöken Kayak Merkezi, yılbaşı tatili dolayısıyla yoğun bir ziyaretçi akınına uğradı. Kent merkezine 4 kilometre mesafede bulunan ve kolay ulaşım ile konaklama imkanları sunan merkezde, kar kalınlığı 170 santimetreyi geride bıraktı.\n\nFarklı seviyedeki kayakseverlere hitap eden pistler gün boyunca dolup taşarken, ziyaretçiler hem kayak hem de snowboard yapma fırsatı buldu. Merkezde sadece gündüzleri değil, akşam saatlerinde de renkli ışıklarla aydınlatılan 10 kilometrelik pistlerde gece yarısına kadar kaymak mümkün oldu.\n\nZiyaretçiler pistlerin ve havanın çok güzel olduğunu belirterek erken saatlerde gelmenin ayrı bir güzellik sunduğunu ifade etti. Bazı tatilciler her yıl burayı tercih ettiklerini söylerken, alternatif pistlerin varlığına dikkat çekerek herkesi merkeze davet etti.",
+  "kategori": "Yerel",
+  "il": "Erzurum",
+  "olay_tarihi": "2027-01-02",
+  "son_gun": null,
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "170",
+   "kucuk": "Palandöken pistlerinde yılbaşı yoğunluğu",
+   "simge": "kar"
+  },
+  "kaynaklar": [
+   "https://www.youtube.com/watch?v=DXTj99CLTtA",
+   "https://www.gazetevatan.com/galeri/palandoken-kayak-merkezinde-yilbasi-tatili-yogunlugu-pistler-kayakseverlerle-doldu-2483555"
+  ],
+  "kaynak_adlari": [
+   "Demirören Haber Ajansı",
+   "Vatan"
+  ],
+  "video": "https://www.youtube.com/watch?v=DXTj99CLTtA",
+  "yayin": {
+   "anons": "Palandöken Kayak Merkezi yılbaşı tatilinde yoğun ilgi gördü. Kar kalınlığının 170 santimetreyi aştığı merkezde yaşanan hareketliliği ekranlarınıza getiriyoruz.",
+   "anlatim": "Palandöken'de kar kalınlığı 170 santimetreyi aşarken tatilciler pistleri doldurdu. Ziyaretçiler gündüz ve gece yarısına kadar kayarak tatilin tadını çıkardı. Merkezde her seviyeye uygun pistlerin bulunduğu belirtildi.",
+   "kapanis": "Haber bültenimiz sona erdi, gelişmelerle yeniden karşınızda olacağız.",
+   "gecis": "Merkez stüdyoya dönüyoruz.",
+   "basla": "0"
+  }
+ },
+ {
+  "no": "20270102-kars-ta-hava-sicakligi-sifirin-altinda-22-dereceye-dust",
+  "baslik": "Kars'ta hava sıcaklığı sıfırın altında 22 dereceye düştü",
+  "ozet": "Kars'ta etkili olan aşırı soğuk hava günlük yaşamı olumsuz etkiliyor. Sabah saatlerinde sıcaklık sıfırın altında 22 dereceye kadar geriledi.",
+  "metin": "Doğu Anadolu Bölgesinde etkisini sürdüren Sibirya kökenli soğuk hava dalgası, Kars'ta yaşamı olumsuz yönde etkilemeye devam ediyor. Sabahın erken saatlerinde termometreler sıfırın altında 22 dereceyi gösterirken, kent sakinleri dışarıda yürümekte zorlandı.\n\nSoğuk havanın şiddeti nedeniyle dışarı çıkan bazı kişilerin atkı ve bereleri buz tuttu. Kimi vatandaşlar kalın giysilerle önlem almaya çalışırken, işe gitmek üzere bisikletiyle yola çıkan bir kişinin kıyafetlerinde kırağı oluştuğu görüldü. Bir kent sakini, hava sıcaklığının eksi 25 ile eksi 30 dereceleri bulduğunu belirterek bölgenin iklim koşullarına işaret etti.\n\nDoğada da dondurucu soğuklar etkisini gösterdi. Kent genelindeki ağaç dalları kırağıyla kaplanarak buz kristalleri oluşturdu ve kartpostallık manzaralar ortaya çıktı. Öte yandan Kars Çayı'ndan yükselen yoğun sis ve buğu, soğuk havanın derecesini gözler önüne serdi.\n\nSürücüler de araçlarını korumak için önlem aldı. Bazı araç sahiplerinin otomobillerinin üzerine halı, battaniye ve kilim örtmesi dikkat çekti. Kentte soğuk havanın etkisini sürdürmesi bekleniyor.",
+  "kategori": "Türkiye",
+  "il": "Kars",
+  "olay_tarihi": "2027-01-02",
+  "son_gun": "2027-01-03",
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "Eksi 22",
+   "kucuk": "Kars'ta dondurucu soğuklar yaşamı etkiliyo",
+   "simge": "kar"
+  },
+  "kaynaklar": [
+   "https://www.milliyet.com.tr/gundem/sibirya-sogugu-kenti-vurdu-disari-cikanlari-atki-bereleri-dondu-allah-yardimcimiz-olsun-7838052",
+   "https://www.cumhuriyet.com.tr/turkiye/kars-ta-hava-buz-kesti-termometreler-eksi-22-yi-gosterdi-yuzler-buz-tuttu-2570005"
+  ],
+  "kaynak_adlari": [
+   "Milliyet",
+   "Cumhuriyet"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Kars'ta dondurucu soğuklar hayatı olumsuz etkiliyor. Termometrelerin sıfırın altında 22 dereceyi gösterdiği kentte vatandaşlar zor anlar yaşadı.",
+   "anlatim": "Kars'ta sabah saatlerinde hava sıcaklığı sıfırın altında 22 dereceye kadar düştü. Dışarıdaki vatandaşların atkı ve bereleri buz tutarken, ağaçlar kırağıyla kaplandı. Kars Çayı'ndan yükselen buğu ve araçların üzerine örtülen battaniyeler soğuğun şiddetini gözler önüne serdi.",
+   "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
+   "gecis": "Bültenimiz hava durumu ile devam ediyor.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-iktidar-partisinden-israil-in-gazze-ye-yonelik-saldiril",
   "baslik": "İktidar partisinden İsrail'in Gazze'ye yönelik saldırılarına tepki",
   "ozet": "İktidar partisi sözcüsü, bölgedeki saldırıların durdurulması ve barış planının hayata geçirilmesi çağrısında bulundu. Yeni yılın ilk günündeki bombardımanlarda çok sayıda sivilin yaşamını yitirdiği bildirildi.",
