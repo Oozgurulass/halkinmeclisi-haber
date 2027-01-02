@@ -37,18 +37,19 @@
    "GEUJM9lJcbM",
    "EQGjLyCWP24",
    "-aLDQtto0-E",
-   "v1pfAYycYos"
+   "v1pfAYycYos",
+   "v-AxWnBIyqk",
+   "u_YwCwCWZhU",
+   "lf2sp6OE028",
+   "koGxns0Ydjs",
+   "kkgfBMbcFF8"
   ],
   "gorsel_ai": {
    "surum": 4,
    "resim": null,
-   "video": {
-    "adres": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/dc/Qom_City_-_raw_file_-_Qom_metropolis_on_track_05.ogv/Qom_City_-_raw_file_-_Qom_metropolis_on_track_05.ogv.480p.vp9.webm",
-    "sayfa": "https://commons.wikimedia.org/wiki/File:Qom_City_-_raw_file_-_Qom_metropolis_on_track_05.ogv",
-    "kim": "Mostafameraji",
-    "lisans": "CC BY-SA 4.0"
-   },
-   "hazir": null
+   "video": null,
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
