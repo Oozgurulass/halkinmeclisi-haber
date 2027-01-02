@@ -37,13 +37,23 @@
    "bMYuww8lqQI",
    "DCsr_BXdC1A",
    "vpmkGLzyQNU",
-   "kkgfBMbcFF8"
+   "kkgfBMbcFF8",
+   "gXVTnJuk6W4",
+   "dPiPCN3ed6M",
+   "-nKKjoGYRdI"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Sultanahmet%2C_Istanbul_%28P1100256%29.jpg/1280px-Sultanahmet%2C_Istanbul_%28P1100256%29.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Sultanahmet,_Istanbul_(P1100256).jpg",
+    "kim": "Matti Blume",
+    "lisans": "CC BY-SA 4.0",
+    "ne": "İstanbul'da Boğaziçi ve vapur görüntüsü"
+   },
    "video": null,
-   "hazir": null
+   "hazir": null,
+   "deneme": 1
   }
  },
  {
