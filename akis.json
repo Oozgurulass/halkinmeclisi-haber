@@ -1,5 +1,39 @@
 [
  {
+  "no": "20270102-istanbul-ve-ankara-esenboga-havalimanlarinda-74-ucus-ip",
+  "baslik": "İstanbul ve Ankara Esenboğa havalimanlarında 74 uçuş iptal edildi",
+  "ozet": "Devlet Hava Meydanları İşletmesi, komşu ülke hava sahalarındaki kısıtlamalar nedeniyle İstanbul ve Ankara'da toplam 74 uçuşun iptal edildiğini duyurdu. Açıklamada bazı uçuşların farklı meydanlara yönlendirildiği ve geri döndüğü bildirildi.",
+  "metin": "Orta Doğu bölgesindeki gelişmeler ve komşu ülkelerin hava sahalarında aldığı kararlar, Türkiye'deki hava yolu ulaşımını doğrudan etkiledi. Devlet Hava Meydanları İşletmesi Genel Müdürlüğü tarafından yapılan resmi açıklamalara göre, Irak, İran ve Suriye üzerindeki kısıtlamalar nedeniyle ülkedeki bazı uluslararası seferlerde aksamalar yaşandı.\n\nKurumun paylaştığı verilere göre, İstanbul ve Ankara Esenboğa havalimanlarında toplam 74 sefer karşılıklı olarak iptal edildi. Yaşanan bu durum yolcuların seyahat programlarında değişikliklere neden oldu.\n\n## Uçuşlar farklı noktalara yönlendirildi\n\nGüncel bilgilere göre, sadece iptallerle sınırlı kalmayan hava trafiğindeki aksaklıklar rotalarda da değişime yol açtı. İstanbul Havalimanı'nı kullanan 16 sefer başka meydanlara yönlendirilirken, Sabiha Gökçen Havalimanı'ndan kalkan 6 uçak ise kalkış yaptığı meydana geri dönmek zorunda kaldı.\n\nYetkililer, tüm gelişmelerin ilgili birimlerle iş birliği içinde takip edildiğini bildirdi. Trafik akışının aksamaması, can ve mal güvenliğinin tehlikeye atılmaması ve operasyonların sorunsuz devam etmesi adına tüm önlemlerin devreye sokulduğu aktarıldı.",
+  "kategori": "Türkiye",
+  "il": "İstanbul",
+  "olay_tarihi": "2027-01-02",
+  "son_gun": "2027-01-03",
+  "son_dakika": true,
+  "gorsel": {
+   "buyuk": "74",
+   "kucuk": "İptal edilen toplam uçuş sayısı",
+   "simge": "otobus"
+  },
+  "kaynaklar": [
+   "https://www.cnnturk.com/turkiye/dhmiden-yeni-ucus-aciklamasi-istanbul-ve-esenboga-havalimanlarinda-74-ucus-iptal-edildi-3520193",
+   "https://www.yenisafak.com/gundem/abd-ve-israilin-irana-saldirilari-sonrasi-turkiyenin-hava-trafiginde-kisitlama-74-ucus-iptal-edildi-4887984",
+   "https://www.sozcu.com.tr/istanbul-ve-esenboga-havalimanlarinda-74-ucus-iptal-edildi-p395738"
+  ],
+  "kaynak_adlari": [
+   "CNN TÜRK",
+   "Yeni Şafak",
+   "Sözcü"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Komşu ülke hava sahalarındaki kısıtlamalar Türkiye'deki hava trafiğini vurdu. İstanbul ve Ankara'da onlarca uçuş iptal edilirken bazı uçaklar rota değiştirdi.",
+   "anlatim": "Orta Doğu'daki güvenlik durumları ve hava sahası kısıtlamaları Türkiye'deki uçuşları etkiledi. Devlet Hava Meydanları İşletmesi, İstanbul ve Ankara Esenboğa havalimanlarında 74 seferin durdurulduğunu açıkladı. Açıklamada ayrıca bazı uçakların başka havalimanlarına yönlendirildiği ve bazılarının da kalkış noktasına geri döndüğü bilgisi paylaşıldı.",
+   "kapanis": "Gelişmeleri aktarmaya devam edeceğiz.",
+   "gecis": "Ana haber bültenimiz dış politika ve ekonomi haberleriyle devam ediyor.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-iran-daki-turk-ogrenciler-turkiye-de-egitime-devam-edec",
   "baslik": "İran'daki Türk öğrenciler Türkiye'de eğitime devam edecek",
   "ozet": "Yükseköğretim Kurulu, İran'daki Türk öğrencilerin Türkiye'deki üniversitelerde özel öğrenci veya yatay geçişle okuyabilmesi için başvuru sistemini açtı. Öğrenciler başvurularını kurumun ilgili veri toplama adresi üzerinden gerçekleştirebilecek.",
