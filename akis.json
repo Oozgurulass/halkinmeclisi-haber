@@ -1,5 +1,37 @@
 [
  {
+  "no": "20270102-tarim-ve-orman-bakanligi-ndan-beyaz-et-arzi-ve-uretim-a",
+  "baslik": "Tarım ve Orman Bakanlığı'ndan beyaz et arzı ve üretim açıklaması",
+  "ozet": "Tarım ve Orman Bakanlığı, bir birliğin üretim durdurma girişiminin arzda kesinti yaratmayacağını duyurdu. Vatandaşların tedarik konusunda endişe duymasını gerektiren bir durum olmadığı vurgulandı.",
+  "metin": "Tarım ve Orman Bakanlığı, bir birliğin üretim faaliyetlerini durdurma hamlesi üzerine yazılı bir bilgilendirme yayımladı. Yapılan değerlendirmelerde, söz konusu girişimin ulusal düzeyde beyaz et arzında herhangi bir kesintiye veya tüketiciyi olumsuz etkileyecek bir daralmaya yol açmasının beklenmediği ifade edildi.\n\nAçıklamada, ilgili birliğin sektörün tamamını temsil etmediği vurgulandı. Üye işletme sayısının ülkedeki toplam etlik kanatlı işletmelerinin yüzde 7,6 oranında olduğu, üye yetiştiricilerin toplam kayıtlı etlik tavuk kapasitesinin ise yüzde 1,1 seviyesinde kaldığı bildirildi. Kümeslerdeki mevcut hayvan varlığının ise yaklaşık yüzde 2,6'ya karşılık geldiği aktarıldı.\n\n## Piyasada Son Durum Verileri\n\nGeçtiğimiz Aralık ayı itibarıyla yurt genelindeki ticari etlik tavuk tesislerinde yaklaşık 155,5 milyon hayvan bulunduğu kaydedildi. Aynı dönemde civciv girişleri ile kesim miktarlarının geçen yılın aynı zaman dilimine kıyasla yüzde 1 oranında daha yüksek gerçekleştiği paylaşıldı. Bu istatistiklerin üretimde bir gerileme olmadığını açıkça gösterdiği belirtildi.\n\n## Fiyat Artışlarına Karşı Takip\n\nBakanlık, arz güvenliğinin korunması için üretimden kesime kadar tüm aşamaların izlendiğini bildirdi. Herhangi bir daralma olmamasına rağmen bu duyuruların bahane edilerek haksız fiyat artışlarına gidilmemesi adına piyasanın ilgili kurumlarla birlikte denetlendiği kaydedildi. Halkın temel gıda kalemlerinden biri olan beyaz ete uygun fiyatlarla ve kesintisiz şekilde ulaşabilmesinin kurumun önceliği olduğu vurgulandı.",
+  "kategori": "Ekonomi",
+  "il": null,
+  "olay_tarihi": "2027-01-01",
+  "son_gun": "2027-01-02",
+  "son_dakika": false,
+  "gorsel": {
+   "buyuk": "155,5 MİLYON",
+   "kucuk": "Ticari etlik tavuk işletmelerindeki hayvan",
+   "simge": "sut"
+  },
+  "kaynaklar": [
+   "https://www.cnnturk.com/yerel-haberler/ankara/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-3519921",
+   "https://www.ntv.com.tr/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-1758323"
+  ],
+  "kaynak_adlari": [
+   "CNN TÜRK",
+   "NTV"
+  ],
+  "video": null,
+  "yayin": {
+   "anons": "Beyaz et üretimi durduruluyor iddialarına Tarım ve Orman Bakanlığı'ndan yanıt geldi. Bakanlık, arz güvenliğinde bir sorun olmadığını ve vatandaşların endişelenmemesi gerektiğini bildirdi.",
+   "anlatim": "Tarım ve Orman Bakanlığı, birliğin üretim durdurma kararı sonrasında teknik verileri kamuoyuyla paylaştı. Mevcut katılım oranının sektörü genel olarak etkilemeyecek boyutta olduğu açıklandı. Aralık ayındaki hayvan varlığının ve kesim miktarlarının geçen yıla göre arttığı vurgulandı. Piyasada haksız fiyat artışlarına karşı önlemlerin alındığı bildirildi.",
+   "kapanis": "Halkın Meclisi TV haber merkezi gündemi yakından izlemeye devam edecek.",
+   "gecis": "Ekonomi bülteni diğer başlıklarla devam ediyor.",
+   "basla": "0"
+  }
+ },
+ {
   "no": "20270102-kirsehir-mucur-belediyesinin-memur-alimi-iddialari-ince",
   "baslik": "Kırşehir Mucur Belediyesinin memur alımı iddiaları inceleniyor",
   "ozet": "İçişleri Bakanı Mustafa Çiftçi, bir belediyedeki memur alımı iddialarının araştırılması için talimat verdi. Yüksek puanlı adayların başvurularının reddedilme gerekçeleri tek tek incelenecek.",
