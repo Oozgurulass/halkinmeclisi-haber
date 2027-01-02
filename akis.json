@@ -36,11 +36,17 @@
    "AGEm1KwD5KA"
   ],
   "gorsel_ai": {
-   "surum": 4,
-   "resim": null,
+   "surum": 5,
+   "resim": {
+    "adres": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Modern_Istanbul_skyline.jpg/1280px-Modern_Istanbul_skyline.jpg",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Modern_Istanbul_skyline.jpg",
+    "kim": "Ben Morlok",
+    "lisans": "CC BY-SA 2.0",
+    "ne": "Modern İstanbul silüeti gün batımında"
+   },
    "video": null,
    "hazir": null,
-   "deneme": 1
+   "deneme": 2
   }
  },
  {
